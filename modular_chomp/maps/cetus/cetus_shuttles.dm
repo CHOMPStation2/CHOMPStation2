@@ -1,6 +1,14 @@
 /datum/shuttle/autodock/ferry/escape_pod/large_escape_pod2
 	defer_initialisation = TRUE
 
+/datum/shuttle/autodock/web_shuttle/cetus_shuttle
+	name = "Shuttle 3"
+	warmup_time = 0
+	shuttle_area = /area/shuttle/shuttle3/start
+	current_location = "shuttle3_surface"
+	docking_controller_tag = "cetus_shuttle3_docking"
+	web_master_type = /datum/shuttle_web_master/shuttle3
+
 // default shuttle roof type - blanket define our shuttle area ceiling type, we have multi-Zs and the default is none.
 /turf/simulated/floor/reinforced/airless/shuttleroof
 	// A special type just to make sure we don't delete airless reinforced when shuttles depart

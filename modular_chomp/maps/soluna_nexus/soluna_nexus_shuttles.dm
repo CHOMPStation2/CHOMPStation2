@@ -1,6 +1,15 @@
 // default shuttle roof type - blanket define our shuttle area ceiling type, we have multi-Zs and the default is none.
 /turf/simulated/floor/reinforced/airless/shuttleroof
 	// A special type just to make sure we don't delete airless reinforced when shuttles depart
+
+/datum/shuttle/autodock/web_shuttle/soluna_shuttle
+	name = "Shuttle 3"
+	warmup_time = 0
+	shuttle_area = /area/shuttle/shuttle3/start
+	current_location = "shuttle3_surface"
+	docking_controller_tag = "soluna_shuttle3_docking"
+	web_master_type = /datum/shuttle_web_master/shuttle3
+
 /area/shuttle //blanket define our shuttle area ceiling type, we have multi-Zs and the default is none.
 	ceiling_type = /turf/simulated/floor/reinforced/airless/shuttleroof
 

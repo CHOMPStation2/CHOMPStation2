@@ -9,14 +9,6 @@ GLOBAL_LIST_EMPTY(shuttdisp_list)
 	shuttle_tag = "Shuttle 3"
 	//req_access = list(access_pilot)
 
-/datum/shuttle/autodock/web_shuttle/shuttle3
-	name = "Shuttle 3"
-	warmup_time = 0
-	shuttle_area = /area/shuttle/shuttle3/start
-	current_location = "exphangar_1"
-	docking_controller_tag = "shuttle3_shuttle"
-	web_master_type = /datum/shuttle_web_master/shuttle3
-
 /datum/shuttle_web_master/shuttle3
 	destination_class = /datum/shuttle_destination/shuttle3
 	starting_destination = /datum/shuttle_destination/shuttle3/root

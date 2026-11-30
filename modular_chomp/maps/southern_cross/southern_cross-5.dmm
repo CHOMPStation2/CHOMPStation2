@@ -21381,7 +21381,7 @@
 	},
 /obj/machinery/embedded_controller/radio/airlock/docking_port{
 	frequency = 1381;
-	id_tag = "shuttle3_shuttle";
+	id_tag = "southern_cross_shuttle3_docking";
 	pixel_y = 26;
 	tag_airpump = "shuttle3_pump";
 	tag_chamber_sensor = "shuttle3_sensor";
