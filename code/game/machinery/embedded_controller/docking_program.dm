@@ -76,10 +76,8 @@
 /datum/embedded_program/docking/New()
 	..()
 	if(id_tag)
-		var/datum/embedded_program/docking/existing = SSshuttles.docking_registry[id_tag]
-		if(existing && existing != src)
-			existing.force_undock()
-			QDEL_NULL(existing) // This is probably illegal but it's not permanent and I don't want to touch the other maps
+		if(SSshuttles.docking_registry[id_tag])
+			stack_trace("Docking controller tag [id_tag] had multiple associated programs.")
 		SSshuttles.docking_registry[id_tag] = src
 
 /datum/embedded_program/docking/Destroy()
