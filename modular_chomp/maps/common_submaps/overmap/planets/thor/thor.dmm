@@ -505,12 +505,6 @@
 	icon_state = "4-8"
 	},
 /obj/effect/floor_decal/rust,
-/obj/effect/shuttle_landmark{
-	name = "???";
-	landmark_tag = "junkspawn";
-	base_turf = /turf/simulated/floor/outdoors/grass/heavy/thor;
-	base_area = /area/surface/outside/thor/jungle/deep
-	},
 /turf/simulated/floor/plating,
 /area/shuttle/junker)
 "bL" = (
@@ -1288,12 +1282,6 @@
 	grass_chance = 2
 	},
 /area/surface/outside/thor/beach)
-"io" = (
-/obj/machinery/computer/ship/helm{
-	req_one_access = null
-	},
-/turf/simulated/floor/plating,
-/area/shuttle/junker)
 "iq" = (
 /turf/simulated/floor/water/deep/ocean{
 	temperature = 313;
@@ -3073,9 +3061,6 @@
 /turf/simulated/floor/tiled/asteroid_steel/outdoors/thor,
 /area/surface/outside/thor/outpost)
 "BV" = (
-/obj/machinery/computer/shuttle_control/explore/junker{
-	dir = 2
-	},
 /turf/simulated/floor/plating,
 /area/shuttle/junker)
 "BY" = (
@@ -4488,7 +4473,6 @@
 	},
 /obj/effect/floor_decal/rust,
 /obj/effect/decal/remains,
-/obj/effect/overmap/visitable/ship/landable/junker,
 /obj/structure/bed/chair/bay/chair{
 	dir = 1
 	},
@@ -8991,7 +8975,7 @@ fY
 it
 fY
 TY
-io
+BV
 QW
 NC
 Dg
