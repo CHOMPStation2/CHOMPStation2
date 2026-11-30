@@ -93,13 +93,13 @@
 		list(Z_NAME_SC_SURFACE),
 		list(Z_NAME_SC_SURFACE_MINE),
 		list(Z_NAME_SC_SURFACE_WILD),
-		// list(Z_NAME_SC_MISC), // Aegis carrier temporarily disabled.
+// 		list(Z_NAME_SC_MISC), // Temp disable
 		list(Z_NAME_SC_CENTCOM),
 		list(Z_NAME_SC_TRANSIT),
 		list(Z_NAME_VR_WORLD_CH),
 		list(Z_NAME_FUELDEPOT_CH),
-//		list(Z_NAME_PLANET_THOR_CH),
-//		list(Z_NAME_PLANET_TYR_CH),
+//		list(Z_NAME_PLANET_THOR_CH), // Temp disable
+//		list(Z_NAME_PLANET_TYR_CH), // Temp disable
 		)
 
 	lateload_gateway = list(
