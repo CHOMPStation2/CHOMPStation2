@@ -88,13 +88,13 @@
 		list(Z_NAME_SC_SURFACE),
 		list(Z_NAME_SC_SURFACE_MINE),
 		list(Z_NAME_SC_SURFACE_WILD),
-		list(Z_NAME_CETUS_MISC),
+		// list(Z_NAME_CETUS_MISC),
 		list(Z_NAME_CETUS_CENTCOM),
 		list(Z_NAME_CETUS_TRANSIT),
 		list(Z_NAME_VR_WORLD_CH),
 		list(Z_NAME_FUELDEPOT_CH),
-		list(Z_NAME_PLANET_THOR_CH),
-		list(Z_NAME_PLANET_TYR_CH),
+		// list(Z_NAME_PLANET_THOR_CH),
+		// list(Z_NAME_PLANET_TYR_CH),
 		)
 
 	lateload_gateway = list(
