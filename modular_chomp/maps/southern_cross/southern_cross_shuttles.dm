@@ -1,7 +1,4 @@
 // There was a reference for disabling inits for shuttles, so I hope this works properly
-/datum/shuttle/autodock/ferry/exploration
-	defer_initialisation = TRUE
-
 /datum/shuttle/autodock/overmap/stargazer
 	defer_initialisation = TRUE
 

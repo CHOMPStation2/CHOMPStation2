@@ -20623,7 +20623,7 @@
 "aNS" = (
 /obj/machinery/door/airlock/voidcraft/vertical{
 	frequency = 1381;
-	id_tag = "shuttle3_inner";
+	id_tag = "shuttle3_inner_surface";
 	name = "Internal Access"
 	},
 /obj/machinery/access_button{
@@ -20801,7 +20801,7 @@
 "aOk" = (
 /obj/machinery/door/airlock/voidcraft/vertical{
 	frequency = 1381;
-	id_tag = "shuttle3_outer";
+	id_tag = "shuttle3_outer_surface";
 	name = "External Access"
 	},
 /obj/machinery/access_button{
