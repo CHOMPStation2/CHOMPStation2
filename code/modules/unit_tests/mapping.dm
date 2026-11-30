@@ -18,6 +18,34 @@
 
 		TEST_FAIL(log_entry)
 
+/datum/unit_test/southern_cross_shuttle3/Run()
+	if(using_map.path != "southern_cross")
+		return
+
+	TEST_ASSERT(!GLOB.map_templates_loaded["MISC"], "The carrier z-level was loaded.")
+
+	var/datum/shuttle/autodock/web_shuttle/shuttle = SSshuttles.shuttles["Shuttle 3"]
+	TEST_ASSERT(istype(shuttle), "Shuttle 3 was not initialized.")
+	TEST_ASSERT_EQUAL(shuttle.current_location.landmark_tag, "shuttle3_surface", "Shuttle 3 did not start at the plains outpost.")
+
+	var/area/shuttle_area = shuttle.shuttle_area[1]
+	var/obj/machinery/computer/shuttle_control/web/shuttle3/console
+	for(var/turf/T in shuttle_area)
+		console = locate() in T
+		if(console)
+			break
+	TEST_ASSERT(console, "Shuttle 3's console is not in its shuttle area.")
+
+	var/datum/shuttle_destination/root = shuttle.web_master.current_destination
+	TEST_ASSERT(istype(root, /datum/shuttle_destination/shuttle3/root), "Shuttle 3 started at the wrong destination.")
+	var/connected_to_sky = FALSE
+	for(var/datum/shuttle_route/route in root.routes)
+		if(istype(route.get_other_side(root), /datum/shuttle_destination/shuttle3/sky))
+			connected_to_sky = TRUE
+	TEST_ASSERT(connected_to_sky, "The plains outpost is not connected to the skies of Sif.")
+	for(var/datum/shuttle_destination/destination in shuttle.web_master.destinations)
+		TEST_ASSERT(destination.my_landmark, "Shuttle 3 destination [destination.name] has no landmark.")
+
 /* Should probably be done as a linter thing instead
 /// Checks all machines for legal access numbers
 /datum/unit_test/all_access_id_must_have_existing_datums

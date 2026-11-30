@@ -104,7 +104,7 @@ GLOBAL_LIST_EMPTY(station_waypoints) //Create global list for station waypoints,
 	start_y =  10
 	known = 1 // lets Sectors appear on shuttle navigation for easy finding.
 
-	extra_z_levels = list(Z_NAME_SC_TRANSIT, Z_NAME_ALIAS_MISC, Z_NAME_ALIAS_SURFACE, Z_NAME_ALIAS_SURFACE_MINES, Z_NAME_ALIAS_SURFACE_WILDS) //This should allow for comms to reach people from the station. Basically this defines all the areas of Southern Cross and the Sif local system on the overmap.
+	extra_z_levels = list(Z_NAME_SC_TRANSIT, Z_NAME_ALIAS_SURFACE, Z_NAME_ALIAS_SURFACE_MINES, Z_NAME_ALIAS_SURFACE_WILDS) //This should allow for comms to reach people from the station. Basically this defines all the areas of Southern Cross and the Sif local system on the overmap.
 	// "Z_LEVEL_SURFACE_SKYLANDS, " //removed due to lack of use
 	mob_announce_cooldown = 0
 
@@ -132,11 +132,11 @@ GLOBAL_LIST_EMPTY(station_waypoints) //Create global list for station waypoints,
 		"d2_near_sw",
 		"d3_near_w",
 		"d3_near_se",
-		"baby_mammoth_dock",
-		"ursula_dock",
-		"stargazer_dock",
-		"needle_dock",
-		"echidna_dock"
+		// "baby_mammoth_dock",
+		// "ursula_dock",
+		// "stargazer_dock",
+		// "needle_dock",
+		// "echidna_dock"
 		)
 
 /obj/effect/overmap/visitable/sector/Southern_Cross/get_space_zlevels() //These are the primary levels that our space station resides in. This also indicates what levels astronauts can drift into.
@@ -144,8 +144,7 @@ GLOBAL_LIST_EMPTY(station_waypoints) //Create global list for station waypoints,
 			Z_LEVEL_SC_STATION_MAINTS,
 			Z_LEVEL_SC_STATION_ONE,
 			Z_LEVEL_SC_STATION_TWO,
-			Z_LEVEL_SC_STATION_THREE,
-			GLOB.map_templates_loaded[Z_NAME_ALIAS_MISC])
+			Z_LEVEL_SC_STATION_THREE)
 
 /obj/effect/overmap/visitable/sector/Southern_Cross/Crossed(atom/movable/AM)
 	. = ..()

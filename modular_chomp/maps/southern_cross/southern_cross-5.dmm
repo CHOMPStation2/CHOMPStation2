@@ -8347,7 +8347,7 @@
 	icon_state = "burst_l"
 	},
 /turf/simulated/shuttle/plating/airless/carry,
-/area/surface/outside/plains/outpost)
+/area/shuttle/shuttle3/start)
 "pO" = (
 /obj/machinery/door/firedoor/border_only,
 /obj/structure/window/reinforced/full,
@@ -8619,7 +8619,7 @@
 	icon_state = "burst_r"
 	},
 /turf/simulated/shuttle/plating/airless/carry,
-/area/surface/outside/plains/outpost)
+/area/shuttle/shuttle3/start)
 "qm" = (
 /turf/simulated/floor/tiled/dark,
 /area/surface/outpost/main/exploration)
@@ -11945,7 +11945,7 @@
 /area/surface/outside/ocean)
 "wA" = (
 /turf/simulated/shuttle/wall/voidcraft/no_join,
-/area/surface/outside/plains/outpost)
+/area/shuttle/shuttle3/start)
 "wB" = (
 /obj/structure/cliff/automatic{
 	dir = 8
@@ -12106,7 +12106,7 @@
 /area/surface/outpost/engineering/monitoring)
 "wQ" = (
 /turf/simulated/shuttle/wall/voidcraft,
-/area/surface/outside/plains/outpost)
+/area/shuttle/shuttle3/start)
 "wR" = (
 /obj/structure/cliff/automatic/corner{
 	dir = 10
@@ -13719,7 +13719,7 @@
 /area/surface/outpost/civilian/fishing)
 "zN" = (
 /turf/simulated/shuttle/wall/voidcraft/blue,
-/area/surface/outside/plains/outpost)
+/area/shuttle/shuttle3/start)
 "zO" = (
 /obj/machinery/conveyor{
 	dir = 8;
@@ -14004,7 +14004,7 @@
 	},
 /obj/machinery/portable_atmospherics/canister/air,
 /turf/simulated/floor,
-/area/surface/outside/plains/outpost)
+/area/shuttle/shuttle3/start)
 "As" = (
 /obj/effect/overlay/snow/floor,
 /obj/structure/cable/heavyduty{
@@ -14222,7 +14222,7 @@
 	dir = 4
 	},
 /turf/simulated/shuttle/wall/voidcraft/no_join,
-/area/surface/outside/plains/outpost)
+/area/shuttle/shuttle3/start)
 "AK" = (
 /obj/effect/floor_decal/industrial/hatch/yellow,
 /obj/structure/extinguisher_cabinet{
@@ -14394,7 +14394,7 @@
 	dir = 4
 	},
 /turf/simulated/shuttle/plating,
-/area/surface/outside/plains/outpost)
+/area/shuttle/shuttle3/start)
 "AZ" = (
 /obj/structure/catwalk,
 /obj/effect/floor_decal/industrial/warning{
@@ -14940,7 +14940,7 @@
 	dir = 4
 	},
 /turf/simulated/shuttle/plating,
-/area/surface/outside/plains/outpost)
+/area/shuttle/shuttle3/start)
 "Cd" = (
 /obj/effect/floor_decal/steeldecal/steel_decals_central6,
 /turf/simulated/floor/tiled/monotile,
@@ -15298,7 +15298,7 @@
 "CN" = (
 /obj/machinery/atmospherics/pipe/manifold/visible,
 /turf/simulated/shuttle/wall/voidcraft/no_join,
-/area/surface/outside/plains/outpost)
+/area/shuttle/shuttle3/start)
 "CO" = (
 /obj/effect/floor_decal/steeldecal/steel_decals4{
 	dir = 4
@@ -15482,7 +15482,7 @@
 	},
 /obj/machinery/portable_atmospherics/canister/air,
 /turf/simulated/shuttle/plating,
-/area/surface/outside/plains/outpost)
+/area/shuttle/shuttle3/start)
 "Dk" = (
 /obj/structure/closet,
 /obj/effect/floor_decal/borderfloor{
@@ -16933,7 +16933,7 @@
 /obj/effect/floor_decal/industrial/warning,
 /obj/machinery/space_heater,
 /turf/simulated/shuttle/floor/black,
-/area/surface/outside/plains/outpost)
+/area/shuttle/shuttle3/start)
 "Go" = (
 /obj/structure/fence/wood/corner{
 	dir = 1
@@ -17113,7 +17113,7 @@
 	},
 /obj/machinery/light,
 /turf/simulated/shuttle/floor/black,
-/area/surface/outside/plains/outpost)
+/area/shuttle/shuttle3/start)
 "GD" = (
 /obj/effect/floor_decal/borderfloor{
 	dir = 10
@@ -17966,7 +17966,7 @@
 "In" = (
 /obj/effect/floor_decal/industrial/warning,
 /turf/simulated/shuttle/floor/black,
-/area/surface/outside/plains/outpost)
+/area/shuttle/shuttle3/start)
 "Io" = (
 /obj/structure/railing/grey{
 	dir = 1
@@ -18149,7 +18149,7 @@
 "II" = (
 /obj/machinery/atmospherics/pipe/simple/visible,
 /turf/simulated/shuttle/wall/voidcraft,
-/area/surface/outside/plains/outpost)
+/area/shuttle/shuttle3/start)
 "IJ" = (
 /obj/effect/floor_decal/steeldecal/steel_decals4{
 	dir = 4
@@ -18247,7 +18247,7 @@
 	id_tag = "shuttle3_pump"
 	},
 /turf/simulated/shuttle/floor/black,
-/area/surface/outside/plains/outpost)
+/area/shuttle/shuttle3/start)
 "IS" = (
 /obj/effect/floor_decal/steeldecal/steel_decals5{
 	dir = 4
@@ -19162,7 +19162,7 @@
 	},
 /obj/structure/closet/emcloset,
 /turf/simulated/shuttle/floor/black,
-/area/surface/outside/plains/outpost)
+/area/shuttle/shuttle3/start)
 "Kv" = (
 /obj/effect/floor_decal/borderfloor{
 	dir = 8
@@ -19416,7 +19416,7 @@
 	id_tag = "shuttle3sens_exp"
 	},
 /turf/simulated/shuttle/wall/voidcraft/blue,
-/area/surface/outside/plains/outpost)
+/area/shuttle/shuttle3/start)
 "KZ" = (
 /obj/effect/floor_decal/steeldecal/steel_decals6,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
@@ -21854,7 +21854,7 @@
 	specialfunctions = 4
 	},
 /turf/simulated/floor/tiled/milspec,
-/area/surface/outside/plains/outpost)
+/area/shuttle/shuttle3/start)
 "Py" = (
 /obj/structure/disposalpipe/trunk{
 	dir = 4
@@ -21917,7 +21917,7 @@
 /area/surface/outpost/engineering/reactor_smes)
 "PB" = (
 /turf/simulated/shuttle/floor/black,
-/area/surface/outside/plains/outpost)
+/area/shuttle/shuttle3/start)
 "PC" = (
 /obj/effect/overlay/snow/floor,
 /obj/structure/cable/heavyduty{
@@ -22004,12 +22004,12 @@
 	dir = 6
 	},
 /turf/simulated/shuttle/plating,
-/area/surface/outside/plains/outpost)
+/area/shuttle/shuttle3/start)
 "PI" = (
 /obj/machinery/atmospherics/pipe/manifold4w/visible,
 /obj/machinery/meter,
 /turf/simulated/shuttle/floor/black,
-/area/surface/outside/plains/outpost)
+/area/shuttle/shuttle3/start)
 "PJ" = (
 /obj/effect/floor_decal/techfloor/orange{
 	dir = 4
@@ -22105,9 +22105,9 @@
 /obj/machinery/atmospherics/pipe/manifold/visible{
 	dir = 4
 	},
-/obj/effect/shuttle_landmark/southern_cross/carrier/hangar_one,
+/obj/effect/shuttle_landmark/southern_cross/shuttle3_surface,
 /turf/simulated/shuttle/floor/black,
-/area/surface/outside/plains/outpost)
+/area/shuttle/shuttle3/start)
 "PQ" = (
 /obj/machinery/pipedispenser,
 /turf/simulated/floor/plating,
@@ -22207,7 +22207,7 @@
 	pixel_y = 26
 	},
 /turf/simulated/shuttle/plating,
-/area/surface/outside/plains/outpost)
+/area/shuttle/shuttle3/start)
 "Qa" = (
 /obj/effect/floor_decal/steeldecal/steel_decals4{
 	dir = 10
@@ -22345,7 +22345,7 @@
 	id_tag = "shuttle3sens_exp_int"
 	},
 /turf/simulated/shuttle/wall/voidcraft/blue,
-/area/surface/outside/plains/outpost)
+/area/shuttle/shuttle3/start)
 "Qn" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 9
@@ -22401,7 +22401,7 @@
 /obj/item/cell/device/weapon,
 /obj/item/cell/device/weapon,
 /turf/simulated/shuttle/floor/darkred,
-/area/surface/outside/plains/outpost)
+/area/shuttle/shuttle3/start)
 "Qs" = (
 /obj/structure/closet/walllocker/emerglocker{
 	pixel_y = 32
@@ -22409,7 +22409,7 @@
 /obj/effect/floor_decal/industrial/warning,
 /obj/structure/closet/crate,
 /turf/simulated/shuttle/floor/darkred,
-/area/surface/outside/plains/outpost)
+/area/shuttle/shuttle3/start)
 "Qt" = (
 /turf/simulated/floor/tiled,
 /area/surface/outpost/main/airlock/landing_north)
@@ -22432,7 +22432,7 @@
 	dir = 8
 	},
 /turf/simulated/shuttle/floor/black,
-/area/surface/outside/plains/outpost)
+/area/shuttle/shuttle3/start)
 "Qx" = (
 /obj/machinery/door/firedoor/border_only,
 /obj/structure/grille,
@@ -22522,7 +22522,7 @@
 	health = 1e+006
 	},
 /turf/simulated/shuttle/plating,
-/area/surface/outside/plains/outpost)
+/area/shuttle/shuttle3/start)
 "QF" = (
 /obj/effect/floor_decal/industrial/warning{
 	dir = 9
@@ -22541,7 +22541,7 @@
 	id_tag = "shuttle3_pump"
 	},
 /turf/simulated/shuttle/floor/black,
-/area/surface/outside/plains/outpost)
+/area/shuttle/shuttle3/start)
 "QG" = (
 /obj/effect/floor_decal/borderfloor{
 	dir = 4
@@ -22963,7 +22963,7 @@
 	pixel_y = 28
 	},
 /turf/simulated/shuttle/floor/black,
-/area/surface/outside/plains/outpost)
+/area/shuttle/shuttle3/start)
 "Rs" = (
 /obj/machinery/atmospherics/binary/pump,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
@@ -23494,7 +23494,7 @@
 "Sq" = (
 /obj/machinery/door/airlock/voidcraft,
 /turf/simulated/floor/tiled/milspec,
-/area/surface/outside/plains/outpost)
+/area/shuttle/shuttle3/start)
 "Sr" = (
 /obj/structure/fitness/weightlifter,
 /turf/simulated/floor/wood/alt,
@@ -23786,7 +23786,7 @@
 	dir = 8
 	},
 /turf/simulated/shuttle/floor/black,
-/area/surface/outside/plains/outpost)
+/area/shuttle/shuttle3/start)
 "Tc" = (
 /obj/machinery/atmospherics/unary/vent_scrubber/on{
 	dir = 1
@@ -23796,7 +23796,7 @@
 "Td" = (
 /obj/machinery/sleep_console,
 /turf/simulated/shuttle/floor/black,
-/area/surface/outside/plains/outpost)
+/area/shuttle/shuttle3/start)
 "Te" = (
 /turf/simulated/wall/r_wall,
 /area/surface/outpost/main/dorms/dorm_3)
@@ -23900,7 +23900,7 @@
 	pixel_y = -21
 	},
 /turf/simulated/shuttle/floor/black,
-/area/surface/outside/plains/outpost)
+/area/shuttle/shuttle3/start)
 "To" = (
 /obj/machinery/atmospherics/pipe/simple/heat_exchanging/junction{
 	dir = 1
@@ -23916,7 +23916,7 @@
 	dir = 1
 	},
 /turf/simulated/shuttle/floor/black,
-/area/surface/outside/plains/outpost)
+/area/shuttle/shuttle3/start)
 "Tq" = (
 /obj/effect/floor_decal/borderfloor/corner,
 /obj/effect/floor_decal/corner/orange/bordercorner,
@@ -24014,7 +24014,7 @@
 	dir = 8
 	},
 /turf/simulated/shuttle/wall/voidcraft/blue,
-/area/surface/outside/plains/outpost)
+/area/shuttle/shuttle3/start)
 "Ty" = (
 /obj/machinery/shower,
 /obj/structure/curtain/open/shower,
@@ -24218,7 +24218,7 @@
 	pixel_x = -32
 	},
 /turf/simulated/shuttle/floor/black,
-/area/surface/outside/plains/outpost)
+/area/shuttle/shuttle3/start)
 "TS" = (
 /obj/machinery/light{
 	dir = 8
@@ -24249,7 +24249,7 @@
 	pixel_x = 32
 	},
 /turf/simulated/shuttle/floor/black,
-/area/surface/outside/plains/outpost)
+/area/shuttle/shuttle3/start)
 "TV" = (
 /obj/machinery/light/small,
 /turf/simulated/floor/plating,
@@ -24397,7 +24397,7 @@
 "Uj" = (
 /obj/structure/bed/chair/shuttle,
 /turf/simulated/shuttle/floor/black,
-/area/surface/outside/plains/outpost)
+/area/shuttle/shuttle3/start)
 "Uk" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 9
@@ -24945,7 +24945,7 @@
 	health = 1e+006
 	},
 /turf/simulated/floor,
-/area/surface/outside/plains/outpost)
+/area/shuttle/shuttle3/start)
 "Vj" = (
 /obj/effect/floor_decal/corner/white{
 	dir = 6
@@ -24962,13 +24962,13 @@
 "Vl" = (
 /obj/machinery/door/airlock/voidcraft,
 /turf/simulated/shuttle/floor/black,
-/area/surface/outside/plains/outpost)
+/area/shuttle/shuttle3/start)
 "Vm" = (
 /obj/machinery/shuttle_sensor{
 	id_tag = "shuttle3sens_exp_psg"
 	},
 /turf/simulated/shuttle/wall/voidcraft,
-/area/surface/outside/plains/outpost)
+/area/shuttle/shuttle3/start)
 "Vn" = (
 /obj/effect/floor_decal/steeldecal/steel_decals5,
 /obj/effect/floor_decal/steeldecal/steel_decals5{
@@ -25046,7 +25046,7 @@
 	pixel_y = 32
 	},
 /turf/simulated/shuttle/floor/black,
-/area/surface/outside/plains/outpost)
+/area/shuttle/shuttle3/start)
 "Vt" = (
 /obj/machinery/button/remote/blast_door/radproof{
 	name = "Engine Monitoring Room Blast Doors";
@@ -25083,7 +25083,7 @@
 	dir = 1
 	},
 /turf/simulated/shuttle/floor/black,
-/area/surface/outside/plains/outpost)
+/area/shuttle/shuttle3/start)
 "Vy" = (
 /obj/structure/cable/cyan{
 	icon_state = "1-2"
@@ -25293,7 +25293,7 @@
 	pixel_y = 3
 	},
 /turf/simulated/shuttle/floor/black,
-/area/surface/outside/plains/outpost)
+/area/shuttle/shuttle3/start)
 "VT" = (
 /obj/structure/table/steel,
 /obj/random/junk,
@@ -25481,7 +25481,7 @@
 /area/surface/outpost/main/laundry)
 "Wk" = (
 /turf/simulated/shuttle/wall/voidcraft/hard_corner,
-/area/surface/outside/plains/outpost)
+/area/shuttle/shuttle3/start)
 "Wl" = (
 /obj/machinery/atmospherics/unary/vent_scrubber/on{
 	dir = 8
@@ -25548,7 +25548,7 @@
 "Ws" = (
 /obj/structure/flight_left,
 /turf/simulated/shuttle/floor/black,
-/area/surface/outside/plains/outpost)
+/area/shuttle/shuttle3/start)
 "Wt" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
@@ -25564,7 +25564,7 @@
 	my_sensors = list("shuttle3sens_exp"="Exterior Environment","shuttle3sens_exp_int"="Cargo Area","shuttle3sens_exp_psg"="Passenger Area")
 	},
 /turf/simulated/shuttle/floor/black,
-/area/surface/outside/plains/outpost)
+/area/shuttle/shuttle3/start)
 "Wv" = (
 /obj/structure/flight_right,
 /obj/machinery/button/remote/airlock{
@@ -25577,7 +25577,7 @@
 	specialfunctions = 4
 	},
 /turf/simulated/shuttle/floor/black,
-/area/surface/outside/plains/outpost)
+/area/shuttle/shuttle3/start)
 "Ww" = (
 /obj/effect/floor_decal/borderfloor/corner{
 	dir = 8
@@ -25682,7 +25682,7 @@
 	},
 /obj/structure/window/reinforced,
 /turf/simulated/shuttle/plating,
-/area/surface/outside/plains/outpost)
+/area/shuttle/shuttle3/start)
 "WG" = (
 /obj/structure/flora/pottedplant/tropical,
 /turf/simulated/floor/tiled,
@@ -26045,7 +26045,7 @@
 	},
 /obj/structure/window/reinforced,
 /turf/simulated/shuttle/plating,
-/area/surface/outside/plains/outpost)
+/area/shuttle/shuttle3/start)
 "Xo" = (
 /obj/machinery/door/firedoor/glass,
 /obj/machinery/door/airlock/glass_external/public{
@@ -26090,7 +26090,7 @@
 	health = 1e+006
 	},
 /turf/simulated/shuttle/plating,
-/area/surface/outside/plains/outpost)
+/area/shuttle/shuttle3/start)
 "Xs" = (
 /obj/structure/bed/chair{
 	dir = 1

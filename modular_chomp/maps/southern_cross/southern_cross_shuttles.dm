@@ -1,3 +1,46 @@
+// The carrier and its docked shuttles are temporarily not loaded.
+/datum/shuttle/autodock/ferry/exploration
+	defer_initialisation = TRUE
+
+/datum/shuttle/autodock/overmap/stargazer
+	defer_initialisation = TRUE
+
+/datum/shuttle/autodock/overmap/baby_mammoth
+	defer_initialisation = TRUE
+
+/datum/shuttle/autodock/overmap/ursula
+	defer_initialisation = TRUE
+
+/datum/shuttle/autodock/overmap/needle
+	defer_initialisation = TRUE
+
+/datum/shuttle/autodock/overmap/echidna
+	defer_initialisation = TRUE
+
+/obj/effect/shuttle_landmark/southern_cross/shuttle3_surface
+	name = "Sif Plains Outpost"
+	landmark_tag = "shuttle3_surface"
+	base_area = /area/surface/outside/plains/outpost
+	base_turf = /turf/simulated/floor/outdoors/dirt/sif/planetuse
+
+/datum/shuttle/autodock/web_shuttle/shuttle3
+	current_location = "shuttle3_surface"
+
+/datum/shuttle_destination/shuttle3/root
+	name = "Sif Plains Outpost"
+	my_landmark = "shuttle3_surface"
+	preferred_interim_tag = "shuttle3_sky_transit"
+	announcer = "Outpost Automated ATC"
+	routes_to_make = list(
+		/datum/shuttle_destination/shuttle3/sky = 10 SECONDS
+	)
+
+/datum/shuttle_destination/shuttle3/root/get_arrival_message()
+	return "Attention, [master.my_shuttle.visible_name] has arrived to the Sif Plains Outpost."
+
+/datum/shuttle_destination/shuttle3/root/get_departure_message()
+	return "Attention, [master.my_shuttle.visible_name] has departed the Sif Plains Outpost."
+
 // default shuttle roof type - blanket define our shuttle area ceiling type, we have multi-Zs and the default is none.
 /turf/simulated/floor/reinforced/airless/shuttleroof
 	// A special type just to make sure we don't delete airless reinforced when shuttles depart
