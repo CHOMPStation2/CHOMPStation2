@@ -1657,6 +1657,8 @@
 				)
 
 /obj/structure/loot_pile/mecha/gygax/dark/adv/blackhole
+	name = "singularity vulture wreck"
+	desc = "The remains of a Black Hole combat automata."
 	icon = 'modular_chomp/icons/blackhole/blackhole32x32.dmi'
 	icon_state = "mech2_wreck"
 
@@ -2031,6 +2033,8 @@ GLOBAL_LIST_INIT(obelisk_lure_messages, list(
 	var/list/rocketdoggy = list(/obj/item/projectile/energy/homing_bolt/microrocket,/obj/item/projectile/energy/homing_bolt/microrocket,/obj/item/projectile/energy/homing_bolt/microrocket,/obj/item/projectile/energy/homing_bolt/microrocket,/obj/item/projectile/arc/explosive_rocket/rocket/bh1,/obj/item/projectile/arc/explosive_rocket/rocket/bh1,/obj/item/projectile/arc/explosive_rocket/rocket/bh1,/obj/item/projectile/arc/explosive_rocket/rocket/bh1)
 
 /obj/structure/loot_pile/mecha/gygax/dark/adv/blackhole/doggy
+	name = "BhX. 08 mobile artillery platform wreck"
+	desc = "The remains of a Black Hole combat automata."
 	icon = 'modular_chomp/icons/blackhole/blackhole128x92.dmi'
 	icon_state = "rocketdoggy-wreck"
 	pixel_x = -48
@@ -2319,6 +2323,8 @@ GLOBAL_LIST_INIT(obelisk_lure_messages, list(
 	ai_holder_type = /datum/ai_holder/simple_mob/merc/ranged/sniper/blackhole/gwolf
 
 /obj/structure/loot_pile/mecha/gygax/dark/adv/blackhole/gewehrwolf
+	name = "BhX. 07 gewehrwolf wreck"
+	desc = "The remains of a Black Hole combat automata."
 	icon = 'modular_chomp/icons/blackhole/blackhole64x32.dmi'
 	icon_state = "gwolf_wreck"
 	pixel_x = -16
@@ -2875,13 +2881,13 @@ GLOBAL_LIST_INIT(obelisk_lure_messages, list(
 	icon = 'modular_chomp/icons/blackhole/pre-gattening-misc.dmi'
 	icon_state = "grenade"
 	fire_sound = 'sound/weapons/serdy/recoilless.ogg'
-	damage = 90
+	damage = 130
 	speed = 1
 	mob_bonus_damage = 300
 	light_range = 3
 	light_power = 3
 	light_color = "#FFB25B"
-	armor_penetration = 100
+	armor_penetration = 25
 
 /obj/item/projectile/explosive_rocket/blackhole/on_impact(turf/T)
 	new /obj/effect/explosion(T) // Weak explosions don't produce this on their own, apparently.
@@ -2920,7 +2926,7 @@ GLOBAL_LIST_INIT(obelisk_lure_messages, list(
 	icon_state = "energy_darkpulse"
 	fire_sound = 'sound/weapons/serdy/plasma2.ogg'
 	damage = 35
-	armor_penetration = 30
+	armor_penetration = 10
 	speed = 1.2
 	damage_type = BURN
 	check_armour = "laser"
@@ -2939,7 +2945,7 @@ GLOBAL_LIST_INIT(obelisk_lure_messages, list(
 	icon_state = "energy_darkpulse"
 	fire_sound = 'sound/weapons/serdy/plasma2.ogg'
 	damage = 10
-	armor_penetration = 30
+	armor_penetration = 10
 	speed = 1.5
 	damage_type = BURN
 	check_armour = "laser"
@@ -2978,7 +2984,7 @@ GLOBAL_LIST_INIT(obelisk_lure_messages, list(
 	fire_sound = 'sound/weapons/serdy/plasma4.ogg'
 	damage = 40	//halved from normal
 	mob_bonus_damage = 50
-	armor_penetration = 50
+	armor_penetration = 20
 	light_range = 3
 	light_power = 3
 	light_color = "#0066FF"

@@ -1,0 +1,5 @@
+author: "SilencedMP5A5"
+delete-after: True
+changes:
+  - balance: "Made a few projectiles less punishing"
+  - bugfix: "Fixed the rocket and gewehrwolf wrecks examine text using the gygax wrecks"

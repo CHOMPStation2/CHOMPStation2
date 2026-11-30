@@ -1,4 +1,4 @@
 author: "CHOMPStation2StaffMirrorBot"
 delete-after: True
 changes:
-  - bugfix: "juke build mapmerge install on linux"
+  - bugfix: "hides robot modules when their robot area matches VR"
