@@ -15238,7 +15238,7 @@
 /obj/machinery/atmospherics/unary/vent_pump/high_volume{
 	dir = 1;
 	frequency = 1381;
-	id_tag = "shuttle3_pump"
+	id_tag = "shuttle3_pump_surface"
 	},
 /turf/simulated/shuttle/floor/black,
 /area/shuttle/shuttle3/start)
@@ -20201,7 +20201,7 @@
 /obj/machinery/atmospherics/unary/vent_pump/high_volume{
 	dir = 1;
 	frequency = 1381;
-	id_tag = "shuttle3_pump"
+	id_tag = "shuttle3_pump_surface"
 	},
 /obj/structure/closet/emcloset,
 /turf/simulated/shuttle/floor/black,
@@ -20629,7 +20629,7 @@
 /obj/machinery/access_button{
 	command = "cycle_interior";
 	frequency = 1381;
-	master_tag = "shuttle3_shuttle";
+	master_tag = "shuttle3_shuttle_surface";
 	name = "interior access button";
 	pixel_y = -26
 	},
@@ -20807,7 +20807,7 @@
 /obj/machinery/access_button{
 	command = "cycle_exterior";
 	frequency = 1381;
-	master_tag = "shuttle3_shuttle";
+	master_tag = "shuttle3_shuttle_surface";
 	name = "exterior access button";
 	pixel_y = 26
 	},
@@ -21381,16 +21381,16 @@
 	},
 /obj/machinery/embedded_controller/radio/airlock/docking_port{
 	frequency = 1381;
-	id_tag = "shuttle3_shuttle";
+	id_tag = "shuttle3_shuttle_surface";
 	pixel_y = 26;
-	tag_airpump = "shuttle3_pump";
-	tag_chamber_sensor = "shuttle3_sensor";
-	tag_exterior_door = "shuttle3_outer";
-	tag_interior_door = "shuttle3_inner"
+	tag_airpump = "shuttle3_pump_surface";
+	tag_chamber_sensor = "shuttle3_sensor_surface";
+	tag_exterior_door = "shuttle3_outer_surface";
+	tag_interior_door = "shuttle3_inner_surface"
 	},
 /obj/machinery/atmospherics/unary/vent_pump/high_volume{
 	frequency = 1381;
-	id_tag = "shuttle3_pump"
+	id_tag = "shuttle3_pump_surface"
 	},
 /turf/simulated/shuttle/floor/black,
 /area/shuttle/shuttle3/start)
@@ -21407,11 +21407,11 @@
 	},
 /obj/machinery/atmospherics/unary/vent_pump/high_volume{
 	frequency = 1381;
-	id_tag = "shuttle3_pump"
+	id_tag = "shuttle3_pump_surface"
 	},
 /obj/machinery/airlock_sensor{
 	frequency = 1381;
-	id_tag = "shuttle3_sensor";
+	id_tag = "shuttle3_sensor_surface";
 	pixel_y = 28
 	},
 /turf/simulated/shuttle/floor/black,
@@ -27270,7 +27270,7 @@
 /area/shuttle/shuttle3/start)
 "bat" = (
 /obj/machinery/computer/shuttle_control/web/shuttle3{
-	my_doors = list("expshuttle3_door_L"="Port Cargo","shuttle3_outer"="Airlock Outer","shuttle3_inner"="Airlock Inner","expshuttle3_door_cargo"="Cargo Hatch");
+	my_doors = list("expshuttle3_door_L"="Port Cargo","shuttle3_outer_surface"="Airlock Outer","shuttle3_inner_surface"="Airlock Inner","expshuttle3_door_cargo"="Cargo Hatch");
 	my_sensors = list("shuttle3sens_exp"="Exterior Environment","shuttle3sens_exp_int"="Cargo Area","shuttle3sens_exp_psg"="Passenger Area")
 	},
 /turf/simulated/shuttle/floor/black,
