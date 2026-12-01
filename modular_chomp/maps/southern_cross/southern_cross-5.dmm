@@ -27,6 +27,9 @@
 "aae" = (
 /turf/simulated/floor/plating,
 /area/surface/outpost/security/maa)
+"aaf" = (
+/turf/simulated/wall/r_wall,
+/area/surface/outpost/main/first_aid)
 "aag" = (
 /obj/machinery/conveyor{
 	id = "mining_internal"
@@ -289,6 +292,9 @@
 /obj/effect/mist,
 /turf/simulated/floor/water/pool,
 /area/surface/outpost/civilian/sauna)
+"aaE" = (
+/turf/simulated/wall,
+/area/surface/outpost/main/first_aid)
 "aaF" = (
 /obj/effect/floor_decal/borderfloor{
 	dir = 8
@@ -518,6 +524,12 @@
 	},
 /turf/simulated/floor/tiled,
 /area/surface/outpost/main/airlock/right_three)
+"abc" = (
+/obj/machinery/door/firedoor/border_only,
+/obj/structure/window/reinforced/full,
+/obj/structure/grille,
+/turf/simulated/floor/plating,
+/area/surface/outpost/main/first_aid)
 "abd" = (
 /obj/machinery/atmospherics/omni/mixer{
 	active_power_usage = 7500;
@@ -812,6 +824,15 @@
 /obj/item/extinguisher/mini,
 /turf/simulated/floor/tiled,
 /area/surface/outpost/mining_main)
+"abF" = (
+/obj/machinery/door/firedoor/border_only,
+/obj/structure/window/reinforced/full,
+/obj/structure/grille,
+/obj/structure/window/reinforced{
+	dir = 8
+	},
+/turf/simulated/floor/plating,
+/area/surface/outpost/main/first_aid)
 "abG" = (
 /obj/effect/floor_decal/industrial/outline/red,
 /turf/simulated/floor/tiled/monotile,
@@ -821,7 +842,7 @@
 	pixel_y = 24
 	},
 /turf/simulated/floor/plating,
-/area/surface/outpost/main/exploration)
+/area/surface/outpost/main/first_aid)
 "abI" = (
 /obj/effect/floor_decal/industrial/warning/corner{
 	dir = 1
@@ -1453,7 +1474,7 @@
 	},
 /obj/machinery/door/firedoor/multi_tile/glass,
 /turf/simulated/floor/tiled/monotile,
-/area/surface/outpost/main/exploration)
+/area/surface/outpost/main/first_aid)
 "acZ" = (
 /obj/structure/snowman{
 	name = "Frosty"
@@ -3063,7 +3084,7 @@
 /obj/structure/grille,
 /obj/structure/window/reinforced,
 /turf/simulated/floor/plating,
-/area/surface/outpost/main/exploration)
+/area/surface/outpost/main/first_aid)
 "agb" = (
 /turf/simulated/floor/reinforced,
 /area/surface/outpost/main/exploration/containment)
@@ -3585,7 +3606,7 @@
 	dir = 1
 	},
 /turf/simulated/floor/plating,
-/area/surface/outpost/main/exploration)
+/area/surface/outpost/main/first_aid)
 "ahi" = (
 /obj/machinery/atmospherics/unary/vent_pump/on{
 	dir = 8
@@ -4489,7 +4510,7 @@
 	icon_state = "pipe-c"
 	},
 /turf/simulated/floor/plating,
-/area/surface/outpost/main/exploration)
+/area/surface/outpost/main/first_aid)
 "aiS" = (
 /obj/machinery/light{
 	dir = 1
@@ -6462,7 +6483,7 @@
 "amx" = (
 /obj/machinery/light_construct,
 /turf/simulated/floor/plating,
-/area/surface/outpost/main/exploration)
+/area/surface/outpost/main/first_aid)
 "amy" = (
 /obj/effect/floor_decal/steeldecal/steel_decals5,
 /obj/effect/floor_decal/steeldecal/steel_decals5{
@@ -7422,7 +7443,7 @@
 	},
 /obj/structure/table,
 /turf/simulated/floor/plating,
-/area/surface/outpost/main/exploration)
+/area/surface/outpost/main/first_aid)
 "aop" = (
 /obj/structure/waterfall,
 /obj/structure/waterfall/mist,
@@ -8406,7 +8427,7 @@
 /area/surface/outpost/main/exploration)
 "aqm" = (
 /turf/simulated/floor/plating,
-/area/surface/outpost/main/exploration)
+/area/surface/outpost/main/first_aid)
 "aqn" = (
 /obj/effect/floor_decal/steeldecal/steel_decals5{
 	dir = 4
@@ -9129,7 +9150,7 @@
 	dir = 4
 	},
 /turf/simulated/floor/tiled/monotile,
-/area/surface/outpost/main/exploration)
+/area/surface/outpost/main/first_aid)
 "arJ" = (
 /mob/living/simple_mob/vore/leopardmander,
 /turf/simulated/mineral/floor/ignore_mapgen/sif,
@@ -10031,7 +10052,7 @@
 	icon_state = "4-8"
 	},
 /turf/simulated/floor/plating,
-/area/surface/outpost/main/exploration)
+/area/surface/outpost/main/first_aid)
 "atp" = (
 /obj/effect/floor_decal/steeldecal/steel_decals_central6,
 /turf/simulated/floor/tiled/monotile,
@@ -12241,7 +12262,7 @@
 	dir = 9
 	},
 /turf/simulated/floor/plating,
-/area/surface/outpost/main/exploration)
+/area/surface/outpost/main/first_aid)
 "axB" = (
 /obj/effect/floor_decal/industrial/loading{
 	dir = 4
@@ -16248,7 +16269,7 @@
 "aFx" = (
 /obj/random/trash,
 /turf/simulated/floor/plating,
-/area/surface/outpost/main/exploration)
+/area/surface/outpost/main/first_aid)
 "aFy" = (
 /obj/machinery/recharge_station,
 /obj/effect/floor_decal/borderfloor{
@@ -20313,7 +20334,7 @@
 	dir = 8
 	},
 /turf/simulated/floor/plating,
-/area/surface/outpost/main/exploration)
+/area/surface/outpost/main/first_aid)
 "aNp" = (
 /obj/machinery/atmospherics/pipe/manifold/hidden/supply{
 	dir = 1
@@ -20439,7 +20460,7 @@
 	},
 /obj/structure/disposalpipe/segment,
 /turf/simulated/floor/plating,
-/area/surface/outpost/main/exploration)
+/area/surface/outpost/main/first_aid)
 "aNy" = (
 /obj/effect/overlay/snow/floor,
 /obj/machinery/vending/snack,
@@ -20860,7 +20881,7 @@
 	dir = 4
 	},
 /turf/simulated/floor/plating,
-/area/surface/outpost/main/exploration)
+/area/surface/outpost/main/first_aid)
 "aOp" = (
 /obj/machinery/alarm{
 	dir = 8;
@@ -22835,7 +22856,7 @@
 	icon_state = "0-4"
 	},
 /turf/simulated/floor/plating,
-/area/surface/outpost/main/exploration)
+/area/surface/outpost/main/first_aid)
 "aRJ" = (
 /obj/effect/floor_decal/borderfloor{
 	dir = 1
@@ -22921,7 +22942,7 @@
 	pixel_x = 25
 	},
 /turf/simulated/floor/plating,
-/area/surface/outpost/main/exploration)
+/area/surface/outpost/main/first_aid)
 "aRT" = (
 /obj/machinery/atmospherics/pipe/simple/heat_exchanging{
 	dir = 8
@@ -23694,7 +23715,7 @@
 "aTC" = (
 /obj/structure/table,
 /turf/simulated/floor/plating,
-/area/surface/outpost/main/exploration)
+/area/surface/outpost/main/first_aid)
 "aTD" = (
 /obj/structure/fence{
 	dir = 8
@@ -23873,7 +23894,7 @@
 	dir = 4
 	},
 /turf/simulated/floor/plating,
-/area/surface/outpost/main/exploration)
+/area/surface/outpost/main/first_aid)
 "aTS" = (
 /obj/machinery/light{
 	dir = 8
@@ -23905,7 +23926,7 @@
 	pixel_x = -32
 	},
 /turf/simulated/floor/plating,
-/area/surface/outpost/main/exploration)
+/area/surface/outpost/main/first_aid)
 "aTX" = (
 /obj/machinery/door/firedoor/border_only,
 /obj/structure/window/reinforced/full,
@@ -24117,7 +24138,7 @@
 	},
 /obj/structure/disposalpipe/segment,
 /turf/simulated/floor/plating,
-/area/surface/outpost/main/exploration)
+/area/surface/outpost/main/first_aid)
 "aUs" = (
 /obj/machinery/door/firedoor/border_only,
 /obj/structure/window/reinforced/full,
@@ -24664,7 +24685,7 @@
 	dir = 8
 	},
 /turf/simulated/floor/plating,
-/area/surface/outpost/main/exploration)
+/area/surface/outpost/main/first_aid)
 "aVt" = (
 /obj/machinery/button/remote/blast_door/radproof{
 	name = "Engine Monitoring Room Blast Doors";
@@ -26981,7 +27002,7 @@
 	pixel_y = 21
 	},
 /turf/simulated/floor/plating,
-/area/surface/outpost/main/exploration)
+/area/surface/outpost/main/first_aid)
 "aZM" = (
 /obj/effect/floor_decal/steeldecal/steel_decals4{
 	dir = 5
@@ -63690,11 +63711,11 @@ aOd
 abM
 aPM
 aGJ
-aed
-aed
-aed
-aIp
-aIp
+abF
+abF
+abF
+aaf
+aaf
 apj
 aZE
 aha
@@ -63952,8 +63973,8 @@ aoo
 aTC
 aTC
 aTW
-aIp
-aIp
+aaf
+aaf
 apj
 aAN
 aha
@@ -64205,14 +64226,14 @@ aqT
 aEV
 atx
 aXU
-aqT
+aaE
 aZL
 aqm
 aqm
 aqm
 aRI
-aIp
-aIp
+aaf
+aaf
 aLW
 aha
 aha
@@ -64463,14 +64484,14 @@ aqT
 aEi
 aSX
 aef
-aqT
+aaE
 abH
 aqm
 aqm
 aqm
 atn
 amx
-aIp
+aaf
 aLW
 aha
 aha
@@ -64721,7 +64742,7 @@ apd
 aGC
 aSX
 aqI
-aWQ
+abc
 aqm
 aTR
 aqm
@@ -65495,7 +65516,7 @@ aGo
 auJ
 aFG
 aHi
-aWQ
+abc
 aqm
 aqm
 aqm
@@ -65753,7 +65774,7 @@ aGB
 auJ
 aFG
 akE
-aqT
+aaE
 aqm
 aqm
 aFx
@@ -66011,7 +66032,7 @@ aGS
 agS
 aFT
 akE
-aqT
+aaE
 ahh
 aqm
 aqm
@@ -66269,7 +66290,7 @@ aQW
 aQW
 aEa
 akA
-aqT
+aaE
 aqm
 aqm
 aqm
@@ -66527,12 +66548,12 @@ aZv
 aKy
 aHk
 agZ
-aqT
-aqT
-aWQ
-aWQ
-aWQ
-aqT
+aaE
+aaE
+abc
+abc
+abc
+aaE
 akx
 ajO
 atu
