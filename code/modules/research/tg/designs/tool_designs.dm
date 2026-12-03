@@ -116,7 +116,7 @@
 
 /datum/design_techweb/minihoe
 	name = "mini hoe"
-	desc = "It's used for removing weeds or scratching your back."
+	desc = "It's used for removing weeds, or scratching your back."
 	id = "spade"
 	build_type = AUTOLATHE | PROTOLATHE
 	materials = list(MAT_STEEL = MATERIAL_COST(0.3125))
@@ -317,17 +317,6 @@
 		RND_CATEGORY_TOOLS + RND_SUBCATEGORY_TOOLS_JANITORIAL
 	)
 
-/datum/design_techweb/springtrap
-	name = "spring trap kit"
-	desc = "A mechanically activated spring trap. Low-tech, but reliable."
-	build_type = AUTOLATHE | PROTOLATHE
-	materials = list(MAT_STEEL = MATERIAL_COST(9.375))
-	id = "springtrap"
-	build_path = /obj/item/spring_trap_kit
-	category = list(
-		RND_CATEGORY_TOOLS + RND_SUBCATEGORY_TOOLS_JANITORIAL
-	)
-
 /datum/design_techweb/experimental_welder
 	name = "Experimental welding tool"
 	desc = "A welding tool that generate fuel for itself."
@@ -436,7 +425,7 @@
 	name = "Analyzer"
 	desc = "A hand-held environmental scanner which reports current gas levels."
 	id = "atmosanalyzer"
-	build_type = PROTOLATHE
+	build_type = PROTOLATHE | AUTOLATHE
 	// req_tech = list(TECH_ENGINEERING = 2)
 	materials = list(MAT_STEEL = MATERIAL_COST(0.1), MAT_GLASS = MATERIAL_COST(0.05))
 	build_path = /obj/item/analyzer

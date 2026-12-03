@@ -1,0 +1,6 @@
+2026-12-01:
+  Guti:
+  - bugfix: Fixes chem allergy traits being allowed to synthetics
+2026-12-02:
+  CHOMPStation2StaffMirrorBot:
+  - bugfix: sensors with data no longer showing

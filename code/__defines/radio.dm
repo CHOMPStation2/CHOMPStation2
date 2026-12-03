@@ -79,6 +79,7 @@ On the map:
 #define DISPLAY_FREQ 1435
 #define ALERT_FREQ 1437
 #define PUMPS_FREQ 1439
+#define ATMOMETER_FREQ 1444
 #define BEACON_FREQ 1445
 #define AMAG_ELE_FREQ 1449
 #define TRACK_IMP_FREQ 1451
@@ -95,8 +96,8 @@ On the map:
 #define ATC_FREQ 1477
 #define CULTURE_FREQ 1479
 
-#define BDCM_FREQ 1483 // CHOMPAdd
-#define OUT_FREQ 1367 // CHOMPAdd
+#define BDCM_FREQ 1483
+#define OUT_FREQ 1367
 
 #define LOCKED_COM_FREQ 1481
 
