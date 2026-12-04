@@ -4,3 +4,18 @@
 2026-12-02:
   CHOMPStation2StaffMirrorBot:
   - bugfix: sensors with data no longer showing
+2026-12-03:
+  CHOMPStation2StaffMirrorBot:
+  - rscadd: suit sensor implant for the crew montioring console
+  - rscadd: added a weight for randomized suit sensors on new suits, so they lean
+      towards binary/vitals but not tracking
+  - code_imp: changed a few global procs into carbon-level procs, with human level
+      overrides
+  - code_imp: Changed a bunch of integers for suit sensors to be defines instead
+  - refactor: Rewrote how the crew monitor console gets and compiles it's list, turning
+      2 iterative loops into just 1
+  - code_imp: Snipped hanging data from a list in noise/ore.dm, saving a bit of memory.
+  - bugfix: base types spawning from random hat crates
+  Will:
+  - bugfix: Personal crafting menu properly checks material stack type when it lacks
+      enough material in the initial stack of material used.
