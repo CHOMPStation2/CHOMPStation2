@@ -125,7 +125,7 @@
 	name = "short jump console"
 	shuttle_tag = "Space Bus"
 
-//POI Junker
+/* //POI Junker
 /datum/shuttle/autodock/overmap/junker
 	name = "Junker"
 	warmup_time = 4
@@ -146,6 +146,7 @@
 	name = "short jump console"
 	shuttle_tag = "Junker"
 
+*/ //Temp removal of Junker
 /*POI Temp removal so I can properly add it in it's own PR
 /datum/shuttle/autodock/overmap/phoenix
 	name = "Phoenix"
@@ -167,4 +168,3 @@
 	name = "short jump console"
 	shuttle_tag = "phoenix"
 */
-

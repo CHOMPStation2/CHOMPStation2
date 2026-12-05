@@ -1,3 +1,19 @@
+// There was a reference for disabling inits for shuttles, so I hope this works properly
+/datum/shuttle/autodock/overmap/stargazer
+	defer_initialisation = TRUE
+
+/datum/shuttle/autodock/overmap/baby_mammoth
+	defer_initialisation = TRUE
+
+/datum/shuttle/autodock/overmap/ursula
+	defer_initialisation = TRUE
+
+/datum/shuttle/autodock/overmap/needle
+	defer_initialisation = TRUE
+
+/datum/shuttle/autodock/overmap/echidna
+	defer_initialisation = TRUE
+
 // default shuttle roof type - blanket define our shuttle area ceiling type, we have multi-Zs and the default is none.
 /turf/simulated/floor/reinforced/airless/shuttleroof
 	// A special type just to make sure we don't delete airless reinforced when shuttles depart
