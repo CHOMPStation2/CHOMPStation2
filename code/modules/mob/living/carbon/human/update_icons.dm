@@ -1010,7 +1010,7 @@ GLOBAL_LIST_EMPTY(damage_icon_parts) //see UpdateDamageIcon()
 	remove_layer(TAIL_UPPER_LAYER_LOW)
 	remove_layer(TAIL_LOWER_LAYER)
 
-	var/tail_layer = ()
+	var/tail_layer = get_tail_layer()
 	if(src.tail_style && src.tail_style.clip_mask_state)
 		tail_layer = TAIL_UPPER_LAYER		// Use default, let clip mask handle everything
 
