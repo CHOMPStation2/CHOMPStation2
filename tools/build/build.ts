@@ -337,7 +337,7 @@ export const TgFontTarget = new Juke.Target({
 });
 
 export const MapMergePythonTarget = new Juke.Target({
-  inputs: ['tools/requirements.txt'],
+  inputs: ['dependencies.sh', 'tools/requirements.txt'],
   outputs: ['tools/.cache'],
   executes: async () => {
     if (process.platform === 'win32') {
