@@ -93,7 +93,7 @@
 		list(Z_NAME_SC_SURFACE),
 		list(Z_NAME_SC_SURFACE_MINE),
 		list(Z_NAME_SC_SURFACE_WILD),
-// 		list(Z_NAME_SC_MISC), // Temp disable
+		list(Z_NAME_SC_MISC),
 		list(Z_NAME_SC_CENTCOM),
 		list(Z_NAME_SC_TRANSIT),
 		list(Z_NAME_VR_WORLD_CH),
