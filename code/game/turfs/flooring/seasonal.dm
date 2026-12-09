@@ -61,40 +61,13 @@ GLOBAL_VAR(world_time_day)
 		if("winter")
 			grass_chance = 0
 			trees = "seasonalwinter"
-
-<<<<<<< HEAD
 			animals = "seasonalwinter" //CHOMPEdit
-=======
-			animal_types = list(
-				/mob/living/simple_mob/vore/rabbit/white = 40,
-				/mob/living/simple_mob/vore/redpanda = 10,
-				/mob/living/simple_mob/vore/wolf = 10,
-				/mob/living/simple_mob/vore/wolf/direwolf = 1,
-				/mob/living/simple_mob/vore/wolf/direwolf/dog = 1,
-				/mob/living/simple_mob/vore/otie/friendly = 2,
-				/mob/living/simple_mob/vore/otie/friendly/chubby = 1,
-				/mob/living/simple_mob/vore/otie/red/friendly = 1,
-				/mob/living/simple_mob/vore/otie/red/chubby = 1,
-				/mob/living/simple_mob/vore/squirrel = 20
-			)
-
->>>>>>> d24a1e7dde (fix some sunlight issues (#19915))
 			if(prob(snow_chance))
 				has_snow = TRUE
 			else
-				grass_types = list(
-					/obj/structure/flora/grass/both,
-					/obj/structure/flora/grass/brown,
-					/obj/structure/flora/grass/green,
-					/obj/structure/flora/bush
-				)
-
-<<<<<<< HEAD
-			grass = "seasonalwinter" //CHOMPEdit
-=======
+				grass = "seasonalwinter" //CHOMPEdit
 				grass_chance = 1
 				animal_chance = 0.1
->>>>>>> d24a1e7dde (fix some sunlight issues (#19915))
 
 	. = ..()
 
