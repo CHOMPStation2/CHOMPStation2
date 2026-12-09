@@ -635,6 +635,13 @@
 	},
 /turf/simulated/floor/outdoors/rocks/cetus,
 /area/maintenance/cetus/shallow/fp)
+"abw" = (
+/turf/unsimulated/mineral{
+	block_tele = 1;
+	blocks_nonghost_incorporeal = 1;
+	blocks_air = 1
+	},
+/area/crew_quarters/cetus/atrium/primary)
 "acq" = (
 /obj/structure/cable{
 	icon_state = "4-8"
@@ -3151,7 +3158,10 @@
 /obj/machinery/light/small/emergency{
 	dir = 4
 	},
-/turf/simulated/floor/redgrid,
+/turf/unsimulated/floor/redgrid/animated{
+	block_tele = 1;
+	blocks_nonghost_incorporeal = 1
+	},
 /area/security/nuke_storage)
 "bIf" = (
 /obj/machinery/door/airlock{
@@ -12516,7 +12526,10 @@
 /obj/structure/railing/overhang/hazard{
 	dir = 8
 	},
-/turf/simulated/floor/redgrid,
+/turf/unsimulated/floor/redgrid/animated{
+	block_tele = 1;
+	blocks_nonghost_incorporeal = 1
+	},
 /area/security/nuke_storage)
 "hjM" = (
 /obj/machinery/atmospherics/valve/digital/open{
@@ -16522,7 +16535,10 @@
 /obj/structure/railing/overhang/hazard{
 	dir = 8
 	},
-/turf/simulated/floor/redgrid,
+/turf/unsimulated/floor/redgrid/animated{
+	block_tele = 1;
+	blocks_nonghost_incorporeal = 1
+	},
 /area/security/nuke_storage)
 "jHG" = (
 /obj/effect/floor_decal/spline/plain,
@@ -25449,7 +25465,10 @@
 /obj/machinery/light/small/emergency{
 	dir = 1
 	},
-/turf/simulated/floor/redgrid,
+/turf/unsimulated/floor/redgrid/animated{
+	block_tele = 1;
+	blocks_nonghost_incorporeal = 1
+	},
 /area/security/nuke_storage)
 "oAP" = (
 /obj/structure/cable{
@@ -27464,7 +27483,10 @@
 "pOi" = (
 /obj/structure/railing/overhang/hazard,
 /obj/machinery/porta_turret/ai_defense,
-/turf/simulated/floor/redgrid,
+/turf/unsimulated/floor/redgrid/animated{
+	block_tele = 1;
+	blocks_nonghost_incorporeal = 1
+	},
 /area/security/nuke_storage)
 "pOF" = (
 /obj/structure/bed/chair/bay/comfy/yellow{
@@ -31784,7 +31806,10 @@
 /area/shuttle/escape_pod4/station)
 "sre" = (
 /obj/machinery/porta_turret/ai_defense,
-/turf/simulated/floor/redgrid,
+/turf/unsimulated/floor/redgrid/animated{
+	block_tele = 1;
+	blocks_nonghost_incorporeal = 1
+	},
 /area/security/nuke_storage)
 "srl" = (
 /obj/effect/floor_decal/spline/fancy/wood{
@@ -35754,7 +35779,10 @@
 /turf/simulated/floor/tiled,
 /area/engineering/Atmospherics_Chamber)
 "uFG" = (
-/turf/simulated/wall/r_wall,
+/turf/unsimulated/wall{
+	block_tele = 1;
+	blocks_nonghost_incorporeal = 1
+	},
 /area/security/nuke_storage)
 "uFN" = (
 /obj/machinery/light/yellowed,
@@ -36274,7 +36302,10 @@
 /area/maintenance/cetus/threecp)
 "uTi" = (
 /obj/structure/railing/overhang/hazard,
-/turf/simulated/floor/redgrid,
+/turf/unsimulated/floor/redgrid/animated{
+	block_tele = 1;
+	blocks_nonghost_incorporeal = 1
+	},
 /area/security/nuke_storage)
 "uTx" = (
 /obj/machinery/ai_status_display{
@@ -36879,7 +36910,10 @@
 	dir = 8
 	},
 /obj/structure/railing/overhang/hazard,
-/turf/simulated/floor/redgrid,
+/turf/unsimulated/floor/redgrid/animated{
+	block_tele = 1;
+	blocks_nonghost_incorporeal = 1
+	},
 /area/security/nuke_storage)
 "vmv" = (
 /turf/simulated/wall,
@@ -40499,7 +40533,10 @@
 /obj/structure/railing/overhang/hazard{
 	dir = 1
 	},
-/turf/simulated/floor/redgrid,
+/turf/unsimulated/floor/redgrid/animated{
+	block_tele = 1;
+	blocks_nonghost_incorporeal = 1
+	},
 /area/security/nuke_storage)
 "xtH" = (
 /obj/machinery/light{
@@ -40819,7 +40856,10 @@
 	c_tag = "COM - Vault Interior";
 	dir = 9
 	},
-/turf/simulated/floor/redgrid,
+/turf/unsimulated/floor/redgrid/animated{
+	block_tele = 1;
+	blocks_nonghost_incorporeal = 1
+	},
 /area/security/nuke_storage)
 "xFz" = (
 /obj/machinery/alarm{
@@ -41178,7 +41218,10 @@
 /area/quartermaster/storage)
 "xPI" = (
 /obj/machinery/light/small/emergency,
-/turf/simulated/floor/redgrid,
+/turf/unsimulated/floor/redgrid/animated{
+	block_tele = 1;
+	blocks_nonghost_incorporeal = 1
+	},
 /area/security/nuke_storage)
 "xPV" = (
 /obj/machinery/firealarm{
@@ -77375,9 +77418,9 @@ vNa
 seV
 xtp
 uFG
-lkl
-lkl
-lkl
+abw
+abw
+abw
 lkl
 aVY
 ooY
@@ -77633,9 +77676,9 @@ itv
 jHs
 bHF
 uFG
-iKN
-iKN
-iKN
+abw
+abw
+abw
 gxH
 aVY
 eTS
@@ -77891,9 +77934,9 @@ hjB
 xPI
 uFG
 uFG
-iKN
-iKN
-iKN
+abw
+abw
+abw
 etf
 aVY
 ooY
@@ -78148,10 +78191,10 @@ uFG
 uFG
 uFG
 uFG
-iKN
-iKN
-lkl
-gxH
+abw
+abw
+abw
+abw
 aVY
 ooY
 ooY
@@ -78404,12 +78447,12 @@ gxH
 iKN
 lkl
 iKN
-iKN
-iKN
-iKN
-iKN
-gxH
-gxH
+abw
+abw
+abw
+abw
+abw
+abw
 aVY
 ooY
 ooY
@@ -78662,12 +78705,12 @@ oYg
 rvQ
 lkl
 rvQ
-rvQ
-rvQ
-rvQ
-rvQ
-lkl
-gxH
+abw
+abw
+abw
+abw
+abw
+abw
 aVY
 ooY
 ooY
