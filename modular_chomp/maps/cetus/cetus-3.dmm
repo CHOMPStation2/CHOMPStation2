@@ -36650,10 +36650,6 @@
 	pixel_y = -9;
 	pixel_x = -17
 	},
-/obj/item/bikehorn/rubberducky/grey{
-	pixel_y = 38;
-	pixel_x = -6
-	},
 /obj/machinery/disposal/wall{
 	dir = 8;
 	pixel_x = 35

@@ -40398,7 +40398,6 @@
 /obj/structure/toilet/item{
 	dir = 8
 	},
-/obj/item/bikehorn/rubberducky/red,
 /obj/machinery/light/small{
 	dir = 4
 	},
@@ -53599,7 +53598,6 @@
 /obj/structure/toilet/item{
 	dir = 1
 	},
-/obj/item/bikehorn/rubberducky/pink,
 /obj/machinery/light/small,
 /obj/structure/disposalpipe/trunk{
 	dir = 1
@@ -58352,7 +58350,6 @@
 /obj/structure/toilet/item{
 	dir = 1
 	},
-/obj/item/bikehorn/rubberducky/white,
 /obj/machinery/light/small/fluorescent,
 /obj/structure/disposalpipe/trunk{
 	dir = 1
