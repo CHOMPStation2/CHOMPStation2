@@ -1,6 +1,0 @@
-author: "SilencedMP5A5"
-delete-after: True
-changes:
-  - balance: "rebalanced a couple projectiles"
-  - bugfix: "fixed the crashing"
-  - bugfix: "displacer rockets no longer displace things that should not be displaceable"
