@@ -192,7 +192,7 @@
 	icon = 'icons/mob/vore_shadekin.dmi'
 	icon_state = "spawner"
 
-	faction = "shadekin"
+	faction = FACTION_SHADEKIN
 	prob_spawn = 1
 	prob_fall = 1
 	//guard = 10 //Don't wander too far, to stay alive.
@@ -202,7 +202,7 @@
 
 /obj/cryogaia_away_spawner/wilds
 	name = "wilds Spawner"
-	faction = "shadekin"
+	faction = FACTION_SHADEKIN
 	prob_spawn = 100
 	prob_fall = 40
 	//guard = 10 //Don't wander too far, to stay alive.
@@ -217,7 +217,7 @@
 
 /obj/cryogaia_away_spawner/cryogaia
 	name = "wilds Spawner"
-	faction = "shadekin"
+	faction = FACTION_SHADEKIN
 	prob_spawn = 100
 	prob_fall = 40
 	//guard = 10 //Don't wander too far, to stay alive.
@@ -227,7 +227,7 @@
 
 /obj/tether_away_spawner/cryogaia_spiders
 	name = "Aggressive spider mobs"
-	faction = "spiders"
+	faction = FACTION_SPIDERS
 	prob_spawn = 100
 	prob_fall = 0
 	atmos_comp = 1

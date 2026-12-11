@@ -1,6 +1,6 @@
 /obj/tether_away_spawner/aggressivejunglemobs
 	name = "Aggressive mobs"
-	faction = "bird"
+	faction = FACTION_ANIMAL
 	prob_fall = 0
 	mobs_to_pick_from = list(
 		/mob/living/simple_mob/vore/bee = 5,
@@ -13,7 +13,7 @@
 
 /obj/tether_away_spawner/passivejunglemobs
 	name = "Passive mobs"
-	faction = "bird"
+	faction = FACTION_ANIMAL
 	prob_fall = 0
 	mobs_to_pick_from = list(
 		/mob/living/simple_mob/animal/passive/bird/parrot = 1,
@@ -36,7 +36,7 @@
 
 /obj/tether_away_spawner/fishmobs
 	name = "Fishes mobs"
-	faction = "bird"
+	faction = FACTION_ANIMAL
 	prob_fall = 0
 	mobs_to_pick_from = list(
 		/mob/living/simple_mob/animal/passive/fish/salmon = 3,
