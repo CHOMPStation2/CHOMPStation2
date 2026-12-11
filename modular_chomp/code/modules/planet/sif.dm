@@ -326,13 +326,9 @@
 		if(show_message)
 			to_chat(L, effect_message)
 
-/datum/weather/sif/downpour/process_effects()
-	..()
-	handle_lightning()
-
 // This gets called to do lightning periodically.
 // There is a seperate function to do the actual lightning strike, so that badmins can play with it.
-/datum/weather/sif/downpour/proc/handle_lightning()
+/datum/weather/sif/downpour/handle_weather_events()
 	if(world.time < next_lightning_strike)
 		return // It's too soon to strike again.
 	next_lightning_strike = world.time + rand(min_lightning_cooldown, max_lightning_cooldown)
@@ -397,13 +393,9 @@
 		if(show_message)
 			to_chat(L, effect_message)
 
-/datum/weather/sif/downpourfatal/process_effects()
-	..()
-	handle_lightning()
-
 // This gets called to do lightning periodically.
 // There is a seperate function to do the actual lightning strike, so that badmins can play with it.
-/datum/weather/sif/downpourfatal/proc/handle_lightning()
+/datum/weather/sif/downpourfatal/handle_weather_events()
 	if(world.time < next_lightning_strike)
 		return // It's too soon to strike again.
 	next_lightning_strike = world.time + rand(min_lightning_cooldown, max_lightning_cooldown)

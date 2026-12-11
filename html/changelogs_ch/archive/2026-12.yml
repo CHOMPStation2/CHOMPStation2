@@ -25,3 +25,22 @@
 2026-12-07:
   CHOMPStation2StaffMirrorBot:
   - code_imp: have bootsrap handle python minor version diffs
+2026-12-10:
+  CHOMPStation2StaffMirrorBot:
+  - bugfix: some sunlight issues on TurfChange
+  - qol: removes case insensitivity on emote input
+2026-12-11:
+  CHOMPStation2StaffMirrorBot:
+  - bugfix: protean radio bug
+  - bugfix: some robot modules no longer moving items into their contents
+  Ignus 'Vam:
+  - qol: makes armor protection much easier to understand.
+  SilencedMP5A5:
+  - balance: rebalanced a couple projectiles
+  - bugfix: fixed the crashing
+  - bugfix: displacer rockets no longer displace things that should not be displaceable
+  Will:
+  - bugfix: Fixes small weather sound issue in new subsystem
+  Will, Kash:
+  - code_imp: Greatly optimizes weather effects by handling them in a subsystem
+  - bugfix: spawn object menu options like spawn count and direction work properly

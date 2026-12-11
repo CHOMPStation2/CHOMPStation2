@@ -1504,7 +1504,7 @@
 	icon_living = "soldier-lmg"
 	icon_state = "soldier-lmg"
 
-	loot_list = null
+	loot_list = list(/obj/item/gun/projectile/automatic/serdy/zvir = 15, /obj/item/ammo_magazine/zvir = 25, /obj/item/ammo_magazine/zvir = 15, /obj/item/ammo_magazine/zvir = 10)
 	projectiletype = /obj/item/projectile/bullet/rifle/a545/bh1
 	projectilesound = 'sound/weapons/serdy/strela.ogg'
 	projectile_dispersion = 7
@@ -1534,7 +1534,8 @@
 	icon_living = "soldier-hmg"
 	icon_state = "soldier-hmg"
 
-	loot_list = null
+	loot_list = list(/obj/item/gun/projectile/automatic/serdy/zvir = 15, /obj/item/ammo_magazine/zvir = 25, /obj/item/ammo_magazine/zvir = 15, /obj/item/ammo_magazine/zvir = 10)
+
 	projectiletype = /obj/item/projectile/bullet/rifle/a545/bh2
 	projectilesound = 'sound/weapons/serdy/strela.ogg'
 	projectile_dispersion = 7
@@ -2581,7 +2582,7 @@ GLOBAL_LIST_INIT(obelisk_lure_messages, list(
 	wander = TRUE
 	intelligence_level = AI_SMART
 	threaten_delay = 1 SECONDS
-	use_astar = TRUE
+	use_astar = FALSE //disabling this here too to be safe :>
 	pointblank = TRUE
 	firing_lanes = TRUE
 	violent_breakthrough = TRUE
@@ -2598,7 +2599,7 @@ GLOBAL_LIST_INIT(obelisk_lure_messages, list(
 	firing_lanes = TRUE
 	intelligence_level = AI_SMART
 	threaten_delay = 1 SECONDS
-	use_astar = TRUE
+	use_astar = FALSE //disabling this here too to be safe :>
 	home_low_priority = TRUE
 	call_distance = 14
 	cooperative = TRUE
@@ -2612,7 +2613,7 @@ GLOBAL_LIST_INIT(obelisk_lure_messages, list(
 	firing_lanes = TRUE
 	intelligence_level = AI_SMART
 	threaten_delay = 1 SECONDS
-	use_astar = TRUE
+	use_astar = FALSE //disabling this here too to be safe :>
 	conserve_ammo = FALSE
 	home_low_priority = TRUE
 	call_distance = 14
@@ -2627,7 +2628,7 @@ GLOBAL_LIST_INIT(obelisk_lure_messages, list(
 	wander = TRUE
 	intelligence_level = AI_SMART
 	threaten_delay = 0 SECONDS
-	use_astar = TRUE
+	use_astar = FALSE //disabling this here too to be safe :>
 	home_low_priority = TRUE
 	call_distance = 20
 	cooperative = TRUE
@@ -2641,7 +2642,7 @@ GLOBAL_LIST_INIT(obelisk_lure_messages, list(
 	wander = TRUE
 	intelligence_level = AI_SMART
 	threaten_delay = 0 SECONDS
-	use_astar = TRUE
+	use_astar = FALSE //this crashes the server apparently, because of course it would
 	home_low_priority = TRUE
 	call_distance = 20
 	cooperative = TRUE
@@ -2717,7 +2718,7 @@ GLOBAL_LIST_INIT(obelisk_lure_messages, list(
 
 
 /obj/item/projectile/energy/homing_bolt/microrocket/on_hit(atom/movable/target, blocked = 0)
-	if(istype(target))
+	if(istype(target) && (ismecha(target) || !target.anchored)) //stops these from knocking back anchored objects (thank you Will)
 		var/throwdir = get_dir(firer,target)
 		target.throw_at(get_edge_target_turf(target, throwdir),1,1)
 		new /obj/effect/explosion(target)
@@ -2778,11 +2779,11 @@ GLOBAL_LIST_INIT(obelisk_lure_messages, list(
 	icon = 'modular_chomp/icons/blackhole/pre-gattening-misc.dmi'
 	icon_state = "bullet"
 	fire_sound = 'sound/weapons/serdy/strela.ogg'
-	damage = 25
+	damage = 45
 	stun = 0
 	weaken = 0
 	penetrating = 1150
-	armor_penetration = 100
+	armor_penetration = -10
 	speed = 1
 
 /obj/item/projectile/bullet/rifle/a545/bh3
@@ -2794,7 +2795,7 @@ GLOBAL_LIST_INIT(obelisk_lure_messages, list(
 	stun = 0
 	weaken = 0
 	penetrating = 1150
-	armor_penetration = 50
+	armor_penetration = 10
 	speed = 1
 
 /obj/item/projectile/bullet/rifle/a545/bh4
@@ -2802,14 +2803,14 @@ GLOBAL_LIST_INIT(obelisk_lure_messages, list(
 	icon = 'modular_chomp/icons/blackhole/pre-gattening-misc.dmi'
 	icon_state = "bullet6"
 	fire_sound = 'sound/weapons/gunshot_cannon.ogg'
-	damage = 35
+	damage = 65
 	stun = 0
 	weaken = 0.1
-	penetrating = 122250
+	penetrating = 15450
 	light_range = 2
 	light_power = 3
 	light_color = "#FFC700"
-	armor_penetration = 150
+	armor_penetration = -10 //not sure what i was thinking here making this have 150 AP...
 	speed = 0.2
 
 /obj/item/projectile/bullet/rifle/a145/bh1
@@ -2829,11 +2830,11 @@ GLOBAL_LIST_INIT(obelisk_lure_messages, list(
 /obj/item/projectile/bullet/rifle/a145/bh2
 	name = "bullet"
 	fire_sound = 'sound/weapons/serdy/sks.ogg'
-	damage = 40
+	damage = 60
 	stun = 0
 	weaken = 0
 	penetrating = 1400
-	armor_penetration = 50
+	armor_penetration = 10
 	hitscan = 1
 	hud_state = "sniper"
 
