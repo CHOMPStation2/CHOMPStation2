@@ -16,7 +16,19 @@
 	defer_initialisation = TRUE
 /datum/shuttle/autodock/overmap/junker
 	defer_initialisation = TRUE
-/datum/shuttle/ferry/escape_pod // and all subtypes
+/datum/shuttle/ferry/escape_pod
+	defer_initialisation = TRUE
+/datum/shuttle/ferry/escape_pod/escape_pod_cryo
+	defer_initialisation = TRUE
+/datum/shuttle/autodock/ferry/escape_pod/escape_pod_cryo
+	defer_initialisation = TRUE
+/datum/shuttle/ferry/escape_pod/large_escape_pod1
+	defer_initialisation = TRUE
+/datum/shuttle/autodock/ferry/escape_pod/large_escape_pod1
+	defer_initialisation = TRUE
+/datum/shuttle/ferry/escape_pod/large_escape_pod2
+	defer_initialisation = TRUE
+/datum/shuttle/autodock/ferry/escape_pod/large_escape_pod2
 	defer_initialisation = TRUE
 /datum/shuttle/autodock/ferry/exploration
 	defer_initialisation = TRUE
