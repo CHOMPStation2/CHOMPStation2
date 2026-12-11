@@ -96,7 +96,6 @@ GLOBAL_DATUM(planet_borealis2, /datum/planet/borealis2)
 	spawn(1)
 		update_sun_deferred(2, new_brightness, new_color)
 
-
 /datum/weather_holder/borealis2
 	temperature = T0C
 	allowed_weather_types = list(
