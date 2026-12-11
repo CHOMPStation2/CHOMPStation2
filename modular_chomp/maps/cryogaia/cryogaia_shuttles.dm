@@ -16,6 +16,8 @@
 	defer_initialisation = TRUE
 /datum/shuttle/autodock/overmap/junker
 	defer_initialisation = TRUE
+/datum/shuttle/ferry
+	defer_initialisation = TRUE
 /datum/shuttle/ferry/escape_pod
 	defer_initialisation = TRUE
 /datum/shuttle/ferry/escape_pod/escape_pod_cryo
