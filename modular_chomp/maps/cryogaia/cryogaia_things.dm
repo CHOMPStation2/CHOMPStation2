@@ -80,36 +80,6 @@
 /obj/machinery/power/supermatter/touch_map_edge()
 	qdel(src)
 
-//"Red" Armory Door
-/obj/machinery/door/airlock/multi_tile/metal/red
-	name = "Red Armory"
-	//color = ""
-
-/obj/machinery/door/airlock/multi_tile/metal/red/allowed(mob/user)
-	if(get_security_level() in list("green","blue","yellow","violet","orange"))
-		return FALSE
-
-	return ..(user)
-
-/obj/machinery/door/airlock/highsecurity/red
-	name = "Bridge Holdout Armory"
-	desc =  "Only to be opened on Code red or greater."
-	req_one_access = list(ACCESS_HEADS)
-
-/obj/machinery/door/airlock/highsecurity/red/allowed(mob/user)
-	if(get_security_level() in list("green","blue"))
-		return FALSE
-
-	return ..(user)
-
-
-/obj/machinery/computer/security/exploration
-	name = "head mounted camera monitor"
-	desc = "Used to access the built-in cameras in helmets."
-	icon_state = "syndicam"
-	network = list(NETWORK_EXPLORATION)
-	circuit = null
-
 
 /////////////////////////////
 /obj/cryogaia_away_spawner
