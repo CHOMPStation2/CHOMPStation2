@@ -151,7 +151,6 @@
 	},
 /obj/item/bedsheet/hopdouble{
 	layer = 3.88;
-	pixel_y = 0;
 	pixel_x = 8
 	},
 /obj/item/bedsheet/hopdouble{
@@ -303,7 +302,7 @@
 /area/casino/dorms/dorm5)
 "aav" = (
 /obj/machinery/atm,
-/turf/simulated/wall/golddiamond,
+/turf/simulated/wall/ghull,
 /area/casino/south_foyer)
 "aaw" = (
 /obj/structure/bed/double/padded{
@@ -336,7 +335,7 @@
 /area/casino/helm)
 "aay" = (
 /obj/machinery/atm,
-/turf/simulated/wall/golddiamond,
+/turf/simulated/wall/ghull,
 /area/casino/north_foyer)
 "aaz" = (
 /obj/structure/bed/double/padded{
@@ -356,6 +355,268 @@
 	},
 /turf/simulated/floor/carpet/turcarpet,
 /area/casino/wizard_home)
+"aaA" = (
+/obj/random/cash,
+/turf/simulated/floor/outdoors/ironsand{
+	outdoors = 0
+	},
+/area/casino/sand_maze)
+"aaB" = (
+/obj/random/cash/big,
+/turf/simulated/floor/outdoors/ironsand{
+	outdoors = 0
+	},
+/area/casino/sand_maze)
+"aaC" = (
+/obj/random/material/refined,
+/obj/random/chips/better,
+/turf/simulated/floor/outdoors/ironsand{
+	outdoors = 0
+	},
+/area/casino/sand_maze)
+"aaD" = (
+/obj/random/chips/good,
+/obj/random/chips/good,
+/turf/simulated/floor/outdoors/ironsand{
+	outdoors = 0
+	},
+/area/casino/sand_maze)
+"aaE" = (
+/obj/random/multiple/ore_pile,
+/obj/random/chips/good,
+/turf/simulated/floor/outdoors/ironsand{
+	outdoors = 0
+	},
+/area/casino/sand_maze)
+"aaF" = (
+/obj/random/multiple/ore_pile,
+/obj/random/chips,
+/turf/simulated/floor/outdoors/ironsand{
+	outdoors = 0
+	},
+/area/casino/sand_maze)
+"aaG" = (
+/turf/simulated/wall/solidrock,
+/area/casino/sand_maze)
+"aaH" = (
+/obj/structure/table/hardwoodtable,
+/obj/machinery/chemical_dispenser/bar_alc/full{
+	dir = 8;
+	pixel_x = 7;
+	pixel_y = 5
+	},
+/obj/effect/floor_decal/spline/fancy{
+	dir = 8
+	},
+/turf/simulated/floor/carpet/gaycarpet,
+/area/casino/south_foyer)
+"aaI" = (
+/obj/structure/table/hardwoodtable,
+/obj/machinery/chemical_dispenser/bar_coffee/full{
+	dir = 8;
+	pixel_x = 7
+	},
+/obj/effect/floor_decal/steeldecal/steel_decals_central5{
+	dir = 4
+	},
+/obj/item/reagent_containers/glass/rag{
+	pixel_y = -10;
+	pixel_x = -5
+	},
+/obj/effect/floor_decal/spline/fancy{
+	dir = 8
+	},
+/turf/simulated/floor/carpet/gaycarpet,
+/area/casino/south_foyer)
+"aaJ" = (
+/obj/structure/table/hardwoodtable,
+/obj/machinery/chemical_dispenser/bar_soft/full{
+	dir = 8;
+	pixel_x = 7;
+	pixel_y = -4
+	},
+/obj/item/reagent_containers/food/drinks/shaker{
+	pixel_y = 7;
+	pixel_x = -7
+	},
+/obj/item/reagent_containers/food/drinks/shaker{
+	pixel_y = -2;
+	pixel_x = -7
+	},
+/obj/effect/floor_decal/spline/fancy{
+	dir = 8
+	},
+/turf/simulated/floor/carpet/gaycarpet,
+/area/casino/north_foyer)
+"aaK" = (
+/obj/structure/table/hardwoodtable,
+/obj/item/reagent_containers/food/drinks/drinkingglass{
+	pixel_y = 15;
+	pixel_x = 10
+	},
+/obj/item/reagent_containers/food/drinks/drinkingglass{
+	pixel_y = 11;
+	pixel_x = 10
+	},
+/obj/item/reagent_containers/food/drinks/drinkingglass{
+	pixel_y = 7;
+	pixel_x = 10
+	},
+/obj/item/reagent_containers/food/drinks/drinkingglass{
+	pixel_y = 3;
+	pixel_x = 10
+	},
+/obj/item/reagent_containers/food/drinks/drinkingglass{
+	pixel_y = -1;
+	pixel_x = 10
+	},
+/obj/item/reagent_containers/food/drinks/flask/vacuumflask,
+/obj/item/flame/lighter/zippo{
+	pixel_y = -3;
+	pixel_x = -3
+	},
+/obj/effect/floor_decal/steeldecal/steel_decals_central7,
+/obj/machinery/bunsen_burner{
+	pixel_y = 19;
+	pixel_x = -4
+	},
+/obj/effect/floor_decal/spline/fancy{
+	dir = 8
+	},
+/turf/simulated/floor/carpet/gaycarpet,
+/area/casino/north_foyer)
+"aaL" = (
+/obj/effect/floor_decal/spline/fancy{
+	dir = 8
+	},
+/obj/machinery/vending/boozeomat,
+/turf/simulated/floor/carpet/gaycarpet,
+/area/casino/north_foyer)
+"aaM" = (
+/obj/structure/table/darkglass,
+/obj/machinery/button/remote/blast_door{
+	id = "casinodoor";
+	name = "Casino Entry Portal Control";
+	pixel_x = 2;
+	req_access = list(300);
+	pixel_y = 1;
+	dir = 8
+	},
+/turf/simulated/floor/tiled/techfloor,
+/area/casino/helm)
+"aaN" = (
+/turf/simulated/wall/solidrock{
+	blocks_nonghost_incorporeal = 1
+	},
+/area/casino/disposals_maze)
+"aaO" = (
+/obj/structure/disposalpipe/segment,
+/turf/simulated/wall/solidrock{
+	blocks_nonghost_incorporeal = 1
+	},
+/area/casino/disposals_maze)
+"aaP" = (
+/obj/structure/disposalpipe/segment{
+	dir = 2;
+	icon_state = "pipe-c"
+	},
+/turf/simulated/wall/solidrock{
+	blocks_nonghost_incorporeal = 1
+	},
+/area/casino/disposals_maze)
+"aaQ" = (
+/obj/machinery/disposal/deliveryChute{
+	dir = 1
+	},
+/obj/structure/disposalpipe/trunk,
+/obj/structure/fans/tiny,
+/turf/simulated/floor/fakesnow{
+	icon_state = "ice_dark"
+	},
+/area/casino/disposals_maze)
+"aaR" = (
+/obj/structure/disposalpipe/trunk{
+	dir = 8
+	},
+/obj/structure/disposaloutlet{
+	dir = 4
+	},
+/obj/structure/fans/tiny,
+/turf/simulated/floor/fakesnow{
+	icon_state = "ice_dark"
+	},
+/area/casino/disposals_maze)
+"aaS" = (
+/obj/machinery/disposal/deliveryChute,
+/obj/structure/disposalpipe/trunk,
+/obj/structure/fans/tiny,
+/turf/simulated/floor/fakesnow{
+	icon_state = "ice_dark"
+	},
+/area/casino/disposals_maze)
+"aaT" = (
+/obj/structure/disposalpipe/trunk{
+	dir = 4
+	},
+/obj/structure/disposaloutlet{
+	dir = 8
+	},
+/obj/structure/fans/tiny,
+/turf/simulated/floor/fakesnow{
+	icon_state = "ice_dark"
+	},
+/area/casino/disposals_maze)
+"aaU" = (
+/obj/structure/disposalpipe/segment{
+	dir = 4
+	},
+/obj/machinery/disposal/deliveryChute,
+/obj/structure/disposalpipe/trunk{
+	dir = 1
+	},
+/obj/structure/fans/tiny,
+/turf/simulated/floor/fakesnow{
+	icon_state = "ice_dark"
+	},
+/area/casino/disposals_maze)
+"aaV" = (
+/obj/machinery/disposal/deliveryChute{
+	dir = 8
+	},
+/obj/structure/disposalpipe/trunk{
+	dir = 4
+	},
+/obj/structure/fans/tiny,
+/turf/simulated/floor/fakesnow{
+	icon_state = "ice_dark"
+	},
+/area/casino/disposals_maze)
+"aaW" = (
+/obj/structure/disposalpipe/segment{
+	dir = 4
+	},
+/obj/structure/disposalpipe/trunk{
+	dir = 1
+	},
+/obj/structure/disposaloutlet,
+/obj/structure/fans/tiny,
+/turf/simulated/floor/fakesnow{
+	icon_state = "ice_dark"
+	},
+/area/casino/disposals_maze)
+"aaX" = (
+/obj/structure/disposaloutlet,
+/obj/structure/disposalpipe/trunk{
+	dir = 1
+	},
+/obj/structure/disposalpipe/segment{
+	dir = 4
+	},
+/obj/structure/fans/tiny,
+/turf/simulated/floor/fakesnow{
+	icon_state = "ice_dark"
+	},
+/area/casino/disposals_maze)
 "abk" = (
 /obj/machinery/atmospherics/portables_connector{
 	dir = 1
@@ -732,6 +993,7 @@
 /obj/structure/disposalpipe/trunk{
 	dir = 1
 	},
+/obj/structure/fans/tiny,
 /turf/simulated/floor/fakesnow{
 	icon_state = "ice_dark"
 	},
@@ -765,6 +1027,7 @@
 /obj/structure/disposalpipe/trunk{
 	dir = 8
 	},
+/obj/structure/fans/tiny,
 /turf/simulated/floor/fakesnow{
 	icon_state = "ice_dark"
 	},
@@ -1185,7 +1448,9 @@
 	dir = 2;
 	icon_state = "pipe-c"
 	},
-/turf/unsimulated/mineral,
+/turf/simulated/wall/solidrock{
+	blocks_nonghost_incorporeal = 1
+	},
 /area/casino/mountains)
 "aJu" = (
 /obj/machinery/light{
@@ -1274,6 +1539,7 @@
 /obj/structure/disposaloutlet{
 	dir = 1
 	},
+/obj/structure/fans/tiny,
 /turf/simulated/floor/fakesnow{
 	icon_state = "ice_dark"
 	},
@@ -1336,6 +1602,7 @@
 /obj/structure/disposaloutlet{
 	dir = 1
 	},
+/obj/structure/fans/tiny,
 /turf/simulated/floor/fakesnow{
 	icon_state = "ice_dark"
 	},
@@ -1443,6 +1710,7 @@
 /obj/structure/disposaloutlet{
 	dir = 4
 	},
+/obj/structure/fans/tiny,
 /turf/simulated/floor/fakesnow{
 	icon_state = "ice_dark"
 	},
@@ -1573,7 +1841,7 @@
 /obj/structure/disposalpipe/segment{
 	dir = 1
 	},
-/turf/simulated/wall/golddiamond,
+/turf/simulated/wall/ghull,
 /area/casino/security)
 "aYL" = (
 /obj/structure/window/reinforced{
@@ -1607,6 +1875,7 @@
 	},
 /obj/structure/disposaloutlet,
 /obj/structure/disposalpipe/segment,
+/obj/structure/fans/tiny,
 /turf/simulated/floor/fakesnow{
 	icon_state = "ice_dark"
 	},
@@ -1624,7 +1893,7 @@
 	},
 /area/casino/mountains)
 "bdX" = (
-/turf/simulated/wall/golddiamond,
+/turf/simulated/wall/ghull,
 /area/casino/dorms/dorm3)
 "beb" = (
 /obj/structure/bed/chair/comfy/beige{
@@ -1730,15 +1999,6 @@
 	},
 /turf/simulated/floor/wood/alt/parquet,
 /area/casino/dorms/dorm10)
-"bgW" = (
-/obj/effect/map_effect/portal/master/side_a{
-	dir = 1;
-	portal_id = "casinomaze5"
-	},
-/turf/simulated/floor/outdoors/ironsand{
-	outdoors = 0
-	},
-/area/casino/sand_maze)
 "biO" = (
 /obj/effect/floor_decal/industrial/hatch/yellow,
 /obj/machinery/door/firedoor/glass,
@@ -1758,7 +2018,7 @@
 /area/casino/dorm_south_foyer)
 "biT" = (
 /obj/effect/spider/stickyweb,
-/turf/simulated/wall/golddiamond,
+/turf/simulated/wall/ghull,
 /area/casino/helm)
 "biY" = (
 /obj/structure/reagent_dispensers/water_cooler/full{
@@ -1777,6 +2037,7 @@
 /obj/structure/disposalpipe/trunk{
 	dir = 4
 	},
+/obj/structure/fans/tiny,
 /turf/simulated/floor/fakesnow{
 	icon_state = "ice_dark"
 	},
@@ -1809,15 +2070,6 @@
 	},
 /turf/simulated/floor/carpet/bcarpet,
 /area/casino/helm)
-"bkd" = (
-/obj/effect/map_effect/portal/master/side_a{
-	dir = 4;
-	portal_id = "casinomaze3"
-	},
-/turf/simulated/floor/outdoors/ironsand{
-	outdoors = 0
-	},
-/area/casino/sand_maze)
 "bkp" = (
 /obj/structure/sign/christmas/wreath,
 /obj/structure/event/present,
@@ -2068,6 +2320,7 @@
 /obj/structure/disposalpipe/trunk{
 	dir = 1
 	},
+/obj/structure/fans/tiny,
 /turf/simulated/floor/fakesnow{
 	icon_state = "ice_dark"
 	},
@@ -2128,7 +2381,7 @@
 /area/casino/north_foyer)
 "bEZ" = (
 /obj/structure/disposalpipe/segment,
-/turf/simulated/wall/golddiamond,
+/turf/simulated/wall/ghull,
 /area/casino/engineering)
 "bFc" = (
 /turf/simulated/floor,
@@ -2146,7 +2399,7 @@
 /turf/simulated/floor/carpet/bcarpet,
 /area/casino/north_foyer)
 "bHN" = (
-/turf/simulated/wall/golddiamond,
+/turf/simulated/wall/ghull,
 /area/casino/helm)
 "bHW" = (
 /obj/machinery/light/floortube,
@@ -2245,7 +2498,7 @@
 	dir = 4;
 	icon_state = "pipe-c"
 	},
-/turf/simulated/wall/golddiamond,
+/turf/simulated/wall/ghull,
 /area/casino/medical)
 "bMW" = (
 /obj/structure/table/bench/marble,
@@ -2395,6 +2648,7 @@
 	dir = 1
 	},
 /obj/structure/disposaloutlet,
+/obj/structure/fans/tiny,
 /turf/simulated/floor/fakesnow{
 	icon_state = "ice_dark"
 	},
@@ -2474,7 +2728,7 @@
 /turf/simulated/floor/carpet/turcarpet,
 /area/casino/north_foyer)
 "bVE" = (
-/turf/simulated/wall/golddiamond,
+/turf/simulated/wall/ghull,
 /area/casino/dorms/dorm8)
 "bVJ" = (
 /obj/random/pottedplant,
@@ -2596,7 +2850,7 @@
 /area/casino/lodge)
 "caB" = (
 /obj/effect/spider/stickyweb,
-/turf/simulated/wall/golddiamond,
+/turf/simulated/wall/ghull,
 /area/casino/south_foyer)
 "caJ" = (
 /obj/structure/table/wooden_reinforced,
@@ -2704,6 +2958,7 @@
 /obj/structure/disposalpipe/trunk{
 	dir = 1
 	},
+/obj/structure/fans/tiny,
 /turf/simulated/floor/fakesnow{
 	icon_state = "ice_dark"
 	},
@@ -2715,15 +2970,6 @@
 	},
 /turf/simulated/floor/cult,
 /area/casino/south_foyer)
-"chx" = (
-/obj/effect/map_effect/portal/master/side_b{
-	dir = 1;
-	portal_id = "casinomaze4"
-	},
-/turf/simulated/floor/outdoors/ironsand{
-	outdoors = 0
-	},
-/area/casino/sand_maze)
 "ciV" = (
 /obj/structure/table/glass,
 /obj/item/starcaster_news,
@@ -2864,6 +3110,7 @@
 /obj/structure/disposaloutlet{
 	dir = 4
 	},
+/obj/structure/fans/tiny,
 /turf/simulated/floor/fakesnow{
 	icon_state = "ice_dark"
 	},
@@ -2954,7 +3201,9 @@
 /area/casino/dorms/dorm10)
 "cxE" = (
 /obj/structure/prop/desert_rock/rock,
-/turf/unsimulated/mineral,
+/turf/simulated/wall/solidrock{
+	blocks_nonghost_incorporeal = 1
+	},
 /area/casino/sand_maze)
 "cxU" = (
 /obj/structure/table/glass,
@@ -3000,6 +3249,7 @@
 /obj/structure/disposaloutlet{
 	dir = 4
 	},
+/obj/structure/fans/tiny,
 /turf/simulated/floor/fakesnow{
 	icon_state = "ice_dark"
 	},
@@ -3137,15 +3387,6 @@
 	},
 /turf/simulated/floor/carpet/blucarpet,
 /area/casino/helm)
-"cHx" = (
-/obj/effect/map_effect/portal/master/side_b{
-	dir = 8;
-	portal_id = "casinomaze2"
-	},
-/turf/simulated/floor/outdoors/ironsand{
-	outdoors = 0
-	},
-/area/casino/sand_maze)
 "cIG" = (
 /obj/structure/casino_table/blackjack_m{
 	dir = 1
@@ -3560,6 +3801,7 @@
 /obj/structure/disposaloutlet{
 	dir = 8
 	},
+/obj/structure/fans/tiny,
 /turf/simulated/floor/fakesnow{
 	icon_state = "ice_dark"
 	},
@@ -3663,7 +3905,9 @@
 /area/casino/lodge)
 "dcd" = (
 /obj/random/multiple/ore_pile,
-/turf/unsimulated/mineral,
+/turf/simulated/wall/solidrock{
+	blocks_nonghost_incorporeal = 1
+	},
 /area/casino/sand_maze)
 "ddv" = (
 /obj/machinery/light,
@@ -3710,7 +3954,7 @@
 /obj/structure/disposalpipe/segment{
 	dir = 1
 	},
-/turf/simulated/wall/golddiamond,
+/turf/simulated/wall/ghull,
 /area/casino/medical)
 "dhs" = (
 /obj/structure/bed/chair/oldsofa{
@@ -3867,6 +4111,7 @@
 /obj/structure/disposaloutlet{
 	dir = 4
 	},
+/obj/structure/fans/tiny,
 /turf/simulated/floor/fakesnow{
 	icon_state = "ice_dark"
 	},
@@ -3892,7 +4137,7 @@
 /area/casino/dorms/dorm2)
 "doy" = (
 /obj/effect/spider/stickyweb,
-/turf/simulated/wall/golddiamond,
+/turf/simulated/wall/ghull,
 /area/casino/dorms/dorm6)
 "doB" = (
 /obj/effect/zone_divider,
@@ -3941,6 +4186,7 @@
 /obj/structure/disposalpipe/trunk{
 	dir = 8
 	},
+/obj/structure/fans/tiny,
 /turf/simulated/floor/fakesnow{
 	icon_state = "ice_dark"
 	},
@@ -3963,7 +4209,7 @@
 /turf/simulated/floor/wood/sif,
 /area/casino/lodge)
 "dtg" = (
-/turf/simulated/wall/golddiamond,
+/turf/simulated/wall/ghull,
 /area/casino/dorm_hall)
 "dtC" = (
 /obj/structure/flora/tree/pine{
@@ -4194,7 +4440,7 @@
 /turf/simulated/floor/tiled,
 /area/casino/security)
 "dFc" = (
-/turf/simulated/wall/golddiamond,
+/turf/simulated/wall/ghull,
 /area/casino/dorms/dorm9)
 "dFH" = (
 /obj/machinery/vending/wardrobe/bardrobe{
@@ -4257,7 +4503,7 @@
 /area/casino/dragon_vault)
 "dJz" = (
 /obj/machinery/computer/security/telescreen/entertainment,
-/turf/simulated/wall/golddiamond,
+/turf/simulated/wall/ghull,
 /area/casino/south_foyer)
 "dLs" = (
 /obj/structure/closet/secure_closet{
@@ -4500,7 +4746,7 @@
 	dir = 8;
 	icon_state = "pipe-c"
 	},
-/turf/simulated/wall/golddiamond,
+/turf/simulated/wall/ghull,
 /area/casino/medical)
 "dWj" = (
 /obj/effect/floor_decal/borderfloor/corner{
@@ -4681,7 +4927,7 @@
 /obj/structure/disposalpipe/segment{
 	dir = 4
 	},
-/turf/simulated/wall/golddiamond,
+/turf/simulated/wall/ghull,
 /area/casino/security)
 "eiy" = (
 /obj/machinery/suit_cycler/security{
@@ -4789,6 +5035,7 @@
 	dir = 4
 	},
 /obj/structure/disposalpipe/segment,
+/obj/structure/fans/tiny,
 /turf/simulated/floor/fakesnow{
 	icon_state = "ice_dark"
 	},
@@ -4874,7 +5121,7 @@
 /area/casino/dorms/dorm9)
 "etx" = (
 /obj/effect/spider/stickyweb,
-/turf/simulated/wall/golddiamond,
+/turf/simulated/wall/ghull,
 /area/casino/dorms/dorm5)
 "etJ" = (
 /mob/living/simple_mob/animal/sif/glitterfly,
@@ -5136,7 +5383,7 @@
 	},
 /area/casino/wilderness)
 "eEN" = (
-/turf/simulated/wall/golddiamond,
+/turf/simulated/wall/ghull,
 /area/casino/dorms/dorm5)
 "eFd" = (
 /obj/item/digestion_remains/skull/unathi,
@@ -5270,6 +5517,7 @@
 /obj/structure/cliff/automatic{
 	dir = 8
 	},
+/obj/effect/blocker,
 /turf/simulated/floor/water/hotspring{
 	can_atmos_pass = 0;
 	color = "cyan";
@@ -5453,7 +5701,7 @@
 	},
 /area/casino/disposals_maze)
 "eVK" = (
-/turf/simulated/wall/golddiamond,
+/turf/simulated/wall/ghull,
 /area/casino/south_foyer)
 "eWY" = (
 /obj/structure/bed/chair/comfy/red{
@@ -5471,7 +5719,7 @@
 /turf/simulated/floor/plating,
 /area/casino/engineering)
 "eYc" = (
-/turf/simulated/wall/golddiamond,
+/turf/simulated/wall/ghull,
 /area/casino/dorms/dorm1)
 "eYj" = (
 /obj/structure/table/rack/shelf,
@@ -6003,7 +6251,7 @@
 /obj/structure/disposalpipe/segment{
 	dir = 4
 	},
-/turf/simulated/wall/golddiamond,
+/turf/simulated/wall/ghull,
 /area/casino/medical)
 "fDz" = (
 /obj/effect/decal/remains/posi,
@@ -6286,10 +6534,7 @@
 /turf/simulated/floor/redgrid/off,
 /area/casino/mountains)
 "fSA" = (
-/obj/effect/map_effect/portal/master/side_a{
-	dir = 1;
-	portal_id = "casinomaze7"
-	},
+/obj/random/chips,
 /turf/simulated/floor/outdoors/ironsand{
 	outdoors = 0
 	},
@@ -6455,6 +6700,7 @@
 /obj/structure/disposalpipe/segment{
 	dir = 4
 	},
+/obj/structure/fans/tiny,
 /turf/simulated/floor/fakesnow{
 	icon_state = "ice_dark"
 	},
@@ -6550,7 +6796,7 @@
 	pixel_y = -3
 	},
 /obj/item/card/id/casino/engineering,
-/obj/item/card/id/casino/both{
+/obj/item/card/id/casino/booth{
 	pixel_y = 3;
 	access = list(160,200,301,302,303,304,305,306,307,308,309,310);
 	name = "Master casino both id"
@@ -6661,7 +6907,7 @@
 /area/casino/helm)
 "gjX" = (
 /obj/machinery/media/jukebox/casinojukebox,
-/turf/simulated/wall/golddiamond,
+/turf/simulated/wall/ghull,
 /area/casino/dorms/dorm1)
 "gko" = (
 /obj/machinery/door/firedoor/glass,
@@ -6741,6 +6987,7 @@
 	dir = 8
 	},
 /obj/structure/disposalpipe/segment,
+/obj/structure/fans/tiny,
 /turf/simulated/floor/fakesnow{
 	icon_state = "ice_dark"
 	},
@@ -6918,6 +7165,7 @@
 /obj/structure/disposaloutlet{
 	dir = 1
 	},
+/obj/structure/fans/tiny,
 /turf/simulated/floor/fakesnow{
 	icon_state = "ice_dark"
 	},
@@ -7151,7 +7399,9 @@
 	dir = 4;
 	icon_state = "pipe-c"
 	},
-/turf/unsimulated/mineral,
+/turf/simulated/wall/solidrock{
+	blocks_nonghost_incorporeal = 1
+	},
 /area/casino/mountains)
 "gId" = (
 /obj/structure/flora/log2,
@@ -7211,7 +7461,7 @@
 /area/casino/lodge)
 "gJX" = (
 /obj/machinery/computer/security/telescreen/entertainment,
-/turf/simulated/wall/golddiamond,
+/turf/simulated/wall/ghull,
 /area/casino/north_foyer)
 "gKA" = (
 /obj/structure/table/glass,
@@ -7328,7 +7578,9 @@
 /area/casino/south_foyer)
 "gVd" = (
 /obj/structure/flora/grass/brown,
-/turf/unsimulated/mineral,
+/turf/simulated/wall/solidrock{
+	blocks_nonghost_incorporeal = 1
+	},
 /area/casino/sand_maze)
 "gVp" = (
 /obj/structure/window/reinforced{
@@ -7378,6 +7630,7 @@
 	dir = 4
 	},
 /obj/structure/disposaloutlet,
+/obj/structure/fans/tiny,
 /turf/simulated/floor/fakesnow{
 	icon_state = "ice_dark"
 	},
@@ -7558,7 +7811,9 @@
 	dir = 4
 	},
 /obj/structure/disposalpipe/segment,
-/turf/simulated/wall/solidrock,
+/turf/simulated/wall/solidrock{
+	blocks_nonghost_incorporeal = 1
+	},
 /area/casino/disposals_maze)
 "hin" = (
 /turf/simulated/wall/solidrock,
@@ -7569,6 +7824,7 @@
 	},
 /obj/machinery/disposal/deliveryChute,
 /obj/structure/disposalpipe/trunk,
+/obj/structure/fans/tiny,
 /turf/simulated/floor/fakesnow{
 	icon_state = "ice_dark"
 	},
@@ -7630,6 +7886,7 @@
 /obj/machinery/disposal/deliveryChute{
 	dir = 4
 	},
+/obj/structure/fans/tiny,
 /turf/simulated/floor/fakesnow{
 	icon_state = "ice_dark"
 	},
@@ -7842,7 +8099,7 @@
 /area/casino/north_foyer)
 "hsH" = (
 /obj/machinery/media/jukebox/casinojukebox,
-/turf/simulated/wall/golddiamond,
+/turf/simulated/wall/ghull,
 /area/casino/dorms/dorm4)
 "hsL" = (
 /obj/machinery/atmospherics/unary/vent_pump/high_volume{
@@ -8275,12 +8532,6 @@
 	},
 /turf/simulated/floor/gorefloor,
 /area/casino/mountains)
-"hMD" = (
-/mob/living/simple_mob/vore/aggressive/macrophage,
-/turf/simulated/floor/fakesnow{
-	icon_state = "ice_dark"
-	},
-/area/casino/disposals_maze)
 "hMK" = (
 /obj/effect/floor_decal/spline/fancy{
 	dir = 1
@@ -8687,6 +8938,7 @@
 "hZd" = (
 /obj/structure/disposaloutlet,
 /obj/structure/disposalpipe/trunk,
+/obj/structure/fans/tiny,
 /turf/simulated/floor/fakesnow{
 	icon_state = "ice_dark"
 	},
@@ -8757,6 +9009,7 @@
 /obj/machinery/disposal/deliveryChute{
 	dir = 4
 	},
+/obj/structure/fans/tiny,
 /turf/simulated/floor/fakesnow{
 	icon_state = "ice_dark"
 	},
@@ -8801,6 +9054,7 @@
 /obj/structure/disposalpipe/trunk{
 	dir = 8
 	},
+/obj/structure/fans/tiny,
 /turf/simulated/floor/fakesnow{
 	icon_state = "ice_dark"
 	},
@@ -8851,6 +9105,7 @@
 /obj/structure/disposalpipe/trunk{
 	dir = 8
 	},
+/obj/structure/fans/tiny,
 /turf/simulated/floor/fakesnow{
 	icon_state = "ice_dark"
 	},
@@ -8934,12 +9189,6 @@
 /obj/structure/girder/displaced,
 /turf/simulated/floor/plating,
 /area/casino/wilderness)
-"ihE" = (
-/obj/effect/map_effect/portal/line/side_b,
-/turf/simulated/floor/outdoors/ironsand{
-	outdoors = 0
-	},
-/area/casino/sand_maze)
 "ihN" = (
 /obj/effect/floor_decal/spline/fancy{
 	dir = 9
@@ -8991,13 +9240,14 @@
 	dir = 1
 	},
 /obj/machinery/disposal/deliveryChute,
+/obj/structure/fans/tiny,
 /turf/simulated/floor/fakesnow{
 	icon_state = "ice_dark"
 	},
 /area/casino/disposals_maze)
 "ile" = (
 /obj/machinery/media/jukebox/casinojukebox,
-/turf/simulated/wall/golddiamond,
+/turf/simulated/wall/ghull,
 /area/casino/dorms/dorm8)
 "imX" = (
 /obj/item/clothing/ears/earring/stud/diamond,
@@ -9080,7 +9330,7 @@
 /turf/simulated/floor/wood/sif,
 /area/casino/lodge)
 "itD" = (
-/turf/simulated/wall/golddiamond,
+/turf/simulated/wall/ghull,
 /area/casino/dorms/dorm4)
 "itL" = (
 /obj/effect/floor_decal/spline/fancy{
@@ -9168,6 +9418,7 @@
 	dir = 4
 	},
 /obj/structure/disposaloutlet,
+/obj/structure/fans/tiny,
 /turf/simulated/floor/fakesnow{
 	icon_state = "ice_dark"
 	},
@@ -9317,7 +9568,9 @@
 	dir = 1;
 	icon_state = "pipe-c"
 	},
-/turf/simulated/wall/solidrock,
+/turf/simulated/wall/solidrock{
+	blocks_nonghost_incorporeal = 1
+	},
 /area/casino/disposals_maze)
 "iFS" = (
 /obj/effect/decal/cleanable/dirt,
@@ -9629,7 +9882,7 @@
 /area/casino/dorms/dorm1)
 "jaM" = (
 /obj/machinery/media/jukebox/casinojukebox,
-/turf/simulated/wall/golddiamond,
+/turf/simulated/wall/ghull,
 /area/casino/dorms/dorm2)
 "jaW" = (
 /obj/structure/disposalpipe/segment,
@@ -9699,10 +9952,6 @@
 /obj/random/drinkbottle,
 /turf/simulated/floor/wood/sif,
 /area/casino/dorms/dorm5)
-"jdY" = (
-/obj/machinery/gear_dispenser/casino_pred_loadout,
-/turf/simulated/wall/solidrock,
-/area/casino/mountains)
 "jeC" = (
 /obj/structure/grille,
 /obj/structure/window/reinforced,
@@ -9820,6 +10069,7 @@
 /obj/structure/disposaloutlet{
 	dir = 8
 	},
+/obj/structure/fans/tiny,
 /turf/simulated/floor/fakesnow{
 	icon_state = "ice_dark"
 	},
@@ -9908,6 +10158,7 @@
 /obj/machinery/disposal/deliveryChute{
 	dir = 8
 	},
+/obj/structure/fans/tiny,
 /turf/simulated/floor/fakesnow{
 	icon_state = "ice_dark"
 	},
@@ -9917,6 +10168,7 @@
 /obj/structure/disposalpipe/trunk{
 	dir = 8
 	},
+/obj/structure/fans/tiny,
 /turf/simulated/floor/fakesnow{
 	icon_state = "ice_dark"
 	},
@@ -10030,14 +10282,6 @@
 /obj/structure/table/sifwooden_reinforced,
 /turf/simulated/floor/carpet/blucarpet,
 /area/casino/storage)
-"jzu" = (
-/obj/effect/map_effect/portal/master/side_b{
-	portal_id = "casinomaze5"
-	},
-/turf/simulated/floor/outdoors/ironsand{
-	outdoors = 0
-	},
-/area/casino/sand_maze)
 "jzP" = (
 /obj/structure/cable{
 	icon_state = "2-4"
@@ -10207,6 +10451,7 @@
 /obj/structure/disposaloutlet{
 	dir = 8
 	},
+/obj/structure/fans/tiny,
 /turf/simulated/floor/fakesnow{
 	icon_state = "ice_dark"
 	},
@@ -10272,7 +10517,7 @@
 /obj/structure/sign/levels/dorms{
 	dir = 5
 	},
-/turf/simulated/wall/golddiamond,
+/turf/simulated/wall/ghull,
 /area/casino/south_foyer)
 "jNU" = (
 /obj/effect/blocker,
@@ -10372,6 +10617,7 @@
 /obj/structure/disposaloutlet{
 	dir = 4
 	},
+/obj/structure/fans/tiny,
 /turf/simulated/floor/fakesnow{
 	icon_state = "ice_dark"
 	},
@@ -10439,7 +10685,11 @@
 /turf/simulated/floor/carpet/blucarpet,
 /area/casino/storage)
 "jUQ" = (
-/turf/simulated/floor/lava,
+/obj/effect/blocker,
+/turf/simulated/floor/lava{
+	block_tele = 1;
+	blocks_nonghost_incorporeal = 1
+	},
 /area/casino/sand_maze)
 "jVg" = (
 /obj/effect/floor_decal/spline/fancy{
@@ -10527,15 +10777,6 @@
 /obj/structure/table/sifwooden_reinforced,
 /turf/simulated/floor/carpet/blucarpet,
 /area/casino/storage)
-"jXy" = (
-/obj/effect/map_effect/portal/master/side_b{
-	dir = 1;
-	portal_id = "casinomaze6"
-	},
-/turf/simulated/floor/outdoors/ironsand{
-	outdoors = 0
-	},
-/area/casino/sand_maze)
 "jZq" = (
 /obj/structure/table/glass,
 /obj/item/storage/box/donkpockets{
@@ -10670,6 +10911,7 @@
 	dir = 4
 	},
 /obj/structure/disposalpipe/segment,
+/obj/structure/fans/tiny,
 /turf/simulated/floor/fakesnow{
 	icon_state = "ice_dark"
 	},
@@ -10681,7 +10923,7 @@
 /turf/simulated/floor,
 /area/casino/wilderness)
 "kjq" = (
-/turf/simulated/wall/golddiamond,
+/turf/simulated/wall/ghull,
 /area/casino/north_foyer)
 "kkc" = (
 /obj/structure/bed/chair/wood/wings{
@@ -10889,7 +11131,7 @@
 /area/casino/lodge)
 "krG" = (
 /obj/effect/spider/stickyweb,
-/turf/simulated/wall/golddiamond,
+/turf/simulated/wall/ghull,
 /area/casino/security)
 "krH" = (
 /mob/living/simple_mob/vore/candy/marshmellowserpent,
@@ -10931,7 +11173,9 @@
 /area/casino/north_foyer)
 "ktO" = (
 /obj/machinery/crystal/lava,
-/turf/unsimulated/mineral,
+/turf/simulated/wall/solidrock{
+	blocks_nonghost_incorporeal = 1
+	},
 /area/casino/sand_maze)
 "kuR" = (
 /obj/structure/table/reinforced,
@@ -11162,6 +11406,7 @@
 	dir = 8
 	},
 /obj/machinery/holosign/exit,
+/obj/structure/fans/tiny,
 /turf/simulated/floor/fakesnow{
 	icon_state = "ice_dark"
 	},
@@ -11176,7 +11421,7 @@
 /area/casino/dorms/dorm6)
 "kHr" = (
 /obj/structure/shuttle/engine/router,
-/turf/simulated/wall/golddiamond,
+/turf/simulated/wall/ghull,
 /area/casino/engineering)
 "kHt" = (
 /obj/structure/table/marble,
@@ -11195,12 +11440,6 @@
 	},
 /turf/simulated/floor/carpet/brown,
 /area/casino/north_foyer)
-"kIW" = (
-/obj/effect/map_effect/portal/line/side_a,
-/turf/simulated/floor/outdoors/ironsand{
-	outdoors = 0
-	},
-/area/casino/sand_maze)
 "kJh" = (
 /obj/effect/floor_decal/spline/fancy/wood{
 	dir = 9
@@ -11208,7 +11447,9 @@
 /turf/simulated/floor/carpet/oracarpet,
 /area/casino/dorm_south_foyer)
 "kLf" = (
-/turf/unsimulated/mineral,
+/turf/simulated/wall/solidrock{
+	blocks_nonghost_incorporeal = 1
+	},
 /area/casino/wilderness)
 "kLi" = (
 /obj/item/digestion_remains/synth/variant1,
@@ -11325,6 +11566,7 @@
 /obj/structure/disposalpipe/trunk{
 	dir = 1
 	},
+/obj/structure/fans/tiny,
 /turf/simulated/floor/fakesnow{
 	icon_state = "ice_dark"
 	},
@@ -11516,6 +11758,7 @@
 /obj/structure/disposalpipe/segment{
 	dir = 4
 	},
+/obj/structure/fans/tiny,
 /turf/simulated/floor/fakesnow{
 	icon_state = "ice_dark"
 	},
@@ -11716,7 +11959,7 @@
 /area/casino/north_foyer)
 "ljB" = (
 /obj/structure/sign/warning/radioactive,
-/turf/simulated/wall/golddiamond,
+/turf/simulated/wall/ghull,
 /area/casino/engineering)
 "lkg" = (
 /obj/effect/floor_decal/corner/grey/diagonal{
@@ -11837,9 +12080,7 @@
 /turf/simulated/floor/tiled/kafel_full/white,
 /area/casino/dorms/dorm5)
 "lrD" = (
-/obj/effect/map_effect/portal/line/side_a{
-	dir = 1
-	},
+/obj/random/chips/better,
 /turf/simulated/floor/outdoors/ironsand{
 	outdoors = 0
 	},
@@ -11873,6 +12114,7 @@
 /obj/structure/disposaloutlet{
 	dir = 8
 	},
+/obj/structure/fans/tiny,
 /turf/simulated/floor/fakesnow{
 	icon_state = "ice_dark"
 	},
@@ -11882,13 +12124,14 @@
 	dir = 8
 	},
 /obj/structure/disposalpipe/trunk,
+/obj/structure/fans/tiny,
 /turf/simulated/floor/fakesnow{
 	icon_state = "ice_dark"
 	},
 /area/casino/disposals_maze)
 "ltd" = (
 /obj/machinery/chipmachine,
-/turf/simulated/wall/golddiamond,
+/turf/simulated/wall/ghull,
 /area/casino/north_foyer)
 "lud" = (
 /obj/structure/window/reinforced{
@@ -12127,7 +12370,9 @@
 /area/casino/north_foyer)
 "lFh" = (
 /obj/structure/disposalpipe/segment,
-/turf/simulated/wall/solidrock,
+/turf/simulated/wall/solidrock{
+	blocks_nonghost_incorporeal = 1
+	},
 /area/casino/mountains)
 "lGf" = (
 /obj/structure/bed/chair/oldsofa/corner{
@@ -12192,7 +12437,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden{
 	dir = 4
 	},
-/turf/simulated/wall/golddiamond,
+/turf/simulated/wall/ghull,
 /area/casino/security)
 "lIC" = (
 /obj/machinery/door/airlock/security{
@@ -12278,6 +12523,7 @@
 	},
 /obj/structure/disposalpipe/trunk,
 /obj/structure/disposaloutlet,
+/obj/structure/fans/tiny,
 /turf/simulated/floor/fakesnow{
 	icon_state = "ice_dark"
 	},
@@ -12329,6 +12575,7 @@
 /obj/structure/disposaloutlet{
 	dir = 1
 	},
+/obj/structure/fans/tiny,
 /turf/simulated/floor/fakesnow{
 	icon_state = "ice_dark"
 	},
@@ -12364,7 +12611,7 @@
 /turf/simulated/floor/carpet/bcarpet,
 /area/casino/north_foyer)
 "lSe" = (
-/turf/simulated/wall/golddiamond,
+/turf/simulated/wall/ghull,
 /area/casino/dorms/dorm10)
 "lSR" = (
 /obj/structure/reagent_dispensers/watertank/high,
@@ -12414,6 +12661,7 @@
 /obj/structure/disposalpipe/trunk{
 	dir = 4
 	},
+/obj/structure/fans/tiny,
 /turf/simulated/floor/fakesnow{
 	icon_state = "ice_dark"
 	},
@@ -12677,7 +12925,7 @@
 /area/casino/south_foyer)
 "mhY" = (
 /obj/effect/spider/stickyweb,
-/turf/simulated/wall/golddiamond,
+/turf/simulated/wall/ghull,
 /area/casino/dorms/dorm9)
 "mia" = (
 /obj/effect/floor_decal/spline/fancy{
@@ -12767,16 +13015,8 @@
 /obj/machinery/atmospherics/pipe/simple/hidden{
 	dir = 6
 	},
-/turf/simulated/wall/golddiamond,
+/turf/simulated/wall/ghull,
 /area/casino/engineering)
-"mjM" = (
-/obj/effect/map_effect/portal/master/side_b{
-	portal_id = "casinomaze1"
-	},
-/turf/simulated/floor/outdoors/ironsand{
-	outdoors = 0
-	},
-/area/casino/sand_maze)
 "mka" = (
 /obj/structure/table/gamblingtable,
 /turf/simulated/floor/carpet/gaycarpet,
@@ -12837,7 +13077,9 @@
 /obj/structure/disposalpipe/segment{
 	dir = 1
 	},
-/turf/unsimulated/mineral,
+/turf/simulated/wall/solidrock{
+	blocks_nonghost_incorporeal = 1
+	},
 /area/casino/sand_maze)
 "moN" = (
 /obj/structure/disposalpipe/segment,
@@ -12940,6 +13182,7 @@
 /obj/structure/disposaloutlet{
 	dir = 8
 	},
+/obj/structure/fans/tiny,
 /turf/simulated/floor/fakesnow{
 	icon_state = "ice_dark"
 	},
@@ -12993,6 +13236,7 @@
 /obj/machinery/disposal/deliveryChute{
 	dir = 1
 	},
+/obj/structure/fans/tiny,
 /turf/simulated/floor/fakesnow{
 	icon_state = "ice_dark"
 	},
@@ -13051,6 +13295,7 @@
 /obj/machinery/disposal/deliveryChute{
 	dir = 8
 	},
+/obj/structure/fans/tiny,
 /turf/simulated/floor/fakesnow{
 	icon_state = "ice_dark"
 	},
@@ -13192,6 +13437,7 @@
 /obj/structure/disposaloutlet{
 	dir = 4
 	},
+/obj/structure/fans/tiny,
 /turf/simulated/floor/fakesnow{
 	icon_state = "ice_dark"
 	},
@@ -13215,7 +13461,9 @@
 /area/casino/mountains)
 "mEq" = (
 /obj/machinery/crystal/lava,
-/turf/unsimulated/mineral,
+/turf/simulated/wall/solidrock{
+	blocks_nonghost_incorporeal = 1
+	},
 /area/casino/mountains)
 "mEL" = (
 /obj/structure/table/gamblingtable,
@@ -13280,6 +13528,7 @@
 /obj/structure/disposalpipe/trunk{
 	dir = 8
 	},
+/obj/structure/fans/tiny,
 /turf/simulated/floor/fakesnow{
 	icon_state = "ice_dark"
 	},
@@ -13320,6 +13569,7 @@
 /obj/structure/disposalpipe/trunk{
 	dir = 4
 	},
+/obj/structure/fans/tiny,
 /turf/simulated/floor/fakesnow{
 	icon_state = "ice_dark"
 	},
@@ -13358,15 +13608,6 @@
 /obj/random/mug,
 /turf/simulated/floor/carpet/brown,
 /area/casino/dorms/dorm4)
-"mMi" = (
-/obj/effect/map_effect/portal/master/side_b{
-	dir = 8;
-	portal_id = "casinomaze3"
-	},
-/turf/simulated/floor/outdoors/ironsand{
-	outdoors = 0
-	},
-/area/casino/sand_maze)
 "mMp" = (
 /mob/living/simple_mob/vore/rabbit/black,
 /turf/simulated/floor/outdoors/snow/sif/planetuse{
@@ -13380,6 +13621,7 @@
 /obj/structure/disposalpipe/trunk{
 	dir = 8
 	},
+/obj/structure/fans/tiny,
 /turf/simulated/floor/fakesnow{
 	icon_state = "ice_dark"
 	},
@@ -13423,14 +13665,6 @@
 	icon_state = "ice_dark"
 	},
 /area/casino/disposals_maze)
-"mOT" = (
-/obj/effect/map_effect/portal/line/side_b{
-	dir = 8
-	},
-/turf/simulated/floor/outdoors/ironsand{
-	outdoors = 0
-	},
-/area/casino/sand_maze)
 "mPd" = (
 /turf/simulated/floor/water,
 /area/casino/wilderness)
@@ -13592,6 +13826,7 @@
 /obj/structure/disposalpipe/trunk{
 	dir = 4
 	},
+/obj/structure/fans/tiny,
 /turf/simulated/floor/fakesnow{
 	icon_state = "ice_dark"
 	},
@@ -13604,6 +13839,7 @@
 /obj/structure/disposalpipe/segment{
 	dir = 4
 	},
+/obj/structure/fans/tiny,
 /turf/simulated/floor/fakesnow{
 	icon_state = "ice_dark"
 	},
@@ -13751,6 +13987,7 @@
 /obj/structure/disposaloutlet{
 	dir = 1
 	},
+/obj/structure/fans/tiny,
 /turf/simulated/floor/fakesnow{
 	icon_state = "ice_dark"
 	},
@@ -13837,11 +14074,11 @@
 /area/casino/wilderness)
 "nmv" = (
 /obj/effect/spider/stickyweb,
-/turf/simulated/wall/golddiamond,
+/turf/simulated/wall/ghull,
 /area/casino/dorms/dorm8)
 "nmR" = (
 /obj/machinery/casinosentientprize_handler,
-/turf/simulated/wall/golddiamond,
+/turf/simulated/wall/ghull,
 /area/casino/south_foyer)
 "nnr" = (
 /obj/structure/table/marble,
@@ -14007,7 +14244,7 @@
 	dir = 2;
 	icon_state = "pipe-c"
 	},
-/turf/simulated/wall/golddiamond,
+/turf/simulated/wall/ghull,
 /area/casino/security)
 "nvn" = (
 /obj/machinery/light{
@@ -14019,7 +14256,7 @@
 /area/casino/north_foyer)
 "nvC" = (
 /obj/machinery/media/jukebox/casinojukebox,
-/turf/simulated/wall/golddiamond,
+/turf/simulated/wall/ghull,
 /area/casino/dorms/dorm6)
 "nwi" = (
 /obj/effect/floor_decal/spline/plain{
@@ -14186,7 +14423,7 @@
 /area/casino/wilderness)
 "nDy" = (
 /obj/machinery/media/jukebox/casinojukebox,
-/turf/simulated/wall/golddiamond,
+/turf/simulated/wall/ghull,
 /area/casino/storage)
 "nDF" = (
 /obj/effect/floor_decal/spline/fancy,
@@ -14219,9 +14456,6 @@
 	},
 /turf/simulated/floor/carpet/purcarpet,
 /area/casino/dorm_north_foyer)
-"nES" = (
-/turf/unsimulated/mineral,
-/area/casino/disposals_maze)
 "nET" = (
 /turf/simulated/floor/water/deep,
 /area/casino/north_foyer)
@@ -14290,10 +14524,6 @@
 /obj/effect/floor_decal/spline/plain/three_quarters,
 /turf/simulated/floor/bronze,
 /area/casino/dorm_hall)
-"nIw" = (
-/obj/structure/disposalpipe/segment,
-/turf/unsimulated/mineral,
-/area/casino/disposals_maze)
 "nIR" = (
 /obj/structure/table/glass,
 /obj/machinery/microwave/advanced{
@@ -14664,7 +14894,7 @@
 /obj/structure/noticeboard{
 	name = "Sentient prize board"
 	},
-/turf/simulated/wall/golddiamond,
+/turf/simulated/wall/ghull,
 /area/casino/storage)
 "nWU" = (
 /obj/machinery/door/airlock/glass_external{
@@ -15021,6 +15251,7 @@
 /obj/machinery/disposal/deliveryChute{
 	dir = 4
 	},
+/obj/structure/fans/tiny,
 /turf/simulated/floor/fakesnow{
 	icon_state = "ice_dark"
 	},
@@ -15052,7 +15283,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden{
 	dir = 4
 	},
-/turf/simulated/wall/golddiamond,
+/turf/simulated/wall/ghull,
 /area/casino/engineering)
 "orj" = (
 /obj/item/a_gift,
@@ -15159,15 +15390,6 @@
 	},
 /turf/simulated/floor/carpet/turcarpet,
 /area/casino/wizard_home)
-"oxi" = (
-/obj/effect/map_effect/portal/master/side_a{
-	dir = 4;
-	portal_id = "casinomaze2"
-	},
-/turf/simulated/floor/outdoors/ironsand{
-	outdoors = 0
-	},
-/area/casino/sand_maze)
 "oxz" = (
 /obj/effect/floor_decal/spline/fancy{
 	dir = 8
@@ -15271,7 +15493,9 @@
 	},
 /area/casino/wilderness)
 "oGK" = (
-/turf/unsimulated/mineral,
+/turf/simulated/wall/solidrock{
+	blocks_nonghost_incorporeal = 1
+	},
 /area/casino/mountains)
 "oGZ" = (
 /obj/structure/safe/floor{
@@ -15394,7 +15618,7 @@
 /obj/structure/sign/directions/dorms{
 	dir = 4
 	},
-/turf/simulated/wall/golddiamond,
+/turf/simulated/wall/ghull,
 /area/casino/north_foyer)
 "oIO" = (
 /obj/structure/casino_table/roulette_chart,
@@ -15830,7 +16054,7 @@
 	dir = 1;
 	icon_state = "pipe-c"
 	},
-/turf/simulated/wall/golddiamond,
+/turf/simulated/wall/ghull,
 /area/casino/security)
 "pda" = (
 /obj/structure/bed/chair/oldsofa/right{
@@ -16081,7 +16305,9 @@
 /turf/simulated/floor/plating,
 /area/casino/engineering)
 "pog" = (
-/turf/unsimulated/mineral,
+/turf/simulated/wall/solidrock{
+	blocks_nonghost_incorporeal = 1
+	},
 /area/casino/sand_maze)
 "pop" = (
 /obj/machinery/light{
@@ -16160,7 +16386,7 @@
 /turf/simulated/floor/wood/alt/parquet,
 /area/casino/dorms/dorm6)
 "pra" = (
-/turf/simulated/wall/golddiamond,
+/turf/simulated/wall/ghull,
 /area/casino/engineering)
 "pss" = (
 /obj/machinery/atmospherics/pipe/simple/hidden{
@@ -16192,7 +16418,7 @@
 /turf/simulated/floor/carpet/oracarpet,
 /area/casino/south_foyer)
 "pwD" = (
-/turf/simulated/wall/golddiamond,
+/turf/simulated/wall/ghull,
 /area/casino/vault)
 "pys" = (
 /obj/structure/table/hardwoodtable,
@@ -16315,7 +16541,7 @@
 /obj/machinery/atm{
 	pixel_y = -3
 	},
-/turf/simulated/wall/golddiamond,
+/turf/simulated/wall/ghull,
 /area/casino/north_foyer)
 "pCO" = (
 /obj/effect/floor_decal/spline/fancy{
@@ -16359,6 +16585,7 @@
 /obj/structure/disposalpipe/trunk{
 	dir = 4
 	},
+/obj/structure/fans/tiny,
 /turf/simulated/floor/fakesnow{
 	icon_state = "ice_dark"
 	},
@@ -16402,6 +16629,7 @@
 /obj/structure/disposalpipe/segment{
 	dir = 4
 	},
+/obj/structure/fans/tiny,
 /turf/simulated/floor/fakesnow{
 	icon_state = "ice_dark"
 	},
@@ -16447,7 +16675,9 @@
 	dir = 8;
 	icon_state = "pipe-c"
 	},
-/turf/simulated/wall/solidrock,
+/turf/simulated/wall/solidrock{
+	blocks_nonghost_incorporeal = 1
+	},
 /area/casino/disposals_maze)
 "pKZ" = (
 /obj/effect/floor_decal/spline/fancy{
@@ -16777,7 +17007,7 @@
 	dir = 1
 	},
 /obj/machinery/door/blast/multi_tile/three_tile_hor{
-	id_tag = "casinovault"
+	id = "casinovault"
 	},
 /turf/simulated/floor/tiled/techmaint,
 /area/casino/vault)
@@ -16855,7 +17085,7 @@
 /area/casino/mountains)
 "pXt" = (
 /obj/machinery/media/jukebox/casinojukebox,
-/turf/simulated/wall/golddiamond,
+/turf/simulated/wall/ghull,
 /area/casino/south_foyer)
 "pXG" = (
 /obj/machinery/disposal/deliveryChute{
@@ -16865,6 +17095,7 @@
 /obj/structure/disposalpipe/segment{
 	dir = 4
 	},
+/obj/structure/fans/tiny,
 /turf/simulated/floor/fakesnow{
 	icon_state = "ice_dark"
 	},
@@ -17017,7 +17248,7 @@
 /area/casino/dorms/dorm3)
 "qfO" = (
 /obj/machinery/slot_machine,
-/turf/simulated/wall/golddiamond,
+/turf/simulated/wall/ghull,
 /area/casino/dorm_north_foyer)
 "qgp" = (
 /obj/structure/window/phoronreinforced{
@@ -17087,6 +17318,7 @@
 "qjp" = (
 /obj/structure/disposalpipe/trunk,
 /obj/structure/disposaloutlet,
+/obj/structure/fans/tiny,
 /turf/simulated/floor/fakesnow{
 	icon_state = "ice_dark"
 	},
@@ -17582,7 +17814,7 @@
 /area/casino/dorms/dorm10)
 "qKD" = (
 /obj/machinery/chipmachine,
-/turf/simulated/wall/golddiamond,
+/turf/simulated/wall/ghull,
 /area/casino/south_foyer)
 "qKO" = (
 /obj/structure/toilet{
@@ -17788,13 +18020,15 @@
 /obj/structure/disposalpipe/segment{
 	dir = 1
 	},
-/turf/unsimulated/mineral,
+/turf/simulated/wall/solidrock{
+	blocks_nonghost_incorporeal = 1
+	},
 /area/casino/mountains)
 "qWa" = (
 /obj/structure/disposalpipe/segment{
 	dir = 1
 	},
-/turf/simulated/wall/golddiamond,
+/turf/simulated/wall/ghull,
 /area/casino/security)
 "qWK" = (
 /obj/machinery/door/firedoor/border_only,
@@ -17816,7 +18050,7 @@
 /area/casino/lodge)
 "qYn" = (
 /obj/machinery/media/jukebox/casinojukebox,
-/turf/simulated/wall/golddiamond,
+/turf/simulated/wall/ghull,
 /area/casino/dorms/dorm9)
 "qYt" = (
 /obj/effect/floor_decal/spline/fancy{
@@ -17846,6 +18080,7 @@
 	dir = 1
 	},
 /obj/structure/disposalpipe/trunk,
+/obj/structure/fans/tiny,
 /turf/simulated/floor/fakesnow{
 	icon_state = "ice_dark"
 	},
@@ -17868,7 +18103,7 @@
 /area/casino/wilderness)
 "rcU" = (
 /obj/machinery/media/jukebox/casinojukebox,
-/turf/simulated/wall/golddiamond,
+/turf/simulated/wall/ghull,
 /area/casino/dorms/dorm5)
 "rdk" = (
 /obj/effect/floor_decal/borderfloor/corner{
@@ -17884,7 +18119,7 @@
 /area/casino/security)
 "rdD" = (
 /obj/machinery/slot_machine,
-/turf/simulated/wall/golddiamond,
+/turf/simulated/wall/ghull,
 /area/casino/dorms/dorm5)
 "reb" = (
 /obj/machinery/shower{
@@ -17917,15 +18152,6 @@
 /obj/item/aliencoin/phoron,
 /turf/simulated/floor/flock,
 /area/casino/disposals_maze)
-"rfI" = (
-/obj/effect/map_effect/portal/master/side_a{
-	dir = 1;
-	portal_id = "casinomaze1"
-	},
-/turf/simulated/floor/outdoors/ironsand{
-	outdoors = 0
-	},
-/area/casino/sand_maze)
 "rfQ" = (
 /obj/machinery/light/floortube{
 	dir = 1;
@@ -17988,7 +18214,9 @@
 /obj/structure/disposalpipe/segment{
 	dir = 1
 	},
-/turf/unsimulated/mineral,
+/turf/simulated/wall/solidrock{
+	blocks_nonghost_incorporeal = 1
+	},
 /area/casino/sand_maze)
 "rhI" = (
 /obj/machinery/door/firedoor/glass,
@@ -18190,7 +18418,7 @@
 /turf/simulated/floor/carpet/oracarpet,
 /area/casino/south_foyer)
 "rot" = (
-/turf/simulated/wall/golddiamond,
+/turf/simulated/wall/ghull,
 /area/casino/dorms/dorm2)
 "rpo" = (
 /obj/structure/bed/chair/comfy/red{
@@ -18205,7 +18433,7 @@
 /obj/structure/shuttle/engine/heater{
 	dir = 8
 	},
-/turf/simulated/wall/golddiamond,
+/turf/simulated/wall/ghull,
 /area/casino/engineering)
 "rqs" = (
 /obj/machinery/light/small{
@@ -18224,7 +18452,7 @@
 /area/casino/mountains)
 "rqD" = (
 /obj/effect/spider/stickyweb,
-/turf/simulated/wall/golddiamond,
+/turf/simulated/wall/ghull,
 /area/casino/north_foyer)
 "rrf" = (
 /obj/structure/disposalpipe/segment,
@@ -18252,6 +18480,7 @@
 /obj/structure/disposaloutlet{
 	dir = 4
 	},
+/obj/structure/fans/tiny,
 /turf/simulated/floor/fakesnow{
 	icon_state = "ice_dark"
 	},
@@ -18305,7 +18534,7 @@
 "ruh" = (
 /obj/effect/spider/stickyweb,
 /obj/structure/disposalpipe/segment,
-/turf/simulated/wall/golddiamond,
+/turf/simulated/wall/ghull,
 /area/casino/engineering)
 "rux" = (
 /obj/structure/flora/tree/dead,
@@ -18317,7 +18546,7 @@
 /area/casino/wilderness)
 "ruO" = (
 /obj/machinery/slot_machine,
-/turf/simulated/wall/golddiamond,
+/turf/simulated/wall/ghull,
 /area/casino/dorms/dorm10)
 "ruP" = (
 /obj/structure/disposaloutlet{
@@ -18451,6 +18680,7 @@
 /obj/structure/disposalpipe/trunk{
 	dir = 4
 	},
+/obj/structure/fans/tiny,
 /turf/simulated/floor/fakesnow{
 	icon_state = "ice_dark"
 	},
@@ -18593,15 +18823,8 @@
 	dir = 8;
 	icon_state = "pipe-j2"
 	},
-/turf/simulated/wall/golddiamond,
+/turf/simulated/wall/ghull,
 /area/casino/medical)
-"rFK" = (
-/obj/structure/disposalpipe/segment,
-/obj/structure/disposalpipe/segment{
-	dir = 4
-	},
-/turf/unsimulated/mineral,
-/area/casino/disposals_maze)
 "rGW" = (
 /obj/effect/floor_decal/spline/fancy,
 /obj/effect/landmark/carved_pumpkin_spawn,
@@ -18627,7 +18850,7 @@
 	pixel_y = 8;
 	req_access = list(160)
 	},
-/turf/simulated/wall/golddiamond,
+/turf/simulated/wall/ghull,
 /area/casino/north_foyer)
 "rJc" = (
 /obj/structure/table/marble,
@@ -18720,6 +18943,7 @@
 /obj/structure/disposaloutlet{
 	dir = 8
 	},
+/obj/structure/fans/tiny,
 /turf/simulated/floor/fakesnow{
 	icon_state = "ice_dark"
 	},
@@ -18770,7 +18994,7 @@
 /turf/simulated/floor/carpet/bcarpet,
 /area/casino/south_foyer)
 "rSG" = (
-/turf/simulated/wall/golddiamond,
+/turf/simulated/wall/ghull,
 /area/casino/medical)
 "rSO" = (
 /obj/structure/bed/chair/comfy/beige{
@@ -18893,7 +19117,7 @@
 /area/casino/wilderness)
 "rWn" = (
 /obj/structure/disposalpipe/segment,
-/turf/simulated/wall/golddiamond,
+/turf/simulated/wall/ghull,
 /area/casino/security)
 "rWr" = (
 /obj/machinery/door/window/westleft{
@@ -19348,6 +19572,7 @@
 /obj/structure/disposalpipe/segment{
 	dir = 4
 	},
+/obj/structure/fans/tiny,
 /turf/simulated/floor/fakesnow{
 	icon_state = "ice_dark"
 	},
@@ -19743,13 +19968,14 @@
 	dir = 4
 	},
 /obj/structure/disposalpipe/segment,
+/obj/structure/fans/tiny,
 /turf/simulated/floor/fakesnow{
 	icon_state = "ice_dark"
 	},
 /area/casino/disposals_maze)
 "sHC" = (
 /obj/machinery/media/jukebox/casinojukebox,
-/turf/simulated/wall/golddiamond,
+/turf/simulated/wall/ghull,
 /area/casino/dorms/dorm10)
 "sIe" = (
 /turf/simulated/floor/wood/sif,
@@ -19758,6 +19984,7 @@
 /obj/structure/cliff/automatic{
 	dir = 4
 	},
+/obj/effect/blocker,
 /turf/simulated/floor/water/hotspring{
 	can_atmos_pass = 0;
 	color = "cyan";
@@ -19788,6 +20015,7 @@
 	dir = 8
 	},
 /obj/structure/disposaloutlet,
+/obj/structure/fans/tiny,
 /turf/simulated/floor/fakesnow{
 	icon_state = "ice_dark"
 	},
@@ -19835,7 +20063,9 @@
 	dir = 1;
 	icon_state = "pipe-c"
 	},
-/turf/unsimulated/mineral,
+/turf/simulated/wall/solidrock{
+	blocks_nonghost_incorporeal = 1
+	},
 /area/casino/sand_maze)
 "sKP" = (
 /obj/item/digestion_remains/ribcage,
@@ -20107,6 +20337,7 @@
 /obj/structure/disposalpipe/trunk{
 	dir = 4
 	},
+/obj/structure/fans/tiny,
 /turf/simulated/floor/fakesnow{
 	icon_state = "ice_dark"
 	},
@@ -20237,6 +20468,7 @@
 /obj/structure/disposalpipe/trunk{
 	dir = 1
 	},
+/obj/structure/fans/tiny,
 /turf/simulated/floor/fakesnow{
 	icon_state = "ice_dark"
 	},
@@ -20289,6 +20521,7 @@
 /obj/structure/disposaloutlet{
 	dir = 1
 	},
+/obj/structure/fans/tiny,
 /turf/simulated/floor/fakesnow{
 	icon_state = "ice_dark"
 	},
@@ -20352,7 +20585,7 @@
 /obj/structure/disposalpipe/segment{
 	dir = 4
 	},
-/turf/simulated/wall/golddiamond,
+/turf/simulated/wall/ghull,
 /area/casino/security)
 "thN" = (
 /obj/structure/railing/grey{
@@ -20514,7 +20747,7 @@
 /turf/simulated/floor/lava,
 /area/casino/sand_maze)
 "toa" = (
-/turf/simulated/wall/golddiamond,
+/turf/simulated/wall/ghull,
 /area/casino/dorms/dorm6)
 "toB" = (
 /obj/structure/flora/tree/pine{
@@ -20596,6 +20829,7 @@
 /obj/structure/disposaloutlet{
 	dir = 1
 	},
+/obj/structure/fans/tiny,
 /turf/simulated/floor/fakesnow{
 	icon_state = "ice_dark"
 	},
@@ -20608,7 +20842,7 @@
 /area/casino/disposals_maze)
 "tuj" = (
 /obj/effect/spider/stickyweb,
-/turf/simulated/wall/golddiamond,
+/turf/simulated/wall/ghull,
 /area/casino/dorm_south_foyer)
 "tuT" = (
 /obj/machinery/light/small,
@@ -20831,6 +21065,7 @@
 /obj/structure/disposaloutlet{
 	dir = 4
 	},
+/obj/structure/fans/tiny,
 /turf/simulated/floor/fakesnow{
 	icon_state = "ice_dark"
 	},
@@ -21066,7 +21301,7 @@
 /obj/machinery/atm{
 	pixel_y = -3
 	},
-/turf/simulated/wall/golddiamond,
+/turf/simulated/wall/ghull,
 /area/casino/south_foyer)
 "tPc" = (
 /obj/item/stool{
@@ -21194,7 +21429,7 @@
 /turf/simulated/floor/tiled,
 /area/casino/engineering)
 "tSu" = (
-/turf/simulated/wall/golddiamond,
+/turf/simulated/wall/ghull,
 /area/casino/storage)
 "tSB" = (
 /obj/structure/prop/machine/core/starts_on,
@@ -21261,7 +21496,9 @@
 /obj/structure/disposalpipe/segment{
 	dir = 4
 	},
-/turf/unsimulated/mineral,
+/turf/simulated/wall/solidrock{
+	blocks_nonghost_incorporeal = 1
+	},
 /area/casino/disposals_maze)
 "tXb" = (
 /obj/fire,
@@ -21319,7 +21556,7 @@
 /turf/simulated/floor/tiled/kafel_full/white,
 /area/casino/dorms/dorm5)
 "uaO" = (
-/turf/simulated/wall/golddiamond,
+/turf/simulated/wall/ghull,
 /area/casino/security)
 "ubL" = (
 /mob/living/simple_mob/vore/rabbit/white,
@@ -21461,13 +21698,6 @@
 /obj/structure/closet,
 /turf/simulated/floor/wood/alt/parquet,
 /area/casino/helm)
-"uhw" = (
-/obj/structure/disposalpipe/segment,
-/mob/living/simple_mob/vore/aggressive/macrophage,
-/turf/simulated/floor/fakesnow{
-	icon_state = "ice_dark"
-	},
-/area/casino/disposals_maze)
 "uiq" = (
 /obj/effect/floor_decal/borderfloor{
 	dir = 6
@@ -21896,7 +22126,6 @@
 "uFz" = (
 /obj/structure/table/reinforced,
 /obj/item/melee/chainofcommand,
-/obj/item/scepter,
 /turf/simulated/floor/carpet/blucarpet,
 /area/casino/storage)
 "uFC" = (
@@ -21928,7 +22157,6 @@
 	layer = 2.99
 	},
 /obj/item/bedsheet/hosdouble{
-	pixel_y = 0;
 	pixel_x = 20;
 	layer = 3.89
 	},
@@ -21991,14 +22219,6 @@
 /obj/structure/table/glass,
 /turf/simulated/floor/carpet/gaycarpet,
 /area/casino/north_foyer)
-"uJi" = (
-/obj/machinery/gear_dispenser/casino_pred_loadout,
-/turf/simulated/floor/outdoors/dirt{
-	can_atmos_pass = 0;
-	outdoors = 0;
-	temperature = 300
-	},
-/area/casino/wilderness)
 "uJn" = (
 /obj/structure/safe/floor{
 	pixel_x = 32
@@ -22089,6 +22309,7 @@
 /obj/structure/disposalpipe/trunk{
 	dir = 1
 	},
+/obj/structure/fans/tiny,
 /turf/simulated/floor/fakesnow{
 	icon_state = "ice_dark"
 	},
@@ -22139,7 +22360,6 @@
 /obj/effect/floor_decal/spline/fancy{
 	dir = 4
 	},
-/obj/machinery/synthesizer,
 /obj/item/reagent_containers/glass/beaker/large,
 /turf/simulated/floor/carpet/gaycarpet,
 /area/casino/north_foyer)
@@ -22193,6 +22413,7 @@
 /obj/structure/disposalpipe/trunk{
 	dir = 1
 	},
+/obj/structure/fans/tiny,
 /turf/simulated/floor/fakesnow{
 	icon_state = "ice_dark"
 	},
@@ -22281,14 +22502,6 @@
 /obj/structure/bed/chair/oldsofa/left,
 /turf/simulated/floor/carpet/purcarpet,
 /area/casino/north_foyer)
-"uXd" = (
-/obj/effect/map_effect/portal/master/side_a{
-	portal_id = "casinomaze4"
-	},
-/turf/simulated/floor/outdoors/ironsand{
-	outdoors = 0
-	},
-/area/casino/sand_maze)
 "uXe" = (
 /obj/structure/fence,
 /turf/simulated/floor/outdoors/dirt{
@@ -22410,6 +22623,7 @@
 	dir = 8
 	},
 /obj/structure/disposalpipe/segment,
+/obj/structure/fans/tiny,
 /turf/simulated/floor/fakesnow{
 	icon_state = "ice_dark"
 	},
@@ -22425,7 +22639,7 @@
 /obj/structure/disposalpipe/segment{
 	dir = 4
 	},
-/turf/simulated/wall/golddiamond,
+/turf/simulated/wall/ghull,
 /area/casino/security)
 "vfs" = (
 /obj/structure/disposalpipe/segment,
@@ -22435,6 +22649,7 @@
 /obj/structure/disposaloutlet{
 	dir = 8
 	},
+/obj/structure/fans/tiny,
 /turf/simulated/floor/fakesnow{
 	icon_state = "ice_dark"
 	},
@@ -22764,9 +22979,7 @@
 /turf/simulated/floor/cult,
 /area/casino/south_foyer)
 "vuC" = (
-/obj/effect/map_effect/portal/master/side_a{
-	portal_id = "casinomaze6"
-	},
+/obj/random/chips/good,
 /turf/simulated/floor/outdoors/ironsand{
 	outdoors = 0
 	},
@@ -22859,7 +23072,9 @@
 /obj/structure/disposalpipe/segment{
 	dir = 4
 	},
-/turf/simulated/wall/solidrock,
+/turf/simulated/wall/solidrock{
+	blocks_nonghost_incorporeal = 1
+	},
 /area/casino/disposals_maze)
 "vyu" = (
 /obj/structure/closet/gmcloset,
@@ -23063,14 +23278,6 @@
 	},
 /turf/simulated/floor/tiled,
 /area/casino/security)
-"vKr" = (
-/obj/effect/map_effect/portal/master/side_b{
-	portal_id = "casinomaze7"
-	},
-/turf/simulated/floor/outdoors/ironsand{
-	outdoors = 0
-	},
-/area/casino/sand_maze)
 "vKQ" = (
 /obj/machinery/button/remote/blast_door{
 	id = "Casinodormshutters6";
@@ -23354,6 +23561,7 @@
 /obj/structure/disposalpipe/trunk{
 	dir = 8
 	},
+/obj/structure/fans/tiny,
 /turf/simulated/floor/fakesnow{
 	icon_state = "ice_dark"
 	},
@@ -23866,6 +24074,7 @@
 	dir = 8
 	},
 /obj/structure/disposalpipe/trunk,
+/obj/structure/fans/tiny,
 /turf/simulated/floor/fakesnow{
 	icon_state = "ice_dark"
 	},
@@ -23953,14 +24162,6 @@
 	},
 /turf/simulated/floor/tiled,
 /area/casino/security)
-"wxd" = (
-/obj/effect/map_effect/portal/line/side_a{
-	dir = 4
-	},
-/turf/simulated/floor/outdoors/ironsand{
-	outdoors = 0
-	},
-/area/casino/sand_maze)
 "wyh" = (
 /obj/structure/bed/chair/comfy/red{
 	dir = 4
@@ -24047,7 +24248,7 @@
 /area/casino/wilderness)
 "wBG" = (
 /obj/effect/floor_decal/spline/fancy,
-/turf/simulated/wall/golddiamond,
+/turf/simulated/wall/ghull,
 /area/casino/storage)
 "wBM" = (
 /obj/effect/map_effect/interval/effect_emitter/steam,
@@ -24131,7 +24332,7 @@
 /area/casino/south_foyer)
 "wHd" = (
 /obj/effect/spider/stickyweb,
-/turf/simulated/wall/golddiamond,
+/turf/simulated/wall/ghull,
 /area/casino/storage)
 "wIc" = (
 /obj/structure/flora/ausbushes/brflowers,
@@ -24171,7 +24372,7 @@
 /area/casino/mountains)
 "wKa" = (
 /obj/machinery/slot_machine,
-/turf/simulated/wall/golddiamond,
+/turf/simulated/wall/ghull,
 /area/casino/dorm_south_foyer)
 "wMf" = (
 /obj/item/bone/arm,
@@ -24512,7 +24713,7 @@
 /area/casino/south_foyer)
 "xbc" = (
 /obj/machinery/media/jukebox/casinojukebox,
-/turf/simulated/wall/golddiamond,
+/turf/simulated/wall/ghull,
 /area/casino/north_foyer)
 "xbj" = (
 /obj/item/deck/cah,
@@ -24655,7 +24856,6 @@
 	},
 /obj/item/bedsheet/rddouble{
 	pixel_x = 20;
-	pixel_y = 0;
 	layer = 3.89
 	},
 /turf/simulated/floor/carpet/oracarpet,
@@ -24753,14 +24953,6 @@
 	temperature = 293.15
 	},
 /area/casino/wilderness)
-"xmN" = (
-/obj/machinery/gear_dispenser/casino_pred_loadout,
-/turf/simulated/floor/outdoors/dirt{
-	can_atmos_pass = 0;
-	outdoors = 0;
-	temperature = 300
-	},
-/area/casino/mountains)
 "xnC" = (
 /obj/machinery/door/firedoor/glass,
 /obj/effect/floor_decal/industrial/arrows/blue{
@@ -25061,7 +25253,7 @@
 	req_access = list(160)
 	},
 /obj/effect/spider/stickyweb,
-/turf/simulated/wall/golddiamond,
+/turf/simulated/wall/ghull,
 /area/casino/south_foyer)
 "xBs" = (
 /obj/structure/table/glass,
@@ -25106,7 +25298,9 @@
 	dir = 4;
 	icon_state = "pipe-c"
 	},
-/turf/simulated/wall/solidrock,
+/turf/simulated/wall/solidrock{
+	blocks_nonghost_incorporeal = 1
+	},
 /area/casino/disposals_maze)
 "xCU" = (
 /turf/simulated/floor/wood/sif,
@@ -25115,7 +25309,7 @@
 /obj/effect/floor_decal/spline/fancy{
 	dir = 1
 	},
-/turf/simulated/wall/golddiamond,
+/turf/simulated/wall/ghull,
 /area/casino/storage)
 "xDU" = (
 /obj/structure/window/reinforced{
@@ -25165,6 +25359,7 @@
 	dir = 4
 	},
 /obj/structure/disposalpipe/trunk,
+/obj/structure/fans/tiny,
 /turf/simulated/floor/fakesnow{
 	icon_state = "ice_dark"
 	},
@@ -25220,7 +25415,7 @@
 /area/casino/helm)
 "xMO" = (
 /obj/effect/spider/stickyweb,
-/turf/simulated/wall/golddiamond,
+/turf/simulated/wall/ghull,
 /area/casino/dorms/dorm10)
 "xNB" = (
 /obj/machinery/computer/security/telescreen/entertainment{
@@ -25239,7 +25434,9 @@
 /obj/structure/disposalpipe/segment{
 	dir = 4
 	},
-/turf/unsimulated/mineral,
+/turf/simulated/wall/solidrock{
+	blocks_nonghost_incorporeal = 1
+	},
 /area/casino/mountains)
 "xPe" = (
 /obj/effect/floor_decal/spline/fancy{
@@ -25314,18 +25511,11 @@
 /obj/structure/disposalpipe/trunk{
 	dir = 8
 	},
+/obj/structure/fans/tiny,
 /turf/simulated/floor/fakesnow{
 	icon_state = "ice_dark"
 	},
 /area/casino/mountains)
-"xUb" = (
-/obj/effect/map_effect/portal/line/side_b{
-	dir = 1
-	},
-/turf/simulated/floor/outdoors/ironsand{
-	outdoors = 0
-	},
-/area/casino/sand_maze)
 "xUh" = (
 /obj/structure/bed/chair/oldsofa/left{
 	dir = 8
@@ -25427,7 +25617,7 @@
 /area/casino/mountains)
 "yaN" = (
 /obj/machinery/media/jukebox/casinojukebox,
-/turf/simulated/wall/golddiamond,
+/turf/simulated/wall/ghull,
 /area/casino/dorms/dorm3)
 "yaO" = (
 /obj/structure/sign/christmas/lights{
@@ -25438,7 +25628,7 @@
 	},
 /area/casino/north_foyer)
 "ybN" = (
-/turf/simulated/wall/golddiamond,
+/turf/simulated/wall/ghull,
 /area/casino/dorm_north_foyer)
 "ycK" = (
 /obj/machinery/vending/entertainer,
@@ -25496,6 +25686,7 @@
 /obj/structure/disposalpipe/trunk{
 	dir = 1
 	},
+/obj/structure/fans/tiny,
 /turf/simulated/floor/fakesnow{
 	icon_state = "ice_dark"
 	},
@@ -25762,19 +25953,19 @@ oGK
 oGK
 oGK
 oGK
-hin
-hin
-hin
-hin
-hin
-hin
-hin
-hin
-hin
-hin
-hin
-hin
-hin
+oGK
+oGK
+oGK
+oGK
+oGK
+oGK
+oGK
+oGK
+oGK
+oGK
+oGK
+oGK
+oGK
 oGK
 oGK
 oGK
@@ -25937,91 +26128,91 @@ trD
 tzN
 tzN
 mwx
-mwx
-mwx
-mwx
+aaN
+aaN
+aaN
 xGQ
-hqp
-hqp
-nIw
-nIw
-nIw
-nIw
-nIw
-nIw
-nIw
-nIw
-nIw
-nIw
-nIw
-nIw
-nIw
-nIw
-nIw
-nIw
-nIw
-nIw
-nIw
-hqp
-hqp
-hqp
-hqp
-hqp
-hqp
-hqp
-hqp
-hqp
-hqp
-hqp
-hqp
-hqp
-hqp
-hqp
-hqp
-hqp
-hqp
-hqp
-hqp
-hqp
-hqp
-hqp
-hqp
-hqp
-hqp
+aaO
+aaO
+aaO
+aaO
+aaO
+aaO
+aaO
+aaO
+aaO
+aaO
+aaO
+aaO
+aaO
+aaO
+aaO
+aaO
+aaO
+aaO
+aaO
+aaO
+aaO
+aaO
+aaO
+aaO
+aaO
+aaO
+aaO
+aaO
+aaO
+aaO
+aaO
+aaO
+aaO
+aaO
+aaO
+aaO
+aaO
+aaO
+aaO
+aaO
+aaO
+aaO
+aaO
+aaO
+aaO
+aaO
+aaO
 cAm
 xCT
-hqp
-hqp
-hqp
-hqp
-hqp
-hqp
-hqp
-hqp
-hqp
-hqp
-hqp
-hqp
-hqp
-hqp
-hqp
-hqp
-hqp
-hqp
-hqp
-hqp
-hqp
-hqp
-hqp
-hqp
-hqp
+aaO
+aaO
+aaO
+aaO
+aaO
+aaO
+aaO
+aaO
+aaO
+aaO
+aaO
+aaO
+aaO
+aaO
+aaO
+aaO
+aaO
+aaO
+aaO
+aaO
+aaO
+aaO
+aaO
+aaO
+aaO
 iFO
-mwx
-mwx
-mwx
-mwx
-mwx
-mwx
+aaN
+aaN
+aaN
+aaN
+aaN
+aaN
 mwx
 mwx
 mwx
@@ -26130,13 +26321,13 @@ tFp
 owu
 tFp
 tFp
-tFp
+aaA
 pog
 tFp
 tFp
 tFp
-jSV
-rfI
+aaE
+lrD
 pog
 pog
 pog
@@ -26193,39 +26384,39 @@ trD
 trD
 trD
 tzN
-mwx
+aaN
 izq
-mwx
+aaN
 izq
 izq
 uDz
 izq
 izq
-mwx
+aaN
 izq
 izq
 izq
 rsG
 iSS
-nIw
+aaO
 uQH
 izq
 izq
 rsG
 iSS
-nIw
+aaO
 iSS
 moN
 iSS
 kiM
 iSS
-hqp
+aaO
 iSS
 tHv
 iSS
 iSS
 iSS
-hqp
+aaO
 uQH
 izq
 izq
@@ -26237,19 +26428,19 @@ iSS
 iSS
 iSS
 iSS
-hqp
+aaO
 iSS
 tHv
 iSS
 iSS
 iSS
-hqp
+aaO
 iSS
 iSS
 iSS
 idY
 iSS
-hqp
+aaO
 iSS
 iSS
 kiM
@@ -26261,7 +26452,7 @@ izq
 pFB
 izq
 izq
-mwx
+aaN
 izq
 izq
 izq
@@ -26273,13 +26464,13 @@ izq
 gWU
 izq
 izq
-kRk
+tWb
 izq
 izq
 izq
 izq
 izq
-mwx
+aaN
 mwx
 mwx
 mwx
@@ -26391,10 +26582,10 @@ tFp
 jSV
 ktO
 tFp
+fSA
 tFp
-tFp
-tFp
-lrD
+fSA
+aaD
 pog
 pog
 pog
@@ -26450,40 +26641,40 @@ trD
 trD
 trD
 trD
-mwx
+aaN
 eaC
 izq
-mwx
+aaN
 izq
 izq
 izq
 uDz
 izq
-mwx
-kim
+aaN
+aaS
 iSS
 iSS
 iSS
 iSS
-nIw
+aaO
 iSS
 iSS
 eKn
 iSS
 iSS
-nIw
+aaO
 bSS
 gHD
 izq
 sRE
 izq
-mwx
+aaN
 izq
 sRE
 izq
 izq
 lVm
-mwx
+aaN
 izq
 izq
 izq
@@ -26495,19 +26686,19 @@ izq
 izq
 izq
 izq
-mwx
+aaN
 izq
 nST
 aio
 izq
 izq
-mwx
+aaN
 izq
 izq
 izq
 izq
 aNc
-hqp
+aaO
 iSS
 iSS
 uVC
@@ -26519,7 +26710,7 @@ iSS
 uVC
 iSS
 iSS
-hqp
+aaO
 iSS
 iSS
 iSS
@@ -26531,13 +26722,13 @@ phG
 sRE
 izq
 izq
-kRk
+tWb
 izq
 izq
 izq
 izq
 izq
-mwx
+aaN
 mwx
 mwx
 mwx
@@ -26650,16 +26841,16 @@ jSV
 pog
 tFp
 tFp
-tFp
-tFp
 lrD
+tFp
+vuC
 pog
 pog
 pog
 pog
 tFp
 tFp
-tFp
+vuC
 pog
 nzm
 tPp
@@ -26702,13 +26893,13 @@ hin
 trD
 trD
 trD
-mwx
-mwx
-mwx
-mwx
-mwx
-mwx
-mwx
+aaN
+aaN
+aaN
+aaN
+aaN
+aaN
+aaN
 uDz
 eaC
 uDz
@@ -26717,31 +26908,31 @@ izq
 iZy
 izq
 aNc
-hqp
+aaO
 iSS
 iSS
 pUu
 iSS
 mHV
-nIw
+aaO
 ijH
 izq
 iZy
 izq
 aio
-nES
+aaN
 izq
 iIG
 iZy
 sRE
-lTA
-hqp
+aaQ
+aaO
 anJ
 sRE
 iZy
 izq
 sRE
-mwx
+aaN
 izq
 izq
 iZy
@@ -26753,19 +26944,19 @@ izq
 iZy
 izq
 izq
-mwx
+aaN
 izq
 sRE
 iZy
 izq
 cKt
-hqp
+aaO
 iSS
 xrA
 pUu
 iSS
 xrA
-hqp
+aaO
 iSS
 iSS
 tfk
@@ -26777,25 +26968,25 @@ iSS
 jPF
 iSS
 iSS
-hqp
+aaO
 bSS
 izq
 iZy
 izq
 izq
-kRk
+tWb
 izq
 izq
 epk
 izq
 izq
-kRk
+tWb
 izq
 izq
 iZy
 izq
 izq
-mwx
+aaN
 mwx
 mwx
 mwx
@@ -26908,7 +27099,7 @@ tFp
 tFp
 tFp
 jSV
-tFp
+fSA
 pog
 pog
 pog
@@ -26960,46 +27151,46 @@ hin
 trD
 trD
 trD
-mwx
+aaN
 hZd
 iSS
 iSS
 qzz
 iSS
-hqp
+aaO
 qHh
 dGE
-hqp
+aaO
 iSS
 iSS
 iSS
 iSS
 iSS
-hqp
+aaO
 iSS
 lXL
 iSS
 iSS
 rmo
-nIw
+aaO
 iSS
 rrf
 iSS
 iSS
 iSS
-nIw
+aaO
 iSS
 iSS
 iSS
 rmo
 iSS
-hqp
+aaO
 iSS
 rmo
 iSS
 iSS
 rmo
-hqp
+aaO
 uQH
 izq
 izq
@@ -27011,19 +27202,19 @@ izq
 izq
 izq
 izq
-mwx
+aaN
 qjp
 rmo
 xrA
 iSS
 iSS
-hqp
+aaO
 uQH
 izq
 izq
 phG
 izq
-mwx
+aaN
 izq
 izq
 sRE
@@ -27035,28 +27226,28 @@ csU
 sRE
 izq
 izq
-mwx
+aaN
 izq
 ttX
 dSq
 izq
-lTA
+aaQ
 vyh
 iSS
 moN
 rmo
 iSS
 nfI
-kRk
+tWb
 izq
 izq
 izq
 izq
 izq
-mwx
-mwx
-mwx
-mwx
+aaN
+aaN
+aaN
+aaN
 lxS
 cYR
 odo
@@ -27161,10 +27352,10 @@ tFp
 jSV
 pog
 tFp
+aaA
 tFp
 tFp
-tFp
-tFp
+fSA
 tFp
 tFp
 ktO
@@ -27173,8 +27364,8 @@ pog
 pog
 pog
 pog
-tFp
-tFp
+lrD
+aaA
 tFp
 ktO
 nzm
@@ -27218,46 +27409,46 @@ hin
 hin
 trD
 trD
-mwx
+aaN
 izq
 uDz
 izq
 izq
 izq
-mwx
+aaN
 llP
 llP
-mwx
+aaN
 izq
 izq
 lsK
 iSS
 iSS
-hqp
+aaO
 iSS
 vfs
 iSS
 iSS
 rmo
-nIw
+aaO
 iSS
 iSS
 iSS
 bja
 iSS
-nIw
+aaO
 iSS
 iSS
 jrB
 sRE
 izq
-nES
+aaN
 izq
 sRE
 izq
-sfG
+aaV
 sRE
-mwx
+aaN
 izq
 izq
 izq
@@ -27269,19 +27460,19 @@ iIG
 izq
 izq
 aNc
-hqp
+aaO
 iSS
 uVC
 iSS
 sHB
 iSS
-hqp
+aaO
 iSS
 iSS
 rPi
 iSS
 iSS
-hqp
+aaO
 iSS
 iSS
 uVC
@@ -27293,7 +27484,7 @@ iSS
 rmo
 iSS
 iSS
-hqp
+aaO
 iSS
 iSS
 iSS
@@ -27305,7 +27496,7 @@ tdH
 sRE
 izq
 izq
-kRk
+tWb
 izq
 izq
 izq
@@ -27314,7 +27505,7 @@ izq
 rzG
 rzG
 rzG
-mwx
+aaN
 lxS
 deQ
 fnH
@@ -27370,7 +27561,7 @@ trD
 trD
 trD
 xCU
-kVM
+xCU
 aFO
 iXT
 oOt
@@ -27423,8 +27614,8 @@ tFp
 jSV
 jSV
 tFp
+fSA
 tFp
-tFp
 pog
 pog
 pog
@@ -27432,7 +27623,7 @@ pog
 pog
 pog
 tFp
-tFp
+aaA
 tFp
 pog
 nzm
@@ -27476,8 +27667,8 @@ trD
 hin
 hin
 trD
-mwx
-kim
+aaN
+aaS
 iSS
 pUu
 qHh
@@ -27485,37 +27676,37 @@ iSS
 qzz
 qHh
 qHh
-hqp
-hqp
-hqp
-hqp
-hqp
-hqp
-hqp
-nIw
-rFK
-nIw
-nIw
-rFK
-nIw
-nIw
-nIw
-nIw
-rFK
-nIw
-nIw
-nIw
-nIw
-nIw
-rFK
-nIw
-nIw
-nIw
-rFK
-hqp
+aaO
+aaO
+aaO
+aaO
+aaO
+aaO
+aaO
+aaO
+vyh
+aaO
+aaO
+vyh
+aaO
+aaO
+aaO
+aaO
+vyh
+aaO
+aaO
+aaO
+aaO
+aaO
+vyh
+aaO
+aaO
+aaO
+vyh
+aaO
 vyh
 vyh
-hqp
+aaO
 bSS
 izq
 dSq
@@ -27527,19 +27718,19 @@ izq
 krH
 izq
 izq
-mwx
-mwx
-kRk
-mwx
-kRk
-mwx
-mwx
-mwx
-mwx
-kRk
-mwx
-mwx
-mwx
+aaN
+aaN
+tWb
+aaN
+tWb
+aaN
+aaN
+aaN
+aaN
+tWb
+aaN
+aaN
+aaN
 sZH
 izq
 sRE
@@ -27551,19 +27742,19 @@ izq
 sRE
 izq
 izq
-mwx
-mwx
-mwx
-mwx
-kRk
-mwx
-kRk
-mwx
-mwx
-kRk
-mwx
-mwx
-kRk
+aaN
+aaN
+aaN
+aaN
+tWb
+aaN
+tWb
+aaN
+aaN
+tWb
+aaN
+aaN
+tWb
 izq
 izq
 iZy
@@ -27572,7 +27763,7 @@ izq
 rzG
 rzG
 qQq
-mwx
+aaN
 kWa
 jeW
 rzG
@@ -27627,7 +27818,7 @@ trD
 trD
 trD
 trD
-kVM
+xCU
 aFO
 oOt
 pkN
@@ -27734,28 +27925,28 @@ trD
 trD
 hin
 hin
-mwx
+aaN
 izq
 izq
 uDz
 izq
 eaC
-mwx
+aaN
 llP
 llP
-mwx
+aaN
 izq
 izq
 xGQ
 iSS
 iSS
-hqp
+aaO
 iSS
 icm
 iSS
 iSS
 rmo
-nIw
+aaO
 iSS
 iSS
 iSS
@@ -27767,13 +27958,13 @@ iSS
 iSS
 rmo
 iSS
-nIw
+aaO
 iSS
 rmo
 rzA
 rmo
 rmo
-hqp
+aaO
 iSS
 iSS
 iSS
@@ -27785,19 +27976,19 @@ iSS
 iSS
 iSS
 iSS
-hqp
+aaO
 onn
 rmo
 cAm
 sRE
 izq
-mwx
+aaN
 izq
 izq
 cXe
 izq
-lTA
-hqp
+aaQ
+aaO
 rmo
 iSS
 rmo
@@ -27809,7 +28000,7 @@ iSS
 nCp
 iSS
 iSS
-hqp
+aaO
 iSS
 mDG
 iSS
@@ -27830,7 +28021,7 @@ izq
 rzG
 rzG
 rzG
-mwx
+aaN
 lxS
 fnH
 dkE
@@ -27992,28 +28183,28 @@ oOt
 trD
 trD
 hin
-mwx
+aaN
 hZd
 iSS
 iSS
 iSS
 iSS
-hqp
+aaO
 qHh
 hGJ
-hqp
+aaO
 iSS
 qzz
 iSS
 iSS
 iSS
-hqp
+aaO
 iSS
 iSS
 rrf
 iSS
 rmo
-nIw
+aaO
 iSS
 iSS
 iSS
@@ -28025,13 +28216,13 @@ iSS
 iSS
 rmo
 iSS
-nIw
+aaO
 iSS
 mFz
 rmo
 rmo
 rmo
-hqp
+aaO
 iSS
 iSS
 iSS
@@ -28043,19 +28234,19 @@ iSS
 iSS
 iSS
 iSS
-hqp
+aaO
 uVC
 rmo
 iSS
 atl
 iSS
-hqp
+aaO
 bSS
 izq
 sRE
 izq
 izq
-mwx
+aaN
 sRE
 izq
 sRE
@@ -28066,8 +28257,8 @@ iIG
 izq
 sRE
 izq
-lTA
-hqp
+aaQ
+aaO
 iSS
 uVC
 iSS
@@ -28079,16 +28270,16 @@ dSq
 izq
 izq
 izq
-kRk
+tWb
 izq
 izq
 izq
 izq
 izq
-mwx
-mwx
-mwx
-mwx
+aaN
+aaN
+aaN
+aaN
 lxS
 uZp
 odo
@@ -28250,13 +28441,13 @@ oOt
 oOt
 trD
 hin
-mwx
-mwx
-nES
-nES
-nES
-mwx
-mwx
+aaN
+aaN
+aaN
+aaN
+aaN
+aaN
+aaN
 ivD
 eaC
 uDz
@@ -28265,13 +28456,13 @@ izq
 iZy
 izq
 aNc
-hqp
+aaO
 iSS
 iSS
 pUu
 iSS
 gAO
-nIw
+aaO
 iSS
 iSS
 pUu
@@ -28283,13 +28474,13 @@ iSS
 pUu
 rmo
 iSS
-nIw
+aaO
 iSS
 rmo
 jPF
 rmo
 rmo
-hqp
+aaO
 iSS
 iSS
 pUu
@@ -28301,19 +28492,19 @@ iSS
 pUu
 iSS
 iSS
-hqp
+aaO
 uVC
 rmo
 pUu
 rmo
 iSS
-hqp
+aaO
 iSS
 xrA
 jPF
 iSS
 iSS
-hqp
+aaO
 mXT
 izq
 epk
@@ -28325,8 +28516,8 @@ izq
 epk
 izq
 izq
-mwx
-kim
+aaN
+aaS
 uVC
 pUu
 uVC
@@ -28337,13 +28528,13 @@ eKn
 pUu
 iSS
 nfI
-kRk
+tWb
 izq
 izq
 iZy
 izq
 izq
-mwx
+aaN
 mwx
 mwx
 mwx
@@ -28510,7 +28701,7 @@ trD
 trD
 trD
 oGK
-xmN
+gmB
 gmB
 hin
 gmB
@@ -28523,13 +28714,13 @@ uDz
 uDz
 izq
 izq
-mwx
+aaN
 hZd
 jaW
 iSS
 iSS
 iSS
-nIw
+aaO
 uQH
 izq
 dSq
@@ -28541,13 +28732,13 @@ izq
 izq
 sRE
 izq
-nES
+aaN
 sZH
 sRE
 sRE
 sRE
 aKV
-mwx
+aaN
 izq
 izq
 izq
@@ -28558,20 +28749,20 @@ izq
 izq
 izq
 izq
-lTA
-hqp
+aaQ
+aaO
 uVC
 uVC
 iSS
 uVC
 nfI
-mwx
+aaN
 izq
 izq
 sRE
 aio
 izq
-mwx
+aaN
 sRE
 izq
 sRE
@@ -28583,25 +28774,25 @@ izq
 sRE
 izq
 izq
-mwx
+aaN
 izq
 sRE
 izq
 sRE
 mvy
-kRk
+tWb
 izq
 izq
 izq
 izq
 izq
-kRk
+tWb
 izq
 izq
 izq
 izq
 izq
-mwx
+aaN
 mwx
 mwx
 mwx
@@ -28781,13 +28972,13 @@ izq
 lsK
 iSS
 iSS
-hqp
+aaO
 iSS
 iSS
 bja
 iSS
 iSS
-nIw
+aaO
 anJ
 izq
 izq
@@ -28798,50 +28989,50 @@ izq
 iIG
 izq
 sRE
-lTA
-nIw
+aaQ
+aaO
 uVC
 uVC
 mtb
 sRE
 izq
-mwx
+aaN
 izq
-pMc
+aaT
 izq
 aio
 izq
-sfG
+aaV
 izq
 izq
 izq
 izq
 aNc
-hqp
+aaO
 uVC
 rmo
 bja
 rmo
 iSS
-hqp
+aaO
 uQH
 izq
 sRE
-pMc
+aaT
 izq
-mwx
+aaN
 sRE
 izq
 sRE
-sfG
+aaV
 izq
 izq
-pMc
+aaT
 izq
 sRE
 izq
 aNc
-hqp
+aaO
 eng
 uVC
 iSS
@@ -28853,13 +29044,13 @@ iSS
 tdH
 izq
 izq
-kRk
+tWb
 izq
 izq
 izq
 kGe
 izq
-mwx
+aaN
 mwx
 mwx
 mwx
@@ -29033,19 +29224,19 @@ trD
 mwx
 vxM
 tis
-mwx
-mwx
-mwx
-mwx
-mwx
-nES
-nES
-nES
-nES
+aaN
+aaN
+aaN
+aaN
+aaN
+aaN
+aaN
+aaN
+aaN
 tWb
-nES
-nES
-nES
+aaN
+aaN
+aaN
 izq
 izq
 izq
@@ -29056,68 +29247,68 @@ izq
 izq
 izq
 sRE
-lTA
-nIw
-rFK
-rFK
+aaQ
+aaO
 vyh
 vyh
-hqp
-hqp
-hqp
 vyh
-hqp
-hqp
-hqp
+vyh
+aaO
+aaO
+aaO
+vyh
+aaO
+aaO
+aaO
 hhP
-hqp
-hqp
-hqp
-hqp
-hqp
-hqp
+aaO
+aaO
+aaO
+aaO
+aaO
+aaO
 hhP
 vyh
 vyh
 vyh
-hqp
-hqp
-hqp
-hqp
+aaO
+aaO
+aaO
+aaO
 vyh
 hhP
-hqp
-hqp
+aaO
+aaO
 vyh
-hqp
+aaO
 vyh
 vyh
-hqp
-hqp
+aaO
+aaO
 vyh
-hqp
+aaO
 vyh
-hqp
-hqp
-hqp
+aaO
+aaO
+aaO
 pKR
-kRk
-mwx
-kRk
-kRk
-kRk
-mwx
-mwx
-mwx
-mwx
-mwx
-kRk
-mwx
-mwx
-mwx
-kRk
-mwx
-mwx
+tWb
+aaN
+tWb
+tWb
+tWb
+aaN
+aaN
+aaN
+aaN
+aaN
+tWb
+aaN
+aaN
+aaN
+tWb
+aaN
+aaN
 mwx
 mwx
 mwx
@@ -29291,7 +29482,7 @@ trD
 mwx
 aYb
 cyd
-mwx
+aaN
 trD
 trD
 trD
@@ -29303,7 +29494,7 @@ hin
 kRk
 mwx
 mwx
-nES
+aaN
 izq
 izq
 aio
@@ -29315,62 +29506,62 @@ izq
 izq
 sRE
 izq
-nES
+aaN
 sRE
 sRE
 dnO
 uVC
 iSS
-hqp
+aaO
 iSS
 uVC
 uKA
 izq
 izq
-kRk
+tWb
 izq
 xGQ
 iSS
 iSS
 iSS
-hqp
+aaO
 uVC
 drX
 rmo
 hKi
 iSS
-hqp
+aaO
 iSS
 mDG
 rmo
 rmo
 iSS
-hqp
+aaO
 rmo
 iyO
 rmo
 rmo
 iSS
-hqp
+aaO
 rmo
 iSS
 aSz
 izq
 izq
-mwx
+aaN
 izq
 mMt
 izq
 sRE
 rcn
 vyh
-hqp
+aaO
 iFO
-mwx
-mwx
-mwx
-kRk
-mwx
+aaN
+aaN
+aaN
+tWb
+aaN
 mwx
 mwx
 kRk
@@ -29561,7 +29752,7 @@ hin
 kRk
 mwx
 mwx
-nES
+aaN
 hZd
 iSS
 iSS
@@ -29573,62 +29764,62 @@ xrA
 iSS
 uVC
 iSS
-nIw
+aaO
 uVC
 uVC
 rmo
 uVC
 yfJ
-mwx
+aaN
 izq
 sRE
 izq
 gHD
 izq
-kRk
+tWb
 izq
 jvV
 izq
 aio
 izq
-mwx
+aaN
 sRE
 izq
 sRE
 sRE
 aio
-mwx
+aaN
 izq
 sRE
 sRE
 sRE
 aio
-mwx
+aaN
 sRE
 sRE
 sRE
 sRE
-lTA
-hqp
+aaQ
+aaO
 uVC
 iSS
 uVC
 qjF
 iSS
-hqp
+aaO
 bSS
 izq
 izq
 sRE
 sRE
-kRk
-hin
+tWb
+oGK
 mGS
 mwT
 mwT
 mwT
 xTg
-hin
+oGK
 hin
 trD
 rkp
@@ -29706,7 +29897,7 @@ tFp
 tFp
 tFp
 pog
-tFp
+aaA
 tFp
 tFp
 ktO
@@ -29819,7 +30010,7 @@ trD
 cWF
 hqp
 hqp
-nIw
+aaO
 iSS
 iSS
 pUu
@@ -29831,13 +30022,13 @@ gCM
 pUu
 uVC
 iSS
-nIw
+aaO
 bcg
 uVC
 tfk
 uVC
 iSS
-hqp
+aaO
 iSS
 uVC
 pUu
@@ -29849,44 +30040,44 @@ iSS
 pUu
 iSS
 iSS
-hqp
+aaO
 kRg
 izq
 epk
 sRE
 lVm
-mwx
-kim
+aaN
+aaS
 rmo
 tfk
 uVC
 iSS
-hqp
+aaO
 rmo
 rmo
 jPF
 rmo
 iSS
-hqp
+aaO
 mXT
 izq
 epk
 izq
 lVm
-mwx
+aaN
 izq
 dSq
 iZy
 sRE
 tQB
-kRk
-hin
+tWb
+oGK
 mwT
 mwT
 mwT
 mwT
 mwT
-hin
+oGK
 hin
 auW
 dzc
@@ -29964,9 +30155,9 @@ tFp
 tFp
 tFp
 ktO
-tFp
+lrD
 cSq
-tFp
+aaA
 pog
 pog
 pog
@@ -29979,9 +30170,9 @@ pog
 pog
 pog
 ktO
-oxi
-wxd
-wxd
+tFp
+tFp
+tFp
 pog
 tFp
 tFp
@@ -29999,7 +30190,7 @@ tFp
 tFp
 tFp
 tFp
-tFp
+aaA
 tFp
 tFp
 pog
@@ -30077,7 +30268,7 @@ trD
 trD
 trD
 hin
-mwx
+aaN
 izq
 izq
 izq
@@ -30088,14 +30279,14 @@ izq
 izq
 izq
 sRE
-lTA
-nIw
+aaQ
+aaO
 iSS
 hOl
 rmo
 rmo
 iSS
-hqp
+aaO
 anJ
 sRE
 izq
@@ -30107,44 +30298,44 @@ moN
 iSS
 iSS
 iSS
-hqp
+aaO
 uVC
 vjd
 rmo
 uVC
 rmo
-hqp
+aaO
 iSS
 igy
 uVC
 uVC
 iSS
-hqp
+aaO
 lba
 sRE
 sRE
 sRE
 ttX
-mwx
+aaN
 sRE
 dSq
 sRE
 izq
 sRE
-mwx
+aaN
 izq
 izq
 fzx
 sRE
 sRE
-kRk
-hin
+tWb
+oGK
 mwT
 mwT
 auz
 mwT
 mwT
-hin
+oGK
 eSW
 oOt
 oOt
@@ -30223,7 +30414,7 @@ tFp
 tFp
 pog
 sci
-tFp
+lrD
 jAo
 pog
 pog
@@ -30246,7 +30437,7 @@ tFp
 tFp
 pog
 tFp
-tFp
+fSA
 tFp
 pog
 tFp
@@ -30259,7 +30450,7 @@ tFp
 tFp
 tFp
 cSq
-tFp
+aaA
 pog
 tFp
 tFp
@@ -30335,7 +30526,7 @@ oOt
 oOt
 trD
 trD
-mwx
+aaN
 izq
 izq
 izq
@@ -30347,62 +30538,62 @@ izq
 izq
 jIQ
 izq
-nES
+aaN
 izq
 icC
 sRE
 sRE
 izq
-mwx
+aaN
 izq
 sRE
 izq
-sfG
+aaV
 izq
-kRk
+tWb
 izq
 izq
 izq
-pMc
+aaT
 izq
-mwx
+aaN
 sRE
 izq
 jIQ
 sRE
 sRE
-mwx
+aaN
 mWN
 sRE
 sRE
 sRE
-lTA
-hqp
+aaQ
+aaO
 rmo
 uVC
 uVC
 gFs
 rPi
-hqp
+aaO
 uVC
 iSS
 uVC
 sHB
 uVC
-hqp
+aaO
 iSS
 iSS
 iSS
 uVC
 tfB
-kRk
-hin
+tWb
+oGK
 mwT
 eBM
 mwT
 mwT
 mwT
-eSW
+kLf
 eSW
 oOt
 oOt
@@ -30505,7 +30696,7 @@ tFp
 pog
 tFp
 tFp
-tFp
+fSA
 pog
 tFp
 tFp
@@ -30593,74 +30784,74 @@ oOt
 oOt
 oOt
 trD
-mwx
-mwx
-mwx
-mwx
-mwx
-nES
-nES
-nES
-nES
-nES
-nES
-nES
-nES
-nES
-mwx
-kRk
-kRk
-mwx
-mwx
-mwx
-kRk
-mwx
-kRk
-mwx
-kRk
-mwx
-mwx
-mwx
-kRk
-mwx
-mwx
-kRk
-mwx
-mwx
-kRk
-kRk
-mwx
-kRk
-kRk
-kRk
-kRk
-mwx
-mwx
-kRk
-kRk
-kRk
-kRk
-kRk
-mwx
-kRk
-mwx
-kRk
-kRk
-kRk
-mwx
-mwx
-mwx
-mwx
-kRk
-kRk
-cWF
+aaN
+aaN
+aaN
+aaN
+aaN
+aaN
+aaN
+aaN
+aaN
+aaN
+aaN
+aaN
+aaN
+aaN
+aaN
+tWb
+tWb
+aaN
+aaN
+aaN
+tWb
+aaN
+tWb
+aaN
+tWb
+aaN
+aaN
+aaN
+tWb
+aaN
+aaN
+tWb
+aaN
+aaN
+tWb
+tWb
+aaN
+tWb
+tWb
+tWb
+tWb
+aaN
+aaN
+tWb
+tWb
+tWb
+tWb
+tWb
+aaN
+tWb
+aaN
+tWb
+tWb
+tWb
+aaN
+aaN
+aaN
+aaN
+tWb
+tWb
+aaP
 lFh
 bAA
 mwT
 mwT
 mwT
 mwT
-eSW
+kLf
 eSW
 oOt
 oOt
@@ -30863,25 +31054,25 @@ hin
 hin
 hin
 hin
-nES
+aaN
 izq
 izq
 cRS
 vhF
 izq
-mwx
+aaN
 izq
 sRE
 izq
 sRE
 izq
-kRk
+tWb
 izq
 izq
 rsG
 uVC
 iSS
-hqp
+aaO
 uVC
 iSS
 iSS
@@ -30893,32 +31084,32 @@ mMt
 sRE
 sRE
 izq
-mwx
+aaN
 sRE
 mMt
 sRE
 sRE
 sRE
-mwx
+aaN
 sRE
 izq
-vhF
+aaR
 sRE
 sRE
-mwx
+aaN
 izq
 izq
 izq
 hlc
-vhF
-mwx
-hin
-hin
+aaR
+aaN
+oGK
+oGK
 nRr
 qLc
 eDA
-eSW
-eSW
+kLf
+kLf
 eSW
 oOt
 iEq
@@ -31020,7 +31211,7 @@ tFp
 jSV
 pog
 tFp
-tFp
+aaA
 tFp
 pog
 tFp
@@ -31121,13 +31312,13 @@ hin
 hin
 hin
 hin
-nES
+aaN
 izq
 iIG
 izq
 izq
 lTA
-hqp
+aaO
 bSS
 sRE
 izq
@@ -31139,7 +31330,7 @@ iSS
 iSS
 uVC
 iSS
-hqp
+aaO
 bfU
 izq
 izq
@@ -31150,26 +31341,26 @@ cXe
 izq
 sRE
 sRE
-lTA
-hqp
+aaQ
+aaO
 rmo
 iSS
 rmo
 rmo
 rmo
-hqp
+aaO
 rmo
 xrA
 iSS
 qms
 rmo
-hqp
+aaO
 bSS
 hBW
 izq
 izq
 izq
-mwx
+aaN
 hin
 hin
 kPd
@@ -31379,14 +31570,14 @@ hin
 hin
 hin
 hin
-nES
+aaN
 izq
 izq
 iZy
 izq
 izq
-mwx
-kim
+aaN
+aaS
 uVC
 pUu
 suR
@@ -31397,7 +31588,7 @@ izq
 iZy
 sRE
 izq
-mwx
+aaN
 sRE
 izq
 iZy
@@ -31409,25 +31600,25 @@ aio
 epk
 sRE
 izq
-mwx
+aaN
 spo
 iSS
 tfk
 rmo
 mON
-hqp
-bfU
+aaO
+aaU
 izq
 iZy
 sRE
 sRE
-mwx
+aaN
 izq
 iIG
 iZy
 izq
 izq
-mwx
+aaN
 gmB
 wQG
 gmB
@@ -31536,7 +31727,7 @@ tFp
 tFp
 pog
 tFp
-tFp
+fSA
 tFp
 pog
 tFp
@@ -31637,13 +31828,13 @@ trD
 hin
 hin
 hin
-nES
+aaN
 kim
 iSS
 iSS
 iSS
 iSS
-hqp
+aaO
 iSS
 uVC
 iSS
@@ -31655,7 +31846,7 @@ iSS
 iSS
 uVC
 iSS
-hqp
+aaO
 jDy
 izq
 izq
@@ -31667,25 +31858,25 @@ izq
 sRE
 hyy
 izq
-mwx
+aaN
 sRE
 ttX
 hyy
 sRE
 rcn
-hqp
+aaO
 uVC
 iSS
 iSS
 uVC
 tfB
-mwx
+aaN
 izq
 izq
 izq
 dSq
 izq
-mwx
+aaN
 gmB
 hin
 jiE
@@ -31779,13 +31970,9 @@ tFp
 tFp
 tFp
 pog
-tFp
-tFp
-tFp
-tFp
-tFp
-pog
-tFp
+lrD
+aaA
+aaA
 tFp
 tFp
 pog
@@ -31794,6 +31981,10 @@ tFp
 tFp
 pog
 tFp
+tFp
+tFp
+pog
+fSA
 cSq
 tFp
 pog
@@ -31895,13 +32086,13 @@ trD
 dHT
 hin
 hin
-nES
+aaN
 izq
 izq
 izq
 dfg
 iSS
-hqp
+aaO
 sHB
 uVC
 iSS
@@ -31913,7 +32104,7 @@ iSS
 sHB
 uVC
 yfJ
-mwx
+aaN
 sRE
 izq
 izq
@@ -31925,25 +32116,25 @@ aio
 sRE
 sRE
 izq
-mwx
+aaN
 sRE
 aio
 sRE
 jIQ
 sRE
-mwx
+aaN
 sRE
 lsK
 iSS
 uVC
 uVC
-hqp
+aaO
 iSS
 iSS
 lsH
 izq
 izq
-mwx
+aaN
 hin
 hin
 xKk
@@ -32153,25 +32344,25 @@ oOt
 dHT
 trD
 hin
-mwx
-nES
-nES
-mwx
-mwx
-mwx
-mwx
-kRk
-kRk
-mwx
-kRk
-kRk
-kRk
-mwx
-mwx
-kRk
-kRk
-mwx
-mwx
+aaN
+aaN
+aaN
+aaN
+aaN
+aaN
+aaN
+tWb
+tWb
+aaN
+tWb
+tWb
+tWb
+aaN
+aaN
+tWb
+tWb
+aaN
+aaN
 sRE
 izq
 aio
@@ -32183,25 +32374,25 @@ izq
 cXe
 sRE
 izq
-mwx
-kRk
-mwx
-kRk
-mwx
-kRk
-mwx
-kRk
-mwx
-mwx
-kRk
-kRk
-mwx
-mwx
-mwx
-mwx
-mwx
-mwx
-mwx
+aaN
+tWb
+aaN
+tWb
+aaN
+tWb
+aaN
+tWb
+aaN
+aaN
+tWb
+tWb
+aaN
+aaN
+aaN
+aaN
+aaN
+aaN
+aaN
 gmB
 hin
 pbu
@@ -32311,7 +32502,7 @@ tFp
 ktO
 tFp
 tFp
-tFp
+aaA
 ktO
 tFp
 tFp
@@ -32417,7 +32608,7 @@ hin
 hin
 hin
 hin
-mwx
+aaN
 sRE
 sRE
 pFB
@@ -32429,8 +32620,8 @@ iSS
 bcg
 uVC
 iSS
-hqp
-bfU
+aaO
+aaU
 izq
 izq
 sRE
@@ -32441,26 +32632,26 @@ tiH
 sRE
 sRE
 aNc
-hqp
+aaO
 rmo
 iSS
 crc
 iSS
 uVC
-hqp
+aaO
 uVC
 iSS
 uKA
 sRE
 sRE
-mwx
+aaN
 hin
 hin
 hin
 hin
 hin
 trD
-jdY
+hin
 hin
 lfL
 xxr
@@ -32675,19 +32866,19 @@ hin
 hin
 hin
 hin
-mwx
+aaN
 sRE
 sRE
 sRE
 sRE
 sRE
-kRk
+tWb
 izq
 izq
 izq
 sRE
-lTA
-hqp
+aaQ
+aaO
 uVC
 iSS
 iSS
@@ -32699,19 +32890,19 @@ iSS
 uVC
 uVC
 iSS
-hqp
+aaO
 rmo
 iSS
 iSS
 iSS
 tfB
-mwx
+aaN
 sRE
 aio
 izq
 sRE
 aKV
-mwx
+aaN
 hin
 trD
 trD
@@ -32933,7 +33124,7 @@ hin
 hin
 hin
 hin
-mwx
+aaN
 hiL
 uVC
 tfk
@@ -32945,7 +33136,7 @@ iSS
 pUu
 uVC
 iSS
-hqp
+aaO
 uVC
 iSS
 pUu
@@ -32957,19 +33148,19 @@ iSS
 tfk
 uVC
 nfI
-mwx
+aaN
 sRE
 izq
 iZy
 izq
 sRE
-mwx
+aaN
 jsI
 izq
 iZy
 sRE
 izq
-mwx
+aaN
 xLa
 gmB
 laI
@@ -33191,19 +33382,19 @@ hin
 hin
 hin
 hin
-mwx
+aaN
 sRE
 sRE
 sRE
 sRE
 nST
-cWF
+aaP
 anJ
 izq
 hBW
 sRE
 izq
-mwx
+aaN
 lMU
 iSS
 iSS
@@ -33215,19 +33406,19 @@ iSS
 rmo
 rmo
 iSS
-hqp
+aaO
 rmo
 xrA
 iSS
 sKC
 rmo
-hqp
+aaO
 iSS
 iSS
 iSS
 rNr
 aio
-mwx
+aaN
 hin
 trD
 gmB
@@ -33449,19 +33640,19 @@ hin
 hin
 hin
 hin
-mwx
+aaN
 sRE
 sRE
 jkx
 uVC
 uVC
-hqp
+aaO
 iSS
 iSS
 iSS
 uVC
 sHB
-hqp
+aaO
 uVC
 vfs
 bja
@@ -33473,19 +33664,19 @@ sHB
 uVC
 uVC
 iSS
-hqp
+aaO
 lba
 izq
 lsK
 iSS
 uVC
-hqp
+aaO
 iSS
 iSS
 anJ
 izq
 izq
-mwx
+aaN
 hin
 trD
 xLa
@@ -33707,43 +33898,43 @@ hin
 hin
 hin
 hin
-mwx
-kRk
-kRk
-kRk
-kRk
-kRk
-mwx
-mwx
-mwx
-mwx
-kRk
-kRk
-mwx
-kRk
-kRk
-kRk
-kRk
-mwx
-mwx
-kRk
-kRk
-kRk
-kRk
-mwx
-mwx
-kRk
-mwx
-mwx
-mwx
-kRk
-mwx
-mwx
-mwx
-mwx
-mwx
-mwx
-mwx
+aaN
+tWb
+tWb
+tWb
+tWb
+tWb
+aaN
+aaN
+aaN
+aaN
+tWb
+tWb
+aaN
+tWb
+tWb
+tWb
+tWb
+aaN
+aaN
+tWb
+tWb
+tWb
+tWb
+aaN
+aaN
+tWb
+aaN
+aaN
+aaN
+tWb
+aaN
+aaN
+aaN
+aaN
+aaN
+aaN
+aaN
 hin
 hin
 hin
@@ -33965,37 +34156,37 @@ hin
 hin
 hin
 hin
-mwx
+aaN
 sRE
 mMt
 sRE
-vhF
+aaR
 sRE
-mwx
+aaN
 izq
 izq
 xGQ
 uVC
 uVC
-hqp
+aaO
 uVC
 drX
 uVC
 uVC
 iSS
-hqp
+aaO
 uVC
-jDy
+aaW
 sRE
 sRE
 aNc
-hqp
+aaO
 rmo
 iSS
 iSS
 uKA
 sRE
-mwx
+aaN
 hin
 dsX
 dsX
@@ -34223,37 +34414,37 @@ hin
 hin
 hin
 hin
-mwx
+aaN
 sRE
 izq
 sRE
 izq
 sRE
-mwx
+aaN
 izq
 jvV
 aio
 sRE
 sRE
-mwx
+aaN
 sRE
 izq
 sRE
 sRE
 izq
-mwx
+aaN
 sRE
 sRE
 sRE
 sRE
 izq
-mwx
+aaN
 sRE
 aio
 izq
 izq
 sRE
-mwx
+aaN
 hin
 dsX
 uch
@@ -34481,37 +34672,37 @@ hin
 hin
 hin
 hin
-mwx
+aaN
 sRE
 izq
 epk
 izq
 sRE
-mwx
+aaN
 izq
 iIG
 iZy
 sRE
 sRE
-mwx
+aaN
 sRE
 izq
 epk
 sRE
 aNc
-hqp
-bfU
+aaO
+aaU
 sRE
 epk
 hyy
 izq
-mwx
+aaN
 sRE
 izq
 iZy
 aio
 vWk
-mwx
+aaN
 trD
 dsX
 fED
@@ -34739,37 +34930,37 @@ hin
 hin
 hin
 hin
-mwx
+aaN
 sRE
 izq
 nST
 izq
 lQj
-hqp
+aaO
 iSS
 iSS
 iSS
 uVC
 uVC
-hqp
-bfU
+aaO
+aaU
 eVx
 sRE
 cXe
 izq
-mwx
+aaN
 sRE
 hyv
 sRE
 cXe
 izq
-mwx
+aaN
 aoj
 izq
 izq
 iIG
 izq
-mwx
+aaN
 trD
 dsX
 qlR
@@ -34997,37 +35188,37 @@ hin
 hin
 hin
 hin
-mwx
+aaN
 sRE
 izq
 sRE
 mzG
 uVC
-hqp
+aaO
 iSS
 iSS
 lsH
 sRE
 sRE
-mwx
+aaN
 sRE
 izq
 oRr
 sRE
 ttI
-mwx
+aaN
 sRE
 sRE
 wsi
 uVC
 iSS
-hqp
+aaO
 iSS
 iSS
 lsH
 izq
 izq
-mwx
+aaN
 trD
 dsX
 dsX
@@ -35255,37 +35446,37 @@ trD
 hin
 hin
 hin
-mwx
-kRk
-mwx
-kRk
-mwx
-kRk
-mwx
-mwx
-mwx
-mwx
-kRk
-kRk
-mwx
-kRk
-mwx
-kRk
-kRk
+aaN
+tWb
+aaN
+tWb
+aaN
+tWb
+aaN
+aaN
+aaN
+aaN
+tWb
+tWb
+aaN
 kRk
 mwx
 kRk
 kRk
 kRk
-kRk
-mwx
-mwx
-mwx
-mwx
-mwx
-mwx
-mwx
-mwx
+aaN
+tWb
+tWb
+tWb
+tWb
+aaN
+aaN
+aaN
+aaN
+aaN
+aaN
+aaN
+aaN
 trD
 dsX
 gNP
@@ -35513,7 +35704,7 @@ trD
 hin
 hin
 hin
-mwx
+aaN
 sJr
 izq
 sRE
@@ -35525,19 +35716,19 @@ izq
 izq
 sRE
 sRE
-mwx
+aaN
 sRE
 izq
 sRE
 sRE
 sRE
-mwx
+aaN
 sRE
-vhF
+aaR
 sRE
 sRE
 izq
-mwx
+aaN
 hin
 hin
 hin
@@ -35771,7 +35962,7 @@ trD
 hin
 hin
 hin
-mwx
+aaN
 izq
 izq
 sRE
@@ -35783,19 +35974,19 @@ izq
 izq
 sRE
 sRE
-mwx
+aaN
 sJr
 aio
 sRE
 sRE
 sRE
-mwx
+aaN
 sRE
 izq
 hyy
 sRE
 lVm
-mwx
+aaN
 hin
 hin
 trD
@@ -36029,31 +36220,31 @@ trD
 hin
 hin
 hin
-mwx
+aaN
 hZd
 iSS
 wdk
 iSS
 iSS
 iSS
-uhw
+iSS
 xrA
 pUu
 uVC
 uVC
-hqp
+aaO
 iSS
 iSS
 tfk
 uVC
 cgW
-mwx
+aaN
 sRE
 izq
 epk
 sRE
 sRE
-mwx
+aaN
 hin
 hin
 trD
@@ -36287,7 +36478,7 @@ trD
 hin
 hin
 hin
-mwx
+aaN
 izq
 izq
 sRE
@@ -36299,19 +36490,19 @@ izq
 izq
 sRE
 rcn
-hqp
+aaO
 anJ
 izq
 sRE
 dfZ
 sRE
-mwx
+aaN
 sRE
 jvV
 sRE
 sRE
 sRE
-mwx
+aaN
 hin
 hin
 trD
@@ -36545,31 +36736,31 @@ hin
 hin
 hin
 hin
-mwx
+aaN
 izq
-hMD
+izq
 xZA
 izq
 izq
 iIG
 aio
-hMD
+izq
 izq
 sRE
 sRE
-mwx
+aaN
 izq
 izq
 sRE
 sRE
 pXG
-hqp
-fnL
+aaO
+aaX
 izq
 icC
 sRE
 sRE
-mwx
+aaN
 hin
 hin
 trD
@@ -36803,31 +36994,31 @@ hin
 hin
 hin
 hin
-mwx
+aaN
 izq
 izq
 sRE
 izq
-hMD
+izq
 anx
 izq
 izq
 izq
 sRE
 sRE
-mwx
-mwx
-mwx
-kRk
-kRk
-kRk
-mwx
-kRk
-mwx
-mwx
-kRk
-kRk
-mwx
+aaN
+aaN
+aaN
+tWb
+tWb
+tWb
+aaN
+tWb
+aaN
+aaN
+tWb
+tWb
+aaN
 hin
 hin
 trD
@@ -37061,7 +37252,7 @@ hin
 hin
 hin
 hin
-mwx
+aaN
 izq
 izq
 sRE
@@ -37073,19 +37264,19 @@ izq
 aio
 sRE
 sRE
-mwx
+aaN
 izq
 izq
 sJr
 sRE
 sRE
-mwx
+aaN
 sRE
 izq
 izq
 mMt
 sRE
-mwx
+aaN
 hin
 hin
 trD
@@ -37319,9 +37510,9 @@ hin
 hin
 hin
 hin
-mwx
+aaN
 izq
-hMD
+izq
 sRE
 izq
 izq
@@ -37331,19 +37522,19 @@ iIG
 izq
 sRE
 rcn
-hqp
+aaO
 iSS
 iSS
 iSS
 rmo
 rmo
-hqp
+aaO
 fnL
 iIG
 izq
 hBW
 sRE
-mwx
+aaN
 hin
 hin
 trD
@@ -37577,31 +37768,31 @@ hin
 hin
 hin
 hin
-mwx
+aaN
 qjp
 iSS
 wdk
 iSS
-uhw
+iSS
 iSS
 iSS
 iSS
 pUu
 uVC
 uVC
-hqp
+aaO
 uQH
 izq
 iZy
 sRE
 sRE
-mwx
+aaN
 sRE
 izq
 iZy
 izq
 sRE
-mwx
+aaN
 hin
 hin
 trD
@@ -37835,7 +38026,7 @@ hin
 hin
 hin
 hin
-mwx
+aaN
 izq
 izq
 sRE
@@ -37847,19 +38038,19 @@ izq
 izq
 sRE
 sRE
-mwx
+aaN
 izq
 izq
 phG
 sRE
 pXG
-hqp
+aaO
 uVC
 iSS
 iSS
 iSS
 tfB
-mwx
+aaN
 hin
 hin
 trD
@@ -38093,7 +38284,7 @@ trD
 trD
 trD
 hin
-mwx
+aaN
 izq
 izq
 kDc
@@ -38105,19 +38296,19 @@ sfG
 izq
 sRE
 sRE
-mwx
+aaN
 izq
-sfG
+aaV
 izq
 sRE
 sRE
-mwx
+aaN
 sRE
 izq
 izq
-pMc
+aaT
 sRE
-mwx
+aaN
 hin
 hin
 trD
@@ -38351,31 +38542,31 @@ oOt
 oOt
 trD
 hin
-mwx
-mwx
-mwx
-mwx
-mwx
-mwx
-mwx
-kRk
-kRk
-mwx
-kRk
-kRk
-mwx
-mwx
-kRk
-mwx
-kRk
-kRk
-mwx
-kRk
-mwx
-mwx
-kRk
-kRk
-mwx
+aaN
+aaN
+aaN
+aaN
+aaN
+aaN
+aaN
+tWb
+tWb
+aaN
+tWb
+tWb
+aaN
+aaN
+tWb
+aaN
+tWb
+tWb
+aaN
+tWb
+aaN
+aaN
+tWb
+tWb
+aaN
 hin
 hin
 trD
@@ -38615,25 +38806,25 @@ hin
 hin
 hin
 hin
-mwx
+aaN
 sRE
 sRE
 xGQ
 uVC
 uVC
-hqp
+aaO
 iSS
 rmo
 iSS
 gnK
 rmo
-hqp
+aaO
 rmo
 cAm
 izq
 mMt
 sRE
-mwx
+aaN
 hin
 hin
 trD
@@ -38873,25 +39064,25 @@ hin
 hin
 hin
 hin
-mwx
+aaN
 sRE
 sRE
 izq
 sRE
 sRE
-mwx
+aaN
 izq
 sRE
 izq
 izq
 sRE
-mwx
+aaN
 sRE
 aio
 izq
 izq
 sRE
-mwx
+aaN
 hin
 hin
 trD
@@ -39131,25 +39322,25 @@ hin
 hin
 hin
 hin
-mwx
+aaN
 lMU
 rmo
 pUu
 uVC
 uVC
-hqp
+aaO
 uQH
 sRE
 iZy
 fzx
 sRE
-mwx
+aaN
 sRE
 iIG
 iZy
 phG
 sRE
-mwx
+aaN
 hin
 hin
 trD
@@ -39389,25 +39580,25 @@ hin
 hin
 hin
 hin
-mwx
+aaN
 sRE
 sRE
 izq
 sRE
 lQj
-hqp
+aaO
 iSS
 rmo
 iSS
 iSS
 pGP
-mwx
+aaN
 sRE
 izq
 izq
 izq
 sRE
-mwx
+aaN
 hin
 hin
 trD
@@ -39647,25 +39838,25 @@ hin
 hin
 hin
 hin
-mwx
+aaN
 sRE
 sRE
-sfG
+aaV
 sRE
 sRE
-mwx
+aaN
 izq
 jIQ
 izq
 izq
 sRE
-mwx
+aaN
 icC
 izq
-sfG
+aaV
 izq
 sRE
-mwx
+aaN
 hin
 hin
 trD
@@ -39762,7 +39953,7 @@ oOt
 oOt
 trD
 oGK
-uJi
+rVW
 oGK
 pog
 tFp
@@ -39783,7 +39974,7 @@ tFp
 tFp
 tFp
 tFp
-tFp
+aaA
 tFp
 jAo
 pog
@@ -39905,25 +40096,25 @@ hin
 hin
 hin
 hin
-mwx
-kRk
-kRk
-kRk
-kRk
-kRk
-mwx
-mwx
-mwx
-mwx
-mwx
-kRk
-mwx
-mwx
-mwx
-kRk
-mwx
-kRk
-mwx
+aaN
+tWb
+tWb
+tWb
+tWb
+tWb
+aaN
+aaN
+aaN
+aaN
+aaN
+tWb
+aaN
+aaN
+aaN
+tWb
+aaN
+tWb
+aaN
 hin
 hin
 trD
@@ -40043,7 +40234,7 @@ tFp
 tFp
 tFp
 cSq
-tFp
+aaA
 pog
 tFp
 tFp
@@ -40163,13 +40354,13 @@ hin
 hin
 hin
 hin
-mwx
+aaN
 sRE
 sRE
 sRE
 sRE
 sRE
-mwx
+aaN
 izq
 izq
 izq
@@ -40178,10 +40369,10 @@ mMt
 izq
 izq
 izq
-vhF
+aaR
 izq
 sRE
-mwx
+aaN
 hin
 trD
 trD
@@ -40328,7 +40519,7 @@ tFp
 tFp
 pog
 tFp
-cSq
+aaC
 tFp
 pog
 tFp
@@ -40421,13 +40612,13 @@ hin
 hin
 hin
 hin
-mwx
+aaN
 sRE
 sRE
 oRr
 sRE
 sRE
-mwx
+aaN
 aio
 izq
 izq
@@ -40439,7 +40630,7 @@ izq
 izq
 izq
 sRE
-mwx
+aaN
 hin
 trD
 oOt
@@ -40585,9 +40776,9 @@ tFp
 jSV
 tFp
 pog
+aaA
 tFp
-tFp
-tFp
+aaB
 pog
 tFp
 jSV
@@ -40679,13 +40870,13 @@ hin
 hin
 hin
 hin
-mwx
+aaN
 hiL
 rmo
 tfk
 uVC
 uVC
-hqp
+aaO
 bSS
 izq
 iZy
@@ -40697,7 +40888,7 @@ aio
 iZy
 izq
 sRE
-mwx
+aaN
 hin
 trD
 oOt
@@ -40937,13 +41128,13 @@ trD
 hin
 hin
 hin
-mwx
+aaN
 sRE
 sRE
 sRE
 sRE
 rcn
-hqp
+aaO
 iSS
 iSS
 iSS
@@ -40955,7 +41146,7 @@ iSS
 iSS
 iSS
 tfB
-mwx
+aaN
 hin
 trD
 oOt
@@ -41060,7 +41251,7 @@ rVW
 rVW
 oGK
 oGK
-pog
+aaG
 tFp
 tFp
 tFp
@@ -41195,13 +41386,13 @@ trD
 hin
 hin
 hin
-mwx
+aaN
 sRE
 sRE
 jIQ
 sRE
 sRE
-mwx
+aaN
 izq
 izq
 izq
@@ -41213,7 +41404,7 @@ izq
 izq
 izq
 sRE
-mwx
+aaN
 hin
 trD
 oOt
@@ -41453,13 +41644,13 @@ trD
 trD
 hin
 hin
-mwx
-kRk
-kRk
-mwx
-kRk
-kRk
-mwx
+aaN
+tWb
+tWb
+aaN
+tWb
+tWb
+aaN
 izq
 izq
 iIG
@@ -41471,7 +41662,7 @@ izq
 dSq
 iIG
 sRE
-mwx
+aaN
 hin
 trD
 oOt
@@ -41711,13 +41902,13 @@ oOt
 trD
 hin
 hin
-mwx
+aaN
 mMt
 sRE
 izq
 sRE
-vhF
-mwx
+aaR
+aaN
 izq
 izq
 izq
@@ -41729,7 +41920,7 @@ izq
 izq
 izq
 sRE
-mwx
+aaN
 trD
 trD
 oOt
@@ -41969,13 +42160,13 @@ oOt
 trD
 hin
 hin
-mwx
+aaN
 izq
 sRE
 izq
 sRE
 izq
-mwx
+aaN
 izq
 izq
 izq
@@ -41987,7 +42178,7 @@ izq
 izq
 izq
 sRE
-mwx
+aaN
 trD
 oOt
 oOt
@@ -42131,7 +42322,7 @@ tFp
 pog
 tFp
 tFp
-tFp
+fSA
 tFp
 tFp
 tFp
@@ -42227,13 +42418,13 @@ oOt
 trD
 hin
 hin
-mwx
+aaN
 kim
 rmo
 pUu
 uVC
 iSS
-hqp
+aaO
 anJ
 izq
 iZy
@@ -42245,7 +42436,7 @@ izq
 iZy
 izq
 sRE
-mwx
+aaN
 rVW
 oOt
 eNc
@@ -42485,13 +42676,13 @@ oOt
 trD
 trD
 hin
-mwx
+aaN
 izq
 sRE
 izq
 sRE
 izq
-mwx
+aaN
 izq
 izq
 izq
@@ -42503,7 +42694,7 @@ izq
 izq
 izq
 sRE
-mwx
+aaN
 rVW
 oOt
 oOt
@@ -42743,13 +42934,13 @@ oOt
 oOt
 trD
 hin
-mwx
+aaN
 izq
 jIQ
 izq
 tkR
 iSS
-hqp
+aaO
 uQH
 izq
 izq
@@ -42761,7 +42952,7 @@ izq
 izq
 izq
 aKV
-mwx
+aaN
 rVW
 oOt
 oOt
@@ -42904,7 +43095,7 @@ tFp
 tFp
 pog
 tFp
-tFp
+fSA
 tFp
 pog
 tFp
@@ -43001,25 +43192,25 @@ oOt
 oOt
 trD
 trD
-mwx
-mwx
-mwx
-mwx
-mwx
-mwx
-mwx
-mwx
-mwx
-mwx
-mwx
-mwx
-mwx
-mwx
-mwx
-mwx
-mwx
-mwx
-mwx
+aaN
+aaN
+aaN
+aaN
+aaN
+aaN
+aaN
+aaN
+aaN
+aaN
+aaN
+aaN
+aaN
+aaN
+aaN
+aaN
+aaN
+aaN
+aaN
 rVW
 eNc
 oOt
@@ -43161,9 +43352,9 @@ tFp
 tFp
 tFp
 pog
-cHx
-mOT
-mOT
+fSA
+tFp
+tFp
 pog
 tFp
 tFp
@@ -43419,9 +43610,9 @@ tFp
 tFp
 tFp
 pog
-tFp
-tFp
-tFp
+lrD
+aaB
+lrD
 pog
 tFp
 tFp
@@ -44698,7 +44889,7 @@ pog
 pog
 pog
 tFp
-tFp
+fSA
 tFp
 pog
 tFp
@@ -44922,7 +45113,7 @@ oOt
 trD
 pog
 tFp
-tFp
+fSA
 tFp
 pog
 tFp
@@ -44951,8 +45142,8 @@ tFp
 tFp
 tFp
 pog
-tFp
-mjM
+aaA
+fSA
 tFp
 tFp
 tFp
@@ -45209,10 +45400,10 @@ tFp
 tFp
 tFp
 pog
+lrD
 tFp
-ihE
 tFp
-tFp
+fSA
 tFp
 tFp
 jSV
@@ -45437,7 +45628,7 @@ oOt
 oOt
 trD
 pog
-tFp
+fSA
 cSq
 tFp
 pog
@@ -45467,9 +45658,9 @@ tFp
 tFp
 tFp
 pog
+fSA
 tFp
-ihE
-tFp
+fSA
 tFp
 tFp
 tFp
@@ -45696,7 +45887,7 @@ oOt
 trD
 pog
 sci
-tFp
+fSA
 jAo
 pog
 tFp
@@ -46228,7 +46419,7 @@ tFp
 tFp
 pog
 tFp
-tFp
+lrD
 tFp
 tFp
 tFp
@@ -48492,11 +48683,11 @@ wAv
 okg
 sju
 nBC
-osx
-osx
-osx
-jvG
-jvG
+aaL
+aaK
+aaJ
+aaI
+aaH
 bje
 wRK
 vOI
@@ -49629,7 +49820,7 @@ tFp
 pog
 jSV
 tFp
-tFp
+fSA
 pog
 pog
 pog
@@ -49887,7 +50078,7 @@ tFp
 pog
 tFp
 tFp
-tFp
+lrD
 pog
 tFp
 tFp
@@ -50143,9 +50334,9 @@ jSV
 jSV
 tFp
 pog
-mMi
-mOT
-mOT
+aaA
+tFp
+tFp
 pog
 tFp
 tFp
@@ -50402,8 +50593,8 @@ tFp
 tFp
 pog
 tFp
-tFp
-tFp
+fSA
+aaA
 pog
 tFp
 tFp
@@ -52932,7 +53123,7 @@ tFp
 tFp
 tFp
 tFp
-tFp
+lrD
 tFp
 tFp
 pog
@@ -52973,9 +53164,9 @@ pog
 pog
 pog
 ktO
-bkd
-wxd
-wxd
+tFp
+tFp
+lrD
 pog
 tFp
 jSV
@@ -52990,7 +53181,7 @@ tFp
 tFp
 tFp
 tFp
-tFp
+fSA
 tFp
 jAo
 pog
@@ -53231,7 +53422,7 @@ tFp
 tFp
 tFp
 tFp
-tFp
+fSA
 tFp
 tFp
 pog
@@ -53250,7 +53441,7 @@ tFp
 tFp
 tFp
 cSq
-tFp
+fSA
 pog
 tFp
 tFp
@@ -58399,9 +58590,9 @@ tFp
 tFp
 tFp
 pog
-kIW
 tFp
 tFp
+fSA
 tFp
 pog
 tFp
@@ -58657,7 +58848,7 @@ tFp
 tFp
 tFp
 pog
-kIW
+fSA
 tFp
 tFp
 tFp
@@ -61210,9 +61401,9 @@ jSV
 pog
 jSV
 tFp
+aaA
 tFp
-chx
-tFp
+fSA
 pog
 owu
 owu
@@ -61469,7 +61660,7 @@ pog
 tFp
 tFp
 tFp
-xUb
+fSA
 tFp
 ktO
 tFp
@@ -61727,8 +61918,8 @@ pog
 tFp
 tFp
 tFp
-xUb
 tFp
+aaA
 pog
 tFp
 tFp
@@ -63543,9 +63734,9 @@ tFp
 tFp
 tFp
 tFp
-tFp
-jXy
-tFp
+aaA
+lrD
+lrD
 pog
 tFp
 tFp
@@ -63800,9 +63991,9 @@ tFp
 tFp
 jSV
 tFp
-tFp
-tFp
-xUb
+fSA
+fSA
+aaA
 tFp
 pog
 tFp
@@ -64056,11 +64247,11 @@ tFp
 tFp
 tFp
 tFp
+aaA
 tFp
 tFp
 tFp
-tFp
-xUb
+fSA
 tFp
 pog
 tFp
@@ -64333,8 +64524,8 @@ tFp
 tFp
 tFp
 pog
-uXd
 tFp
+aaA
 tFp
 tFp
 pog
@@ -64591,7 +64782,7 @@ tFp
 tFp
 tFp
 pog
-kIW
+aaA
 tFp
 tFp
 tFp
@@ -64849,9 +65040,9 @@ tFp
 jSV
 tFp
 pog
-kIW
 tFp
-tFp
+lrD
+aaA
 tFp
 pog
 tFp
@@ -65519,7 +65710,7 @@ xxr
 bHN
 bHN
 bHN
-rhR
+aaM
 aFR
 aFR
 lkn
@@ -70005,7 +70196,7 @@ tFp
 tFp
 tFp
 pog
-tFp
+fSA
 jAo
 tFp
 pog
@@ -70523,7 +70714,7 @@ tFp
 ktO
 tFp
 tFp
-tFp
+fSA
 pog
 tFp
 tFp
@@ -70796,7 +70987,7 @@ tFp
 tFp
 pog
 tFp
-tFp
+aaA
 tFp
 fSA
 pog
@@ -71054,7 +71245,7 @@ tFp
 tFp
 pog
 tFp
-tFp
+fSA
 tFp
 lrD
 pog
@@ -71314,7 +71505,7 @@ pog
 tFp
 tFp
 jSV
-lrD
+tFp
 pog
 tFp
 tFp
@@ -71570,7 +71761,7 @@ owu
 owu
 pog
 tFp
-tFp
+aaA
 tFp
 ktO
 pog
@@ -72033,7 +72224,7 @@ pog
 ktO
 pog
 tFp
-tFp
+aaA
 tFp
 pog
 tFp
@@ -72085,7 +72276,7 @@ tFp
 tFp
 tFp
 pog
-tFp
+fSA
 tFp
 tFp
 pog
@@ -72285,8 +72476,8 @@ trD
 trD
 trD
 pog
-tFp
-vKr
+vuC
+fSA
 tFp
 tFp
 tFp
@@ -72312,7 +72503,7 @@ tFp
 tFp
 tFp
 tFp
-tFp
+fSA
 tFp
 ktO
 tFp
@@ -72544,10 +72735,10 @@ trD
 trD
 pog
 tFp
-ihE
 tFp
 tFp
-tFp
+aaB
+aaA
 jSV
 tFp
 tFp
@@ -72801,9 +72992,9 @@ trD
 trD
 trD
 pog
+fSA
 tFp
-ihE
-tFp
+lrD
 tFp
 tFp
 tFp
@@ -75399,9 +75590,9 @@ tFp
 tFp
 tFp
 tFp
-tFp
-tFp
-bgW
+fSA
+vuC
+lrD
 pog
 tFp
 tFp
@@ -75419,7 +75610,7 @@ tFp
 tFp
 tFp
 pog
-tFp
+fSA
 cSq
 tFp
 tFp
@@ -75650,16 +75841,16 @@ trD
 trD
 pog
 tFp
-tFp
+fSA
 jSV
 tFp
 tFp
-jSV
+aaF
 tFp
+aaB
 tFp
-tFp
-tFp
-lrD
+vuC
+vuC
 pog
 tFp
 tFp
@@ -75678,8 +75869,8 @@ tFp
 tFp
 pog
 jAo
-tFp
-tFp
+fSA
+fSA
 tFp
 tFp
 tFp
@@ -75912,12 +76103,12 @@ tFp
 tFp
 tFp
 tFp
+fSA
 tFp
 tFp
 tFp
 tFp
 tFp
-lrD
 pog
 tFp
 tFp
@@ -76194,7 +76385,7 @@ tFp
 tFp
 pog
 tFp
-jzu
+tFp
 tFp
 tFp
 tFp
@@ -76452,7 +76643,7 @@ tFp
 tFp
 pog
 tFp
-ihE
+tFp
 tFp
 tFp
 tFp
@@ -76710,9 +76901,9 @@ jSV
 tFp
 pog
 tFp
-ihE
 tFp
 tFp
+fSA
 tFp
 tFp
 tFp
