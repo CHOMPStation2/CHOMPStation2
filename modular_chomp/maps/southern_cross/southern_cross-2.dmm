@@ -8418,9 +8418,6 @@
 /turf/simulated/floor/tiled/dark,
 /area/hallway/primary/firstdeck/auxdockaft)
 "aSb" = (
-/obj/machinery/computer/shuttle_control/exploration{
-	dir = 8
-	},
 /obj/machinery/camera/network/carrier{
 	c_tag = "CAR - Sling Shuttle";
 	dir = 9

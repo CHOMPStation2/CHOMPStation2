@@ -136,7 +136,7 @@ GLOBAL_LIST_EMPTY(station_waypoints) //Create global list for station waypoints,
 		"ursula_dock",
 		"stargazer_dock",
 		"needle_dock",
-		"echidna_dock"
+		"echidna_dock",
 		)
 
 /obj/effect/overmap/visitable/sector/Southern_Cross/get_space_zlevels() //These are the primary levels that our space station resides in. This also indicates what levels astronauts can drift into.
