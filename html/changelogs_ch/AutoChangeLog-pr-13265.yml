@@ -1,8 +1,0 @@
-author: "CHOMPStation2StaffMirrorBot"
-delete-after: True
-changes:
-  - bugfix: "weather subsystem processing mobs twice after tick check"
-  - bugfix: "server maint subsystem never removing entries from the query, relying on never hitting tick check"
-  - bugfix: "ooc note decoding"
-  - bugfix: "gripper runtime"
-  - bugfix: "modify robot heavy performance issues"
