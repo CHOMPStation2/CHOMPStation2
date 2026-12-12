@@ -1,27 +1,15 @@
 /obj/effect/step_trigger/message
 	var/message	//the message to give to the mob
 	var/once = 1
-	var/list/mobs = list()	//CHOMPEdit - mobs we've sent our message to
 
-<<<<<<< HEAD
-/obj/effect/step_trigger/message/Trigger(mob/M as mob)
-	//CHOMPEdit start - tweaked message trigger to be more sane
-	if(M.client)
-=======
 /obj/effect/step_trigger/message/Trigger(atom/movable/A)
 	if(!ismob(A))
 		return
 	var/mob/trigger_mob = A
 	if(trigger_mob.client)
 		to_chat(trigger_mob, span_info("[message]"))
->>>>>>> 974e948fe7 (small fixes (#19932))
 		if(once)
-			if(M in mobs)
-				return
-			else
-				mobs += M
-		to_chat(M, span_info("[message]"))
-	//CHOMPEdit end
+			qdel(src)
 
 /obj/effect/step_trigger/teleport_fancy
 	var/locationx
