@@ -9,13 +9,8 @@
 export const IMPL_HUB_STORAGE = 1;
 export const IMPL_IFRAME_INDEXED_DB = 2;
 
-<<<<<<< HEAD
 const KEY_NAME = 'chomp'; // CHOMPEdit - CHOMPStation Localstore
-type StorageImplementation =
-=======
-const KEY_NAME = 'virgo';
 export type StorageImplementation =
->>>>>>> 4ea5177475 (Various changes and fixes (#19919))
   | typeof IMPL_HUB_STORAGE
   | typeof IMPL_IFRAME_INDEXED_DB;
 
