@@ -21,6 +21,7 @@
 			"label": "Build All"
 		},
 		{
+<<<<<<< HEAD
 			"type": "process",
 			"command": "tools/build/build.sh",
 			"args": ["-DLOWMEMORYMODE"],
@@ -161,6 +162,8 @@
 			"label": "Build All (Force Minitest)"
 		},
 		{
+=======
+>>>>>>> af699c2737 (implement build flags (#19944))
 			"type": "dreammaker",
 			"dme": "vorestation.dme",
 			"problemMatcher": ["$dreammaker"],

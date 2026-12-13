@@ -192,9 +192,12 @@
 
 /obj/item/transfer_valve/proc/toggle_valve()
 	if(!valve_open && (tank_one && tank_two))
+<<<<<<< HEAD
 		var/turf/bombturf = get_turf(src)
 		var/area/A = get_area(bombturf)
 
+=======
+>>>>>>> af699c2737 (implement build flags (#19944))
 		var/attacher_name = ""
 		if(!attacher)
 			attacher_name = "Unknown"
