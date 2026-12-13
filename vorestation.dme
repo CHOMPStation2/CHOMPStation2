@@ -1147,11 +1147,7 @@
 #include "code\game\area\areas_vr.dm"
 #include "code\game\area\asteroid_areas.dm"
 #include "code\game\area\Space Station 13 areas.dm"
-<<<<<<< HEAD
 #include "code\game\area\Space Station 13 areas_ch.dm"
-#include "code\game\area\Space Station 13 areas_vr.dm"
-=======
->>>>>>> 7935c2e987 (sorted areas (#19929))
 #include "code\game\area\ss13_deprecated_areas.dm"
 #include "code\game\area\areas\away_content.dm"
 #include "code\game\area\areas\centcom.dm"
@@ -5385,6 +5381,7 @@
 #include "modular_chomp\code\datums\supplypacks\misc.dm"
 #include "modular_chomp\code\datums\supplypacks\science.dm"
 #include "modular_chomp\code\datums\supplypacks\security.dm"
+#include "modular_chomp\code\game\area\unsorted_areas.dm"
 #include "modular_chomp\code\datums\supplypacks\supply.dm"
 #include "modular_chomp\code\datums\underwear\socks.dm"
 #include "modular_chomp\code\datums\uplink\stealthy_weapons.dm"
