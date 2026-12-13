@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 /*
 
 ### This file contains a list of all the areas in your station. Format is as follows:
@@ -2628,6 +2629,8 @@ NOTE: there are two lists of areas in the end of this file: centcom and station 
 	dynamic_lighting = 0
 	requires_power = 0
 
+=======
+>>>>>>> 7935c2e987 (sorted areas (#19929))
 /////////////////////////////////////////////////////////////////////
 /*
  * Lists of areas to be used with is_type_in_list.
@@ -2689,20 +2692,3 @@ GLOBAL_LIST_INIT(the_station_areas, list(
 	/area/ai_upload_foyer,
 	/area/ai
 ))
-
-
-
-
-/area/beach
-	name = "Keelin's private beach"
-	icon_state = "yellow"
-	luminosity = 1
-	dynamic_lighting = 0
-	requires_power = 0
-
-/area/shadekin
-	name = "\improper Shadekin Retreat"
-	icon_state = "blue"
-	requires_power = 0
-	ambience = AMBIENCE_OTHERWORLDLY
-	flags = RAD_SHIELDED | AREA_FLAG_IS_NOT_PERSISTENT | BLUE_SHIELDED | AREA_ALLOW_LARGE_SIZE | AREA_LIMIT_DARK_RESPITE | AREA_ALLOW_CLOCKOUT | AREA_BLOCK_INSTANT_BUILDING
