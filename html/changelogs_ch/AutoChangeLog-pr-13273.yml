@@ -1,0 +1,4 @@
+author: "CHOMPStation2StaffMirrorBot"
+delete-after: True
+changes:
+  - refactor: "sorts the monolith areas file into smaller files sorted by department/function"
