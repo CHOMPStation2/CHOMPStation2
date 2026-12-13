@@ -1,0 +1,5 @@
+author: "CHOMPStation2StaffMirrorBot"
+delete-after: True
+changes:
+  - code_imp: "implements build flags"
+  - bugfix: "non admins seeing the SDQL2 tab"
