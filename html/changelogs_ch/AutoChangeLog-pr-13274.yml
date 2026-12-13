@@ -1,0 +1,5 @@
+author: "CHOMPStation2StaffMirrorBot"
+delete-after: True
+changes:
+  - code_imp: "update make_types_fancy"
+  - bugfix: "runtime for synth on item_tf"
