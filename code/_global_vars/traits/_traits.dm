@@ -43,4 +43,19 @@ GLOBAL_LIST_INIT(traits_by_type, list(
 		"TRAIT_CLIMBABLE" = TRAIT_CLIMBABLE,
 	)
 ))
+<<<<<<< HEAD
 */
+=======
+
+/// value -> trait name, list of ALL traits that exist in the game, used for any type of accessing.
+GLOBAL_LIST(global_trait_name_map)
+
+/proc/generate_global_trait_name_map()
+	. = list()
+	for(var/key in GLOB.traits_by_type)
+		for(var/tname in GLOB.traits_by_type[key])
+			var/val = GLOB.traits_by_type[key][tname]
+			.[val] = tname
+
+	return .
+>>>>>>> c45f8b7c0c (Added new map helpers (#19942))
