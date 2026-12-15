@@ -1,5 +1,0 @@
-author: "CHOMPStation2StaffMirrorBot"
-delete-after: True
-changes:
-  - bugfix: "robots being unable to interact with some things, like casino prize purchases"
-  - code_imp: "moves the gripper istype to isgripper"
