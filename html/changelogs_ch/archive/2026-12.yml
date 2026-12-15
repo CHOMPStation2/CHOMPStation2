@@ -89,3 +89,18 @@
   - admin: sneaky spawn menu usage has been narc'd, both the menu and the old spawn
       verb now show area and coordinates alongside what item(s) were spawned. repent,
       cheaters. Repent I say!
+2026-12-15:
+  CHOMPStation2StaffMirrorBot:
+  - bugfix: Fixes tgui-dev-server on linux
+  - rscadd: Added a backup RTEG for deadshifts power
+  - qol: Made it so pacmans have balloon alerts
+  - maptweak: Added the RTEG to the tether
+  - rscadd: Added new helpers for mapping (mainly under /obj/effect/mapping_helpers/)
+  - rscadd: Added python script in tools to help resolve access numbers
+  - image: added new map helper icons
+  - image: updated map merge conflict icon
+  - code_imp: updated StrongDMM to the latest version
+  - rscadd: Add a little thank you for playing at the end of the round!
+  - code_imp: some more lazy lists
+  Kashargul:
+  - bugfix: bad path
