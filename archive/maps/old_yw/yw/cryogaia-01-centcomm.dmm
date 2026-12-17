@@ -6776,7 +6776,7 @@
 /area/shuttle/escape)
 "Gv" = (
 /obj/structure/table/reinforced,
-/obj/machinery/librarycomp,
+/obj/machinery/librarycomp/checkin_out,
 /turf/simulated/shuttle/floor/red,
 /area/shuttle/administration/centcom)
 "Gw" = (
