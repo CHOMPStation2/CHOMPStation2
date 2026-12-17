@@ -54,11 +54,7 @@
 	icon_state = "bookSupermatter"
 	item_state = "book15"
 	author = "Central Engineering Division"
-<<<<<<< HEAD
-	title = "Supermatter Engine Operating Manual"
 	//CHOMPEdit Start - Updated Supermatter Engine Manual
-=======
->>>>>>> 8c16cdf8c5 (Tgui Library Update (#18767))
 	dat = {"<html>
 				<head>
 				<style>
@@ -210,13 +206,8 @@
 	icon = 'icons/obj/library_ch.dmi'
 	icon_state = "bookRusty" 				// Chompedit : Changed this to a new unique R-UST manual icon rather than just re-using the Supermatter book cover sprite
 	item_state = "book15"
-<<<<<<< HEAD
 	author = "Central Engineering Division"
-	title = "R-UST Operating Manual"
 	//R-UST guide Re-Writen by Gozulio to reflect how the R-UST actually operates. (CHOMPedit, re-written again :3 By Foxglove)
-=======
-	author = "Cindy Crawfish"
->>>>>>> 8c16cdf8c5 (Tgui Library Update (#18767))
 	dat = {"<html>
 				<head>
 				<style>
@@ -384,14 +375,10 @@
 
 
 /obj/item/book/manual/medical_cloning
-	name = "Cloning Techniques of the 26th Century"
+	name = "Cloning Techniques of the 26th Century" // CHOMPEdit
 	icon_state ="bookCloning"
 	item_state = "book9"
 	author = "Medical Journal, volume 3"		 // Who wrote the thing, can be changed by pen or PC. It is not automatically assigned
-<<<<<<< HEAD
-	title = "Cloning Techniques of the 26th Century"
-=======
->>>>>>> 8c16cdf8c5 (Tgui Library Update (#18767))
 
 	dat = {"<html>
 				<head>
