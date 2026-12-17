@@ -108,3 +108,8 @@
   CHOMPStation2StaffMirrorBot:
   - bugfix: portals no longer allow anchored objects through
   - bugfix: areas being passed to admin jump macros
+2026-12-17:
+  CHOMPStation2StaffMirrorBot:
+  - bugfix: more useful error messages on tgui window crashes
+  lbnesquik:
+  - maptweak: Widen Southern Cross Deck 2 and 3 for multi-tile vehicles
