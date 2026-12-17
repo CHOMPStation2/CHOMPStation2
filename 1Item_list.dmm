@@ -52798,7 +52798,7 @@
 	},
 /area/survivalpod)
 "pvU" = (
-/obj/machinery/librarycom,
+/obj/machinery/librarycomp,
 /turf/simulated/fitness{
 	icon_state = "vault"
 	},

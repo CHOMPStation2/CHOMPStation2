@@ -25477,7 +25477,7 @@
 	dir = 4;
 	pixel_x = 26
 	},
-/obj/machinery/librarycom,
+/obj/machinery/librarycomp,
 /obj/structure/table/woodentable,
 /turf/simulated/floor/wood,
 /area/library)

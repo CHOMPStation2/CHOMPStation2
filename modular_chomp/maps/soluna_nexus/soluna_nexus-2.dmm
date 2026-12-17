@@ -52124,7 +52124,7 @@
 /area/engineering/Locker_Room)
 "eZt" = (
 /obj/structure/table/woodentable,
-/obj/machinery/librarycom,
+/obj/machinery/librarycomp,
 /turf/simulated/floor/wood/alt/parquet,
 /area/crew_quarters/Library)
 "eZQ" = (
