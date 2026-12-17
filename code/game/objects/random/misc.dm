@@ -736,6 +736,7 @@
 				/obj/item/toy/plushie/mouse,
 				/obj/item/toy/plushie/kitten,
 				/obj/item/toy/plushie/lizard,
+				/obj/item/toy/plushie/awakened,
 				/obj/item/toy/plushie/black_cat,
 				/obj/item/toy/plushie/black_fox,
 				/obj/item/toy/plushie/blue_fox,

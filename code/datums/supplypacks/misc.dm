@@ -48,6 +48,7 @@
 			/obj/item/toy/plushie/mouse,
 			/obj/item/toy/plushie/kitten,
 			/obj/item/toy/plushie/lizard,
+			/obj/item/toy/plushie/awakened,
 			/obj/item/toy/plushie/spider,
 			/obj/item/toy/plushie/farwa,
 			/obj/item/toy/plushie/corgi,
@@ -77,7 +78,6 @@
 			/obj/item/toy/plushie/squid/orange,
 			/obj/item/toy/plushie/squid/yellow,
 			/obj/item/toy/plushie/squid/pink,
-			//VOREStation Add Start
 			/obj/item/toy/plushie/lizardplushie/kobold,
 			/obj/item/toy/plushie/slimeplushie,
 			/obj/item/toy/plushie/box,
@@ -96,6 +96,7 @@
 			/obj/item/toy/plushie/dragon/red_east,
 			/obj/item/toy/plushie/dragon/green_east,
 			/obj/item/toy/plushie/dragon/white_east,
+<<<<<<< HEAD
 			/obj/item/toy/plushie/dragon/gold_east,
 			//VOREStation Add End
 			//YawnWider Add Start
@@ -109,6 +110,9 @@
 			/obj/item/toy/plushie/teppi/alt
 			//CHOMPStation Add End
 			)
+=======
+			/obj/item/toy/plushie/dragon/gold_east)
+>>>>>>> 6fe5991d5d (Ports Awakened Plushies + edit_complainer component (#19925))
 	name = "Plushies Crate"
 	desc = "Five random plushies from AlliCo's wide selection!"
 	cost = 15
