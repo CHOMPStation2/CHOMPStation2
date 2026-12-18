@@ -29055,10 +29055,6 @@
 "ocG" = (
 /obj/structure/table/woodentable,
 /obj/machinery/librarycomp,
-/obj/structure/table/woodentable,
-/obj/machinery/camera/network/civilian{
-	c_tag = "Bar Backroom"
-	},
 /turf/simulated/floor/wood,
 /area/library)
 "ocH" = (
