@@ -194,11 +194,8 @@
 	to_spawn = list(
 					/obj/item/book/codex/casino,
 					/obj/item/storage/wallet/casino,
-					/obj/item/spacecasinocash/c1,
+					/obj/item/spacecasinocash/c50,
 					/obj/structure/event/present,
-					/obj/item/toy/nanotrasenballoon,
-					/obj/item/pen/chameleon,
-					/obj/item/chameleon,
 					/obj/item/capture_crystal/basic
 					)
 
@@ -218,7 +215,7 @@
 /datum/gear_disp/casino_reception_loadout
 	name = "Reception gear"
 	to_spawn = list(
-					/obj/item/card/id/casino/both,
+					/obj/item/card/id/casino/booth,
 					/obj/item/casino_platinum_chip,
 					/obj/item/radio/headset/casino,
 					/obj/item/pda/bar,
