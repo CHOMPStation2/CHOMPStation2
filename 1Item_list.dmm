@@ -34791,7 +34791,7 @@
 	},
 /area/survivalpod)
 "kje" = (
-/obj/machinery/librarycomp,
+/obj/machinery/librarycomp/checkin_out,
 /turf/simulated/fitness{
 	icon_state = "vault"
 	},
@@ -52798,7 +52798,7 @@
 	},
 /area/survivalpod)
 "pvU" = (
-/obj/machinery/librarypubliccomp,
+/obj/machinery/librarycomp,
 /turf/simulated/fitness{
 	icon_state = "vault"
 	},

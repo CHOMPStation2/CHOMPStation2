@@ -13049,7 +13049,7 @@
 /turf/simulated/floor/tiled,
 /area/tether/surfacebase/security/upperhall)
 "awd" = (
-/obj/machinery/librarycomp,
+/obj/machinery/librarycomp/checkin_out,
 /obj/structure/table/woodentable,
 /turf/simulated/floor/carpet,
 /area/library)
@@ -25477,7 +25477,7 @@
 	dir = 4;
 	pixel_x = 26
 	},
-/obj/machinery/librarypubliccomp,
+/obj/machinery/librarycomp,
 /obj/structure/table/woodentable,
 /turf/simulated/floor/wood,
 /area/library)

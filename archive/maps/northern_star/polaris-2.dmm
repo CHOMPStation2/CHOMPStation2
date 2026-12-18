@@ -9940,7 +9940,7 @@
 /area/shuttle/administration/centcom)
 "vK" = (
 /obj/structure/table/reinforced,
-/obj/machinery/librarycomp,
+/obj/machinery/librarycomp/checkin_out,
 /turf/simulated/shuttle/floor/red,
 /area/shuttle/administration/centcom)
 "vL" = (
@@ -19942,7 +19942,7 @@
 /area/skipjack_station/start)
 "Rq" = (
 /obj/structure/table/woodentable,
-/obj/machinery/librarycomp{
+/obj/machinery/librarycomp/checkin_out{
 	pixel_y = 6
 	},
 /turf/unsimulated/floor{

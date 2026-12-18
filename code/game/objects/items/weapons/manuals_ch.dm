@@ -4,7 +4,6 @@
 	icon_state = "bookMedical"
 	icon = 'icons/obj/library.dmi'
 	author = "NanoTrasen"
-	title = "Chemical Recipes and Refreshers"
 	dat = {"
 				<head>
 				<style>

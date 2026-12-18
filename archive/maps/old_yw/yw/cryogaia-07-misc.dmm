@@ -6716,7 +6716,7 @@
 /area/space)
 "Hg" = (
 /obj/structure/table/woodentable,
-/obj/machinery/librarycomp{
+/obj/machinery/librarycomp/checkin_out{
 	pixel_y = 6
 	},
 /turf/unsimulated/floor{

@@ -50043,7 +50043,7 @@
 /area/medical/foyer)
 "gAK" = (
 /obj/structure/table/woodentable,
-/obj/machinery/librarycomp,
+/obj/machinery/librarycomp/checkin_out,
 /obj/machinery/light{
 	dir = 1
 	},

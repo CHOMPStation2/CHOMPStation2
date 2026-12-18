@@ -29431,7 +29431,7 @@
 /area/surface/station/park)
 "oaV" = (
 /obj/structure/table/woodentable,
-/obj/machinery/librarycomp,
+/obj/machinery/librarycomp/checkin_out,
 /turf/simulated/floor/wood,
 /area/surface/station/library)
 "obk" = (
