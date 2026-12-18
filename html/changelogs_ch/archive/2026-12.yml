@@ -44,3 +44,72 @@
   Will, Kash:
   - code_imp: Greatly optimizes weather effects by handling them in a subsystem
   - bugfix: spawn object menu options like spawn count and direction work properly
+2026-12-12:
+  CHOMPStation2StaffMirrorBot:
+  - rscadd: Added a few food items to the item tf list for sentient prizes
+  - bugfix: mantraps hard refs
+  - qol: adjust messages triggers to trigger once per mob, not per effect
+  - bugfix: weather subsystem processing mobs twice after tick check
+  - bugfix: server maint subsystem never removing entries from the query, relying
+      on never hitting tick check
+  - bugfix: ooc note decoding
+  - bugfix: gripper runtime
+  - bugfix: modify robot heavy performance issues
+  Kashargul:
+  - bugfix: chomp player tip time calc
+2026-12-13:
+  CHOMPStation2StaffMirrorBot:
+  - bugfix: robots being unable to interact with some things, like casino prize purchases
+  - code_imp: moves the gripper istype to isgripper
+  - refactor: sorts the monolith areas file into smaller files sorted by department/function
+  ItsSelis, Kashargul:
+  - code_imp: Updated vscode launch processes (build flags now technically supported)
+  - bugfix: quoted server-maint winset to prevent constant pop-ups on OpenDream
+  - refactor: moved /proc/REF to its own file and consolidated unsorted_vr.dm into
+      unsorted.dm
+  - refactor: removed most, if not all, {amount = n} from /obj/item/stack
+  - refactor: removed most, if not all, {anchored = FALSE} from /obj/machinery/chemical_dispenser
+  - bugfix: fixes execution permission on the pre-commit hook
+  - bugfix: fixes list issue in /datum/reagent/blood and a map file
+  - code_imp: updates storage.ts in common of tgui
+  Will:
+  - code_imp: Arrivals shuttle roof turf assigned by default
+  - rscadd: Upports holdout armory door from yawnwider
+2026-12-14:
+  CHOMPStation2StaffMirrorBot:
+  - code_imp: update make_types_fancy
+  - bugfix: runtime for synth on item_tf
+  - bugfix: preview and clear preview triggering unsaved changes
+  - code_imp: implements build flags
+  - bugfix: non admins seeing the SDQL2 tab
+  - bugfix: protean camera bug
+  Poojawa:
+  - refactor: more usage of various area related macros, mainly for admin logging
+      to better identify a specific area something happened in
+  - admin: sneaky spawn menu usage has been narc'd, both the menu and the old spawn
+      verb now show area and coordinates alongside what item(s) were spawned. repent,
+      cheaters. Repent I say!
+2026-12-15:
+  CHOMPStation2StaffMirrorBot:
+  - bugfix: Fixes tgui-dev-server on linux
+  - rscadd: Added a backup RTEG for deadshifts power
+  - qol: Made it so pacmans have balloon alerts
+  - maptweak: Added the RTEG to the tether
+  - rscadd: Added new helpers for mapping (mainly under /obj/effect/mapping_helpers/)
+  - rscadd: Added python script in tools to help resolve access numbers
+  - image: added new map helper icons
+  - image: updated map merge conflict icon
+  - code_imp: updated StrongDMM to the latest version
+  - rscadd: Add a little thank you for playing at the end of the round!
+  - code_imp: some more lazy lists
+  Kashargul:
+  - bugfix: bad path
+2026-12-16:
+  CHOMPStation2StaffMirrorBot:
+  - bugfix: portals no longer allow anchored objects through
+  - bugfix: areas being passed to admin jump macros
+2026-12-17:
+  CHOMPStation2StaffMirrorBot:
+  - bugfix: more useful error messages on tgui window crashes
+  lbnesquik:
+  - maptweak: Widen Southern Cross Deck 2 and 3 for multi-tile vehicles
