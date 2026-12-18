@@ -45,8 +45,8 @@ GLOBAL_LIST_EMPTY(shuttdisp_list)
 	preferred_interim_tag = "shuttle3_transit"
 
 	routes_to_make = list(
-		/datum/shuttle_destination/shuttle3/sky = 25 SECONDS,
-		/datum/shuttle_destination/shuttle3/stationhangar3 = 25 SECONDS
+		/datum/shuttle_destination/shuttle3/sky = 10 SECONDS,
+		/datum/shuttle_destination/shuttle3/stationhangar3 = 10 SECONDS
 	)
 
 /datum/shuttle_destination/shuttle3/stationhangar3
@@ -85,6 +85,30 @@ GLOBAL_LIST_EMPTY(shuttdisp_list)
 
 /datum/shuttle_destination/shuttle3/mining_base/get_departure_message()
 	return "Attention, [master.my_shuttle.visible_name] has departed the Wilderness Area."
+
+/obj/effect/shuttle_landmark/southern_cross/shuttle3_surface
+	name = "Sif Plains Outpost"
+	landmark_tag = "shuttle3_surface"
+	base_area = /area/surface/outside/plains/outpost
+	base_turf = /turf/simulated/floor/outdoors/dirt/sif/planetuse
+
+/datum/shuttle/autodock/web_shuttle/shuttle3
+	current_location = "shuttle3_surface"
+
+/datum/shuttle_destination/shuttle3/root
+	name = "Sif Plains Outpost"
+	my_landmark = "shuttle3_surface"
+	preferred_interim_tag = "shuttle3_sky_transit"
+	announcer = "Outpost Automated ATC"
+	routes_to_make = list(
+		/datum/shuttle_destination/shuttle3/sky = 10 SECONDS
+	)
+
+/datum/shuttle_destination/shuttle3/root/get_arrival_message()
+	return "Attention, [master.my_shuttle.visible_name] has arrived to the Sif Plains Outpost."
+
+/datum/shuttle_destination/shuttle3/root/get_departure_message()
+	return "Attention, [master.my_shuttle.visible_name] has departed the Sif Plains Outpost."
 
 //Shuttle displays for tracking Shuttles 1 and 2 without spammy intercom announcements. This could hypothetically be expanded to other shuttles if for some reason that's desirable.
 /obj/machinery/status_display/shuttle_display

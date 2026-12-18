@@ -93,8 +93,8 @@
 		list(Z_NAME_CETUS_TRANSIT),
 		list(Z_NAME_VR_WORLD_CH),
 		list(Z_NAME_FUELDEPOT_CH),
-		list(Z_NAME_PLANET_THOR_CH),
-		list(Z_NAME_PLANET_TYR_CH),
+		// list(Z_NAME_PLANET_THOR_CH),
+		// list(Z_NAME_PLANET_TYR_CH),
 		)
 
 	lateload_gateway = list(
