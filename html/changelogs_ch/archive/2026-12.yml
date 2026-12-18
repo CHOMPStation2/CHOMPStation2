@@ -113,3 +113,22 @@
   - bugfix: more useful error messages on tgui window crashes
   lbnesquik:
   - maptweak: Widen Southern Cross Deck 2 and 3 for multi-tile vehicles
+2026-12-18:
+  CHOMPStation2StaffMirrorBot:
+  - rscadd: adjusted offsets on some protean forms
+  - balance: Added mecha trampling. Walk ON a person or animal with harm intent to
+      damage, or gib them. You monster.
+  - code_imp: update dependencies
+  - qol: allow unlimited tgui windows
+  - rscadd: Add Awakened Plushies, who complain when admins have fun
+  - rscadd: dullahan sprite names
+  - rscadd: added sit effect verb to cyborgs. smoke cloud on sit.
+  - rscadd: Make it possible to load disabled mechs onto cargo trolleys
+  - code_imp: Moved some mecha defines around
+  SabreKnight:
+  - rscadd: 'Festive Teshari clothing sprites!
+
+      :cl:'
+  Will, Kash:
+  - refactor: Complete tgui rebuild of library computers
+  - code_imp: SSpersistence support for books if no DB is enabled
