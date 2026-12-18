@@ -52124,7 +52124,7 @@
 /area/engineering/Locker_Room)
 "eZt" = (
 /obj/structure/table/woodentable,
-/obj/machinery/librarypubliccomp,
+/obj/machinery/librarycomp,
 /turf/simulated/floor/wood/alt/parquet,
 /area/crew_quarters/Library)
 "eZQ" = (
@@ -61226,7 +61226,7 @@
 /area/security/Visitation_Room)
 "hkO" = (
 /obj/structure/table/woodentable,
-/obj/machinery/librarycomp,
+/obj/machinery/librarycomp/checkin_out,
 /obj/effect/floor_decal/spline/fancy/wood{
 	dir = 1
 	},

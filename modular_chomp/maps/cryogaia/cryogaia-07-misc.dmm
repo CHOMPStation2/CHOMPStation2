@@ -1,23 +1,26 @@
 //MAP CONVERTED BY dmm2tgm.py THIS HEADER COMMENT PREVENTS RECONVERSION, DO NOT REMOVE
 "aa" = (
-/turf/unsimulated/wall/fakeglass2,
-/area/syndicate_mothership)
+/obj/effect/overmap/bluespace_rift,
+/turf/unsimulated/map,
+/area/overmap)
 "ab" = (
-/turf/unsimulated/wall/fake_pod{
-	dir = 4
-	},
-/area/syndicate_mothership)
+/turf/unsimulated/mineral,
+/area/space)
+"ac" = (
+/turf/simulated/shuttle/wall/alien/blue/hard_corner,
+/area/unknown/dorm4)
 "ad" = (
 /obj/effect/floor_decal/corner/red{
 	dir = 9
 	},
 /turf/simulated/floor/holofloor/tiled,
 /area/holodeck/source_thunderdomecourt)
-"af" = (
-/obj/structure/bed/double/padded,
-/obj/item/bedsheet/hopdouble,
-/turf/simulated/shuttle/floor/alien,
+"ae" = (
+/turf/simulated/shuttle/wall/alien/blue,
 /area/unknown/dorm4)
+"af" = (
+/turf/simulated/shuttle/wall/alien/blue/hard_corner,
+/area/unknown/dorm5)
 "ag" = (
 /obj/structure/table/holotable,
 /obj/item/clothing/gloves/boxing/hologlove{
@@ -48,29 +51,49 @@
 	},
 /turf/simulated/shuttle/plating/airless,
 /area/shuttle/mercenary)
-"am" = (
-/obj/effect/step_trigger/thrower{
-	affect_ghosts = 1;
-	direction = 8;
-	name = "thrower_escapeshuttletop(left)";
-	tiles = 0
-	},
-/turf/space/transit/north,
-/area/space)
+"ak" = (
+/turf/simulated/shuttle/wall/alien/blue,
+/area/unknown/dorm5)
+"al" = (
+/turf/simulated/shuttle/wall/alien/blue/hard_corner,
+/area/unknown/dorm6)
+"an" = (
+/turf/simulated/shuttle/wall/alien/blue,
+/area/unknown/dorm6)
 "ao" = (
 /obj/effect/floor_decal/sign/small_3,
 /turf/simulated/floor/holofloor/wood,
 /area/holodeck/source_chess)
+"ap" = (
+/obj/effect/floor_decal/industrial/hatch/yellow,
+/obj/machinery/teleport/hub,
+/turf/simulated/shuttle/floor/voidcraft,
+/area/unknown/dorm4)
 "aq" = (
 /obj/effect/landmark{
 	name = "Holocarp Spawn"
 	},
 /turf/simulated/floor/holofloor/reinforced,
 /area/holodeck/source_wildlife)
-"at" = (
+"ar" = (
 /obj/machinery/teleport/station,
 /turf/simulated/shuttle/floor/alienplating,
-/area/unknown/dorm1)
+/area/unknown/dorm4)
+"as" = (
+/obj/machinery/computer/teleporter{
+	dir = 1
+	},
+/turf/simulated/shuttle/floor/alienplating,
+/area/unknown/dorm4)
+"at" = (
+/obj/structure/prop/alien/power,
+/turf/simulated/shuttle/floor/alienplating,
+/area/unknown/dorm4)
+"au" = (
+/obj/effect/floor_decal/industrial/hatch/yellow,
+/obj/machinery/teleport/hub,
+/turf/simulated/shuttle/floor/voidcraft,
+/area/unknown/dorm5)
 "av" = (
 /obj/structure/frame/computer,
 /turf/simulated/shuttle/floor/darkred,
@@ -87,6 +110,10 @@
 	icon_state = "dark"
 	},
 /area/syndicate_mothership)
+"az" = (
+/obj/machinery/teleport/station,
+/turf/simulated/shuttle/floor/alienplating,
+/area/unknown/dorm5)
 "aA" = (
 /obj/structure/holostool,
 /turf/simulated/floor/holofloor/tiled/dark,
@@ -98,6 +125,16 @@
 	name = "plating"
 	},
 /area/wizard_station)
+"aC" = (
+/obj/machinery/computer/teleporter{
+	dir = 1
+	},
+/turf/simulated/shuttle/floor/alienplating,
+/area/unknown/dorm5)
+"aE" = (
+/obj/structure/prop/alien/power,
+/turf/simulated/shuttle/floor/alienplating,
+/area/unknown/dorm5)
 "aF" = (
 /obj/machinery/door/airlock/hatch{
 	frequency = 1331;
@@ -115,6 +152,15 @@
 	},
 /turf/simulated/shuttle/floor/black,
 /area/shuttle/trade/centcom)
+"aH" = (
+/obj/effect/floor_decal/industrial/hatch/yellow,
+/obj/machinery/teleport/hub,
+/turf/simulated/shuttle/floor/voidcraft,
+/area/unknown/dorm6)
+"aI" = (
+/obj/machinery/teleport/station,
+/turf/simulated/shuttle/floor/alienplating,
+/area/unknown/dorm6)
 "aK" = (
 /obj/structure/flora/pottedplant{
 	icon_state = "plant-20"
@@ -135,6 +181,12 @@
 /obj/item/stack/nanopaste,
 /turf/simulated/shuttle/floor/white,
 /area/shuttle/mercenary)
+"aM" = (
+/obj/machinery/computer/teleporter{
+	dir = 1
+	},
+/turf/simulated/shuttle/floor/alienplating,
+/area/unknown/dorm6)
 "aN" = (
 /obj/structure/table/rack,
 /obj/item/storage/box/handcuffs{
@@ -152,10 +204,9 @@
 /turf/simulated/floor/holofloor/wood,
 /area/holodeck/source_chess)
 "aP" = (
-/obj/effect/floor_decal/industrial/hatch/yellow,
-/obj/machinery/teleport/hub,
-/turf/simulated/shuttle/floor/voidcraft,
-/area/unknown/dorm5)
+/obj/structure/prop/alien/power,
+/turf/simulated/shuttle/floor/alienplating,
+/area/unknown/dorm6)
 "aQ" = (
 /obj/structure/table/steel_reinforced,
 /obj/item/toy/sword,
@@ -164,17 +215,34 @@
 	icon_state = "vault"
 	},
 /area/wizard_station)
+"aR" = (
+/turf/simulated/shuttle/floor/alien,
+/area/unknown/dorm4)
+"aS" = (
+/turf/simulated/shuttle/floor/alien,
+/area/unknown/dorm5)
+"aT" = (
+/turf/simulated/shuttle/floor/alien,
+/area/unknown/dorm6)
 "aU" = (
 /obj/structure/bed/chair{
 	dir = 1
 	},
 /turf/simulated/shuttle/floor/darkred,
 /area/shuttle/mercenary)
+"aV" = (
+/obj/machinery/door/airlock/alien/blue/public,
+/turf/simulated/shuttle/floor/alienplating,
+/area/unknown/dorm4)
 "aX" = (
 /obj/effect/overlay/palmtree_l,
 /obj/effect/overlay/coconut,
 /turf/simulated/floor/holofloor/beach/sand,
 /area/holodeck/source_beach)
+"aY" = (
+/obj/machinery/door/airlock/alien/blue/public,
+/turf/simulated/shuttle/floor/alienplating,
+/area/unknown/dorm6)
 "aZ" = (
 /obj/item/stool/padded,
 /turf/unsimulated/floor{
@@ -189,6 +257,10 @@
 	},
 /turf/simulated/shuttle/plating,
 /area/shuttle/skipjack)
+"bb" = (
+/obj/structure/closet/secure_closet/personal,
+/turf/simulated/shuttle/floor/alien,
+/area/unknown/dorm4)
 "bc" = (
 /obj/machinery/door/airlock/centcom{
 	name = "Barracks";
@@ -202,6 +274,12 @@
 "bd" = (
 /turf/simulated/floor/holofloor/space,
 /area/holodeck/holodorm/source_space)
+"be" = (
+/obj/structure/bed/chair/comfy/black{
+	dir = 4
+	},
+/turf/simulated/shuttle/floor/alien,
+/area/unknown/dorm4)
 "bf" = (
 /obj/item/toy/chess/king_white,
 /turf/simulated/floor/holofloor/bmarble,
@@ -216,6 +294,20 @@
 	icon_state = "white"
 	},
 /area/wizard_station)
+"bh" = (
+/obj/structure/table/alien/blue,
+/turf/simulated/shuttle/floor/alien,
+/area/unknown/dorm4)
+"bi" = (
+/obj/structure/closet/secure_closet/personal,
+/turf/simulated/shuttle/floor/alien,
+/area/unknown/dorm5)
+"bj" = (
+/obj/structure/bed/chair/comfy/black{
+	dir = 4
+	},
+/turf/simulated/shuttle/floor/alien,
+/area/unknown/dorm5)
 "bk" = (
 /obj/effect/floor_decal/sign/small_h,
 /turf/simulated/floor/holofloor/wood,
@@ -229,6 +321,14 @@
 	name = "plating"
 	},
 /area/syndicate_mothership)
+"bm" = (
+/obj/structure/table/alien/blue,
+/turf/simulated/shuttle/floor/alien,
+/area/unknown/dorm5)
+"bn" = (
+/obj/structure/closet/secure_closet/personal,
+/turf/simulated/shuttle/floor/alien,
+/area/unknown/dorm6)
 "bo" = (
 /obj/structure/grille,
 /obj/structure/window/reinforced{
@@ -246,10 +346,19 @@
 /obj/structure/table/woodentable/holotable,
 /turf/simulated/floor/holofloor/wood,
 /area/holodeck/source_courtroom)
-"br" = (
-/obj/structure/closet/secure_closet/personal,
+"bq" = (
+/obj/structure/bed/chair/comfy/black{
+	dir = 4
+	},
 /turf/simulated/shuttle/floor/alien,
 /area/unknown/dorm6)
+"br" = (
+/obj/structure/table/alien/blue,
+/turf/simulated/shuttle/floor/alien,
+/area/unknown/dorm6)
+"bs" = (
+/turf/simulated/shuttle/floor/alienplating,
+/area/unknown/dorm4)
 "bt" = (
 /turf/unsimulated/floor{
 	icon_state = "dark"
@@ -266,9 +375,17 @@
 	},
 /turf/simulated/shuttle/plating,
 /area/shuttle/ninja)
+"bv" = (
+/obj/structure/bed/chair/comfy/black,
+/turf/simulated/shuttle/floor/alien,
+/area/unknown/dorm4)
+"bw" = (
+/turf/simulated/shuttle/floor/alienplating,
+/area/unknown/dorm5)
 "bz" = (
-/turf/simulated/shuttle/wall/alien/blue,
-/area/unknown/dorm6)
+/obj/structure/bed/chair/comfy/black,
+/turf/simulated/shuttle/floor/alien,
+/area/unknown/dorm5)
 "bB" = (
 /obj/structure/flora/grass/brown,
 /obj/structure/flora/tree/dead,
@@ -278,6 +395,9 @@
 /obj/effect/decal/cleanable/dirt,
 /turf/simulated/floor/holofloor/desert,
 /area/holodeck/source_picnicarea)
+"bD" = (
+/turf/simulated/shuttle/floor/alienplating,
+/area/unknown/dorm6)
 "bE" = (
 /obj/machinery/body_scanconsole,
 /turf/simulated/shuttle/floor/white,
@@ -292,6 +412,10 @@
 	icon_state = "dark"
 	},
 /area/syndicate_mothership)
+"bG" = (
+/obj/structure/bed/chair/comfy/black,
+/turf/simulated/shuttle/floor/alien,
+/area/unknown/dorm6)
 "bH" = (
 /obj/item/bedsheet/hos,
 /obj/structure/bed/padded,
@@ -299,6 +423,12 @@
 	icon_state = "lino"
 	},
 /area/syndicate_mothership)
+"bI" = (
+/obj/structure/prop/alien/computer/hybrid{
+	dir = 8
+	},
+/turf/simulated/shuttle/floor/alien,
+/area/unknown/dorm4)
 "bJ" = (
 /obj/structure/window/reinforced{
 	dir = 1
@@ -318,6 +448,26 @@
 /obj/structure/window/reinforced,
 /turf/simulated/shuttle/plating,
 /area/shuttle/trade/centcom)
+"bK" = (
+/obj/structure/prop/alien/dispenser,
+/turf/simulated/shuttle/floor/alien,
+/area/unknown/dorm4)
+"bL" = (
+/obj/structure/prop/alien/computer/hybrid{
+	dir = 8
+	},
+/turf/simulated/shuttle/floor/alien,
+/area/unknown/dorm5)
+"bM" = (
+/obj/structure/prop/alien/dispenser,
+/turf/simulated/shuttle/floor/alien,
+/area/unknown/dorm5)
+"bN" = (
+/obj/structure/prop/alien/computer/hybrid{
+	dir = 8
+	},
+/turf/simulated/shuttle/floor/alien,
+/area/unknown/dorm6)
 "bO" = (
 /obj/machinery/embedded_controller/radio/simple_docking_controller{
 	frequency = 1331;
@@ -363,6 +513,10 @@
 	name = "plating"
 	},
 /area/syndicate_mothership)
+"bU" = (
+/obj/structure/prop/alien/dispenser,
+/turf/simulated/shuttle/floor/alien,
+/area/unknown/dorm6)
 "bV" = (
 /obj/structure/sink{
 	dir = 8;
@@ -371,6 +525,17 @@
 	},
 /turf/simulated/shuttle/plating,
 /area/shuttle/skipjack)
+"bW" = (
+/obj/structure/closet/alien,
+/turf/simulated/shuttle/floor/alien,
+/area/unknown/dorm4)
+"bX" = (
+/obj/item/perfect_tele_beacon/stationary{
+	tele_name = "Unknown";
+	tele_network = "unkfour"
+	},
+/turf/simulated/shuttle/floor/alienplating,
+/area/unknown/dorm4)
 "bY" = (
 /obj/structure/undies_wardrobe,
 /obj/item/radio/intercom{
@@ -385,6 +550,11 @@
 	icon_state = "dark"
 	},
 /area/wizard_station)
+"bZ" = (
+/obj/structure/bed/double/padded,
+/obj/item/bedsheet/hopdouble,
+/turf/simulated/shuttle/floor/alien,
+/area/unknown/dorm4)
 "ca" = (
 /obj/structure/table/rack,
 /obj/item/ammo_magazine/m545,
@@ -397,6 +567,10 @@
 	icon_state = "dark"
 	},
 /area/syndicate_mothership)
+"cb" = (
+/obj/structure/closet/alien,
+/turf/simulated/shuttle/floor/alien,
+/area/unknown/dorm5)
 "cc" = (
 /obj/machinery/door/airlock/centcom{
 	name = "Suit Storage";
@@ -426,12 +600,24 @@
 	},
 /turf/simulated/shuttle/plating,
 /area/shuttle/trade/centcom)
+"ce" = (
+/obj/item/perfect_tele_beacon/stationary{
+	tele_name = "Unknown";
+	tele_network = "unkfive"
+	},
+/turf/simulated/shuttle/floor/alienplating,
+/area/unknown/dorm5)
 "cf" = (
 /obj/structure/bed/alien,
 /turf/unsimulated/floor{
 	icon_state = "dark"
 	},
 /area/alien)
+"cg" = (
+/obj/structure/bed/double/padded,
+/obj/item/bedsheet/hopdouble,
+/turf/simulated/shuttle/floor/alien,
+/area/unknown/dorm5)
 "ch" = (
 /obj/structure/table/woodentable/holotable,
 /obj/effect/floor_decal/carpet{
@@ -439,6 +625,10 @@
 	},
 /turf/simulated/floor/holofloor/carpet,
 /area/holodeck/source_courtroom)
+"ci" = (
+/obj/structure/closet/alien,
+/turf/simulated/shuttle/floor/alien,
+/area/unknown/dorm6)
 "cj" = (
 /turf/simulated/floor/holofloor/tiled,
 /area/holodeck/source_basketball)
@@ -448,6 +638,13 @@
 	icon_state = "floor_red"
 	},
 /area/shuttle/ninja)
+"cl" = (
+/obj/item/perfect_tele_beacon/stationary{
+	tele_name = "Unknown";
+	tele_network = "unksix"
+	},
+/turf/simulated/shuttle/floor/alienplating,
+/area/unknown/dorm6)
 "cm" = (
 /obj/structure/bed/chair/holochair{
 	dir = 8
@@ -473,10 +670,31 @@
 /obj/machinery/light/small,
 /turf/simulated/shuttle/plating,
 /area/shuttle/skipjack)
+"cp" = (
+/obj/structure/bed/double/padded,
+/obj/item/bedsheet/hopdouble,
+/turf/simulated/shuttle/floor/alien,
+/area/unknown/dorm6)
+"cq" = (
+/obj/structure/table/survival_pod,
+/turf/simulated/shuttle/floor/alien,
+/area/unknown/dorm4)
 "cr" = (
 /obj/item/beach_ball,
 /turf/unsimulated/beach/sand,
 /area/beach)
+"cs" = (
+/obj/structure/table/survival_pod,
+/turf/simulated/shuttle/floor/alien,
+/area/unknown/dorm5)
+"ct" = (
+/obj/structure/table/survival_pod,
+/turf/simulated/shuttle/floor/alien,
+/area/unknown/dorm6)
+"cu" = (
+/obj/machinery/sleeper/survival_pod,
+/turf/simulated/shuttle/floor/alien,
+/area/unknown/dorm4)
 "cv" = (
 /obj/machinery/vending/snack{
 	name = "hacked Getmore Chocolate Corp";
@@ -503,6 +721,10 @@
 /obj/effect/floor_decal/sign/small_f,
 /turf/simulated/floor/holofloor/wood,
 /area/holodeck/source_chess)
+"cz" = (
+/obj/structure/fans,
+/turf/simulated/shuttle/floor/alien,
+/area/unknown/dorm4)
 "cA" = (
 /obj/structure/shuttle/engine/propulsion,
 /turf/simulated/shuttle/plating/airless/carry,
@@ -519,10 +741,32 @@
 	icon_state = "vault"
 	},
 /area/wizard_station)
-"cE" = (
-/obj/effect/shuttle_landmark/premade/skipjack/transit,
-/turf/space/transit/north,
-/area/space)
+"cC" = (
+/obj/machinery/smartfridge/survival_pod,
+/obj/item/storage/mre/menu11,
+/obj/item/storage/mre/menu11,
+/obj/item/storage/mre/menu13,
+/obj/item/storage/mre/menu13,
+/obj/item/storage/mre/menu10,
+/obj/item/storage/mre/menu10,
+/obj/item/storage/mre/menu9,
+/obj/item/storage/mre/menu9,
+/obj/item/storage/mre/random,
+/obj/item/storage/mre/random,
+/obj/item/storage/mre/random,
+/obj/item/storage/mre/random,
+/obj/item/storage/mre/random,
+/obj/item/storage/mre/random,
+/obj/item/storage/mre/random,
+/obj/item/storage/mre/random,
+/obj/item/towel/random,
+/obj/item/towel/random,
+/turf/simulated/shuttle/floor/alien,
+/area/unknown/dorm4)
+"cD" = (
+/obj/machinery/sleeper/survival_pod,
+/turf/simulated/shuttle/floor/alien,
+/area/unknown/dorm5)
 "cF" = (
 /obj/structure/noticeboard{
 	pixel_y = 32
@@ -533,6 +777,62 @@
 /obj/effect/floor_decal/sign/small_b,
 /turf/simulated/floor/holofloor/wood,
 /area/holodeck/source_chess)
+"cH" = (
+/obj/structure/fans,
+/turf/simulated/shuttle/floor/alien,
+/area/unknown/dorm5)
+"cI" = (
+/obj/machinery/smartfridge/survival_pod,
+/obj/item/storage/mre/menu11,
+/obj/item/storage/mre/menu11,
+/obj/item/storage/mre/menu13,
+/obj/item/storage/mre/menu13,
+/obj/item/storage/mre/menu10,
+/obj/item/storage/mre/menu10,
+/obj/item/storage/mre/menu9,
+/obj/item/storage/mre/menu9,
+/obj/item/storage/mre/random,
+/obj/item/storage/mre/random,
+/obj/item/storage/mre/random,
+/obj/item/storage/mre/random,
+/obj/item/storage/mre/random,
+/obj/item/storage/mre/random,
+/obj/item/storage/mre/random,
+/obj/item/storage/mre/random,
+/obj/item/towel/random,
+/obj/item/towel/random,
+/turf/simulated/shuttle/floor/alien,
+/area/unknown/dorm5)
+"cJ" = (
+/obj/machinery/sleeper/survival_pod,
+/turf/simulated/shuttle/floor/alien,
+/area/unknown/dorm6)
+"cK" = (
+/obj/structure/fans,
+/turf/simulated/shuttle/floor/alien,
+/area/unknown/dorm6)
+"cM" = (
+/obj/machinery/smartfridge/survival_pod,
+/obj/item/storage/mre/menu11,
+/obj/item/storage/mre/menu11,
+/obj/item/storage/mre/menu13,
+/obj/item/storage/mre/menu13,
+/obj/item/storage/mre/menu10,
+/obj/item/storage/mre/menu10,
+/obj/item/storage/mre/menu9,
+/obj/item/storage/mre/menu9,
+/obj/item/storage/mre/random,
+/obj/item/storage/mre/random,
+/obj/item/storage/mre/random,
+/obj/item/storage/mre/random,
+/obj/item/storage/mre/random,
+/obj/item/storage/mre/random,
+/obj/item/storage/mre/random,
+/obj/item/storage/mre/random,
+/obj/item/towel/random,
+/obj/item/towel/random,
+/turf/simulated/shuttle/floor/alien,
+/area/unknown/dorm6)
 "cN" = (
 /turf/unsimulated/beach/water{
 	density = 1;
@@ -557,6 +857,14 @@
 	},
 /turf/simulated/shuttle/plating/airless/carry,
 /area/syndicate_mothership)
+"cR" = (
+/obj/machinery/recharge_station,
+/turf/simulated/shuttle/floor/alienplating,
+/area/unknown/dorm4)
+"cS" = (
+/obj/structure/toilet,
+/turf/simulated/shuttle/floor/alienplating,
+/area/unknown/dorm4)
 "cT" = (
 /obj/machinery/door/blast/shutters{
 	density = 0;
@@ -576,6 +884,42 @@
 	},
 /turf/simulated/shuttle/plating,
 /area/shuttle/trade/centcom)
+"cU" = (
+/obj/machinery/shower{
+	pixel_y = 13
+	},
+/obj/structure/curtain/open/shower,
+/obj/effect/floor_decal/steeldecal/steel_decals10{
+	dir = 5
+	},
+/turf/simulated/shuttle/floor/alienplating,
+/area/unknown/dorm4)
+"cV" = (
+/obj/machinery/recharge_station,
+/turf/simulated/shuttle/floor/alienplating,
+/area/unknown/dorm5)
+"cW" = (
+/obj/structure/toilet,
+/turf/simulated/shuttle/floor/alienplating,
+/area/unknown/dorm5)
+"cX" = (
+/obj/machinery/shower{
+	pixel_y = 13
+	},
+/obj/structure/curtain/open/shower,
+/obj/effect/floor_decal/steeldecal/steel_decals10{
+	dir = 5
+	},
+/turf/simulated/shuttle/floor/alienplating,
+/area/unknown/dorm5)
+"cY" = (
+/obj/machinery/recharge_station,
+/turf/simulated/shuttle/floor/alienplating,
+/area/unknown/dorm6)
+"cZ" = (
+/obj/structure/toilet,
+/turf/simulated/shuttle/floor/alienplating,
+/area/unknown/dorm6)
 "da" = (
 /obj/machinery/door/airlock/glass_medical{
 	name = "Medical Bay";
@@ -584,11 +928,36 @@
 	},
 /turf/simulated/shuttle/floor/black,
 /area/shuttle/trade/centcom)
+"db" = (
+/obj/machinery/shower{
+	pixel_y = 13
+	},
+/obj/structure/curtain/open/shower,
+/obj/effect/floor_decal/steeldecal/steel_decals10{
+	dir = 5
+	},
+/turf/simulated/shuttle/floor/alienplating,
+/area/unknown/dorm6)
+"dc" = (
+/turf/simulated/shuttle/wall/alien/hard_corner,
+/area/unknown/dorm1)
+"dd" = (
+/turf/simulated/shuttle/wall/alien,
+/area/unknown/dorm1)
 "dg" = (
 /obj/structure/flora/ausbushes/brflowers,
 /obj/effect/floor_decal/spline/fancy/wood/corner,
 /turf/simulated/floor/holofloor/grass,
 /area/holodeck/source_picnicarea)
+"dh" = (
+/turf/simulated/shuttle/wall/alien/hard_corner,
+/area/unknown/dorm2)
+"di" = (
+/turf/simulated/shuttle/wall/alien,
+/area/unknown/dorm2)
+"dj" = (
+/turf/simulated/shuttle/wall/alien/hard_corner,
+/area/unknown/dorm3)
 "dk" = (
 /obj/structure/window/reinforced{
 	dir = 4
@@ -617,10 +986,28 @@
 /obj/structure/bookcase,
 /turf/simulated/shuttle/floor/black,
 /area/shuttle/trade/centcom)
+"do" = (
+/turf/simulated/shuttle/wall/alien,
+/area/unknown/dorm3)
+"dp" = (
+/obj/effect/floor_decal/industrial/hatch/yellow,
+/obj/machinery/teleport/hub,
+/turf/simulated/shuttle/floor/voidcraft,
+/area/unknown/dorm1)
+"dq" = (
+/obj/machinery/teleport/station,
+/turf/simulated/shuttle/floor/alienplating,
+/area/unknown/dorm1)
 "dr" = (
 /obj/structure/table/woodentable/holotable,
 /turf/simulated/floor/holofloor/wood,
 /area/holodeck/source_meetinghall)
+"ds" = (
+/obj/machinery/computer/teleporter{
+	dir = 1
+	},
+/turf/simulated/shuttle/floor/alienplating,
+/area/unknown/dorm1)
 "dt" = (
 /obj/effect/floor_decal/carpet{
 	dir = 8
@@ -644,16 +1031,24 @@
 	},
 /turf/simulated/shuttle/floor/red,
 /area/shuttle/skipjack)
+"dx" = (
+/obj/structure/prop/alien/power,
+/turf/simulated/shuttle/floor/alienplating,
+/area/unknown/dorm1)
 "dy" = (
 /obj/effect/floor_decal/industrial/warning,
 /turf/unsimulated/floor{
 	icon_state = "dark"
 	},
 /area/wizard_station)
+"dz" = (
+/obj/effect/floor_decal/industrial/hatch/yellow,
+/obj/machinery/teleport/hub,
+/turf/simulated/shuttle/floor/voidcraft,
+/area/unknown/dorm2)
 "dA" = (
-/obj/item/bedsheet/rddouble,
-/obj/structure/bed/double/padded,
-/turf/simulated/shuttle/floor/alien,
+/obj/machinery/teleport/station,
+/turf/simulated/shuttle/floor/alienplating,
 /area/unknown/dorm2)
 "dB" = (
 /turf/unsimulated/floor{
@@ -661,6 +1056,12 @@
 	name = "plating"
 	},
 /area/syndicate_mothership)
+"dC" = (
+/obj/machinery/computer/teleporter{
+	dir = 1
+	},
+/turf/simulated/shuttle/floor/alienplating,
+/area/unknown/dorm2)
 "dD" = (
 /obj/effect/floor_decal/industrial/warning,
 /obj/structure/largecrate/animal/corgi,
@@ -679,6 +1080,15 @@
 	icon_state = "lino"
 	},
 /area/syndicate_mothership)
+"dF" = (
+/obj/structure/prop/alien/power,
+/turf/simulated/shuttle/floor/alienplating,
+/area/unknown/dorm2)
+"dG" = (
+/obj/effect/floor_decal/industrial/hatch/yellow,
+/obj/machinery/teleport/hub,
+/turf/simulated/shuttle/floor/voidcraft,
+/area/unknown/dorm3)
 "dH" = (
 /obj/structure/closet{
 	icon_state = "cabinet_closed"
@@ -711,6 +1121,10 @@
 	icon_state = "dark"
 	},
 /area/syndicate_mothership)
+"dL" = (
+/obj/machinery/teleport/station,
+/turf/simulated/shuttle/floor/alienplating,
+/area/unknown/dorm3)
 "dM" = (
 /obj/structure/bed/chair{
 	dir = 8
@@ -749,6 +1163,12 @@
 /obj/item/lipstick/random,
 /turf/simulated/shuttle/floor/black,
 /area/shuttle/trade/centcom)
+"dQ" = (
+/obj/machinery/computer/teleporter{
+	dir = 1
+	},
+/turf/simulated/shuttle/floor/alienplating,
+/area/unknown/dorm3)
 "dR" = (
 /obj/structure/shuttle/engine/heater,
 /obj/structure/window/reinforced{
@@ -767,6 +1187,10 @@
 /obj/structure/flora/ausbushes/brflowers,
 /turf/simulated/floor/holofloor/grass,
 /area/holodeck/holodorm/source_garden)
+"dU" = (
+/obj/structure/prop/alien/power,
+/turf/simulated/shuttle/floor/alienplating,
+/area/unknown/dorm3)
 "dV" = (
 /obj/structure/table/steel_reinforced,
 /obj/random/medical,
@@ -776,10 +1200,23 @@
 /obj/structure/window/reinforced,
 /turf/simulated/shuttle/floor/black,
 /area/shuttle/trade/centcom)
+"dW" = (
+/turf/simulated/shuttle/floor/alien,
+/area/unknown/dorm1)
+"dX" = (
+/turf/simulated/shuttle/floor/alien,
+/area/unknown/dorm2)
 "dY" = (
 /obj/item/toy/chess/bishop_white,
 /turf/simulated/floor/holofloor/bmarble,
 /area/holodeck/source_chess)
+"dZ" = (
+/turf/simulated/shuttle/floor/alien,
+/area/unknown/dorm3)
+"ea" = (
+/obj/machinery/door/airlock/alien/public,
+/turf/simulated/shuttle/floor/alienplating,
+/area/unknown/dorm1)
 "eb" = (
 /obj/structure/window/reinforced/holowindow{
 	dir = 4
@@ -794,12 +1231,28 @@
 /obj/item/reagent_containers/food/snacks/tastybread,
 /turf/simulated/shuttle/floor/darkred,
 /area/shuttle/mercenary)
-"eh" = (
-/obj/machinery/computer/teleporter{
-	dir = 1
-	},
+"ee" = (
+/obj/machinery/door/airlock/alien/public,
 /turf/simulated/shuttle/floor/alienplating,
 /area/unknown/dorm2)
+"ef" = (
+/obj/machinery/door/airlock/alien/public,
+/turf/simulated/shuttle/floor/alienplating,
+/area/unknown/dorm3)
+"eg" = (
+/obj/structure/closet/secure_closet/personal,
+/turf/simulated/shuttle/floor/alien,
+/area/unknown/dorm1)
+"eh" = (
+/obj/structure/bed/chair/comfy/black{
+	dir = 4
+	},
+/turf/simulated/shuttle/floor/alien,
+/area/unknown/dorm1)
+"ei" = (
+/obj/structure/table/alien,
+/turf/simulated/shuttle/floor/alien,
+/area/unknown/dorm1)
 "ej" = (
 /obj/structure/holostool,
 /obj/effect/floor_decal/carpet{
@@ -811,6 +1264,24 @@
 	},
 /turf/simulated/floor/holofloor/carpet,
 /area/holodeck/source_theatre)
+"ek" = (
+/obj/structure/closet/secure_closet/personal,
+/turf/simulated/shuttle/floor/alien,
+/area/unknown/dorm2)
+"el" = (
+/obj/structure/bed/chair/comfy/black{
+	dir = 4
+	},
+/turf/simulated/shuttle/floor/alien,
+/area/unknown/dorm2)
+"em" = (
+/obj/structure/table/alien,
+/turf/simulated/shuttle/floor/alien,
+/area/unknown/dorm2)
+"en" = (
+/obj/structure/closet/secure_closet/personal,
+/turf/simulated/shuttle/floor/alien,
+/area/unknown/dorm3)
 "eo" = (
 /obj/item/radio/intercom{
 	broadcasting = 1;
@@ -827,6 +1298,12 @@
 	icon_state = "dark"
 	},
 /area/syndicate_mothership)
+"ep" = (
+/obj/structure/bed/chair/comfy/black{
+	dir = 4
+	},
+/turf/simulated/shuttle/floor/alien,
+/area/unknown/dorm3)
 "eq" = (
 /obj/structure/grille,
 /obj/structure/window/reinforced,
@@ -861,14 +1338,45 @@
 	},
 /turf/simulated/shuttle/floor/darkred,
 /area/shuttle/trade/centcom)
-"ev" = (
-/obj/machinery/sleeper/survival_pod,
+"et" = (
+/obj/structure/table/alien,
 /turf/simulated/shuttle/floor/alien,
-/area/unknown/dorm5)
+/area/unknown/dorm3)
+"eu" = (
+/turf/simulated/shuttle/floor/alienplating,
+/area/unknown/dorm1)
+"ev" = (
+/obj/structure/bed/chair/comfy/black,
+/turf/simulated/shuttle/floor/alien,
+/area/unknown/dorm1)
+"ew" = (
+/turf/simulated/shuttle/floor/alienplating,
+/area/unknown/dorm2)
+"ex" = (
+/obj/structure/bed/chair/comfy/black,
+/turf/simulated/shuttle/floor/alien,
+/area/unknown/dorm2)
+"ey" = (
+/turf/simulated/shuttle/floor/alienplating,
+/area/unknown/dorm3)
+"ez" = (
+/obj/structure/bed/chair/comfy/black,
+/turf/simulated/shuttle/floor/alien,
+/area/unknown/dorm3)
+"eA" = (
+/obj/structure/prop/alien/computer{
+	dir = 8
+	},
+/turf/simulated/shuttle/floor/alien,
+/area/unknown/dorm1)
 "eB" = (
 /obj/structure/closet/crate/secure/weapon,
 /turf/simulated/shuttle/floor/black,
 /area/shuttle/trade/centcom)
+"eC" = (
+/obj/structure/prop/alien/dispenser,
+/turf/simulated/shuttle/floor/alien,
+/area/unknown/dorm1)
 "eD" = (
 /obj/item/folder{
 	pixel_y = 2
@@ -879,14 +1387,16 @@
 	name = "plating"
 	},
 /area/syndicate_mothership)
+"eE" = (
+/obj/structure/prop/alien/computer{
+	dir = 8
+	},
+/turf/simulated/shuttle/floor/alien,
+/area/unknown/dorm2)
 "eF" = (
 /obj/structure/holostool,
 /turf/simulated/floor/holofloor/carpet,
 /area/holodeck/source_theatre)
-"eG" = (
-/obj/effect/shuttle_landmark/premade/mercenary/transit,
-/turf/space/transit/north,
-/area/space)
 "eH" = (
 /obj/machinery/atmospherics/unary/vent_pump/high_volume{
 	frequency = 1331;
@@ -894,6 +1404,10 @@
 	},
 /turf/simulated/shuttle/plating,
 /area/shuttle/skipjack)
+"eI" = (
+/obj/structure/prop/alien/dispenser,
+/turf/simulated/shuttle/floor/alien,
+/area/unknown/dorm2)
 "eJ" = (
 /obj/structure/shuttle/engine/propulsion{
 	dir = 4
@@ -913,15 +1427,11 @@
 	},
 /area/syndicate_mothership)
 "eL" = (
-/obj/machinery/shower{
-	pixel_y = 13
+/obj/structure/prop/alien/computer{
+	dir = 8
 	},
-/obj/structure/curtain/open/shower,
-/obj/effect/floor_decal/steeldecal/steel_decals10{
-	dir = 5
-	},
-/turf/simulated/shuttle/floor/alienplating,
-/area/unknown/dorm5)
+/turf/simulated/shuttle/floor/alien,
+/area/unknown/dorm3)
 "eM" = (
 /obj/structure/flora/ausbushes/fullgrass,
 /turf/simulated/floor/holofloor/desert,
@@ -934,10 +1444,37 @@
 	},
 /turf/simulated/shuttle/floor/darkred,
 /area/shuttle/mercenary)
-"eS" = (
-/obj/structure/fans,
+"eO" = (
+/obj/structure/prop/alien/dispenser,
 /turf/simulated/shuttle/floor/alien,
-/area/unknown/dorm4)
+/area/unknown/dorm3)
+"eP" = (
+/obj/structure/closet/alien,
+/turf/simulated/shuttle/floor/alien,
+/area/unknown/dorm1)
+"eQ" = (
+/obj/item/perfect_tele_beacon/stationary{
+	tele_name = "Unknown";
+	tele_network = "unkone"
+	},
+/turf/simulated/shuttle/floor/alienplating,
+/area/unknown/dorm1)
+"eR" = (
+/obj/item/bedsheet/rddouble,
+/obj/structure/bed/double/padded,
+/turf/simulated/shuttle/floor/alien,
+/area/unknown/dorm1)
+"eS" = (
+/obj/structure/closet/alien,
+/turf/simulated/shuttle/floor/alien,
+/area/unknown/dorm2)
+"eT" = (
+/obj/item/perfect_tele_beacon/stationary{
+	tele_name = "Unknown";
+	tele_network = "unktwo"
+	},
+/turf/simulated/shuttle/floor/alienplating,
+/area/unknown/dorm2)
 "eU" = (
 /obj/structure/window/reinforced,
 /obj/machinery/door/blast/shutters{
@@ -970,9 +1507,18 @@
 	name = "plating"
 	},
 /area/syndicate_mothership)
+"eX" = (
+/obj/item/bedsheet/rddouble,
+/obj/structure/bed/double/padded,
+/turf/simulated/shuttle/floor/alien,
+/area/unknown/dorm2)
 "eY" = (
 /turf/simulated/floor/holofloor/tiled,
 /area/holodeck/source_emptycourt)
+"eZ" = (
+/obj/structure/closet/alien,
+/turf/simulated/shuttle/floor/alien,
+/area/unknown/dorm3)
 "fa" = (
 /obj/machinery/access_button{
 	command = "cycle_exterior";
@@ -982,6 +1528,13 @@
 	},
 /turf/simulated/shuttle/wall/dark,
 /area/shuttle/skipjack)
+"fb" = (
+/obj/item/perfect_tele_beacon/stationary{
+	tele_name = "Unknown";
+	tele_network = "unkthree"
+	},
+/turf/simulated/shuttle/floor/alienplating,
+/area/unknown/dorm3)
 "fc" = (
 /obj/effect/floor_decal/industrial/warning{
 	dir = 6
@@ -997,6 +1550,11 @@
 /obj/item/inflatable_duck,
 /turf/simulated/shuttle/floor/black,
 /area/shuttle/trade/centcom)
+"ff" = (
+/obj/item/bedsheet/rddouble,
+/obj/structure/bed/double/padded,
+/turf/simulated/shuttle/floor/alien,
+/area/unknown/dorm3)
 "fg" = (
 /obj/machinery/computer/station_alert,
 /turf/simulated/shuttle/floor/red,
@@ -1062,56 +1620,33 @@
 	},
 /turf/simulated/shuttle/plating/airless,
 /area/shuttle/trade/centcom)
+"fm" = (
+/obj/structure/table/survival_pod,
+/turf/simulated/shuttle/floor/alien,
+/area/unknown/dorm1)
+"fo" = (
+/obj/structure/table/survival_pod,
+/turf/simulated/shuttle/floor/alien,
+/area/unknown/dorm2)
+"fp" = (
+/obj/structure/table/survival_pod,
+/turf/simulated/shuttle/floor/alien,
+/area/unknown/dorm3)
 "fq" = (
 /obj/effect/floor_decal/corner/green{
 	dir = 9
 	},
 /turf/simulated/floor/holofloor/tiled,
 /area/holodeck/source_emptycourt)
-"fx" = (
-/obj/effect/floor_decal/corner/green{
-	dir = 10
-	},
-/turf/simulated/floor/holofloor/tiled,
-/area/holodeck/source_basketball)
-"fz" = (
-/obj/effect/shuttle_landmark/transit{
-	base_area = /area/space;
-	base_turf = /turf/space/transit/east;
-	landmark_tag = "belter_transit";
-	name = "Belter Transit"
-	},
-/turf/space/transit/east,
-/area/space)
-"fA" = (
-/obj/structure/sink{
-	dir = 8;
-	pixel_x = -12;
-	pixel_y = 2
-	},
-/obj/machinery/light/small,
-/turf/simulated/shuttle/floor/white,
-/area/shuttle/trade/centcom)
-"fB" = (
-/obj/machinery/washing_machine,
-/turf/simulated/shuttle/plating,
-/area/shuttle/skipjack)
-"fD" = (
-/obj/structure/table/rack,
-/obj/item/gun/energy/ionrifle,
-/obj/item/material/harpoon,
-/obj/item/clothing/suit/space/void/merc,
-/obj/item/clothing/head/helmet/space/void/merc,
-/obj/item/clothing/head/helmet/space/void/engineering,
-/obj/item/clothing/suit/space/void/engineering,
-/obj/item/tank/oxygen,
-/obj/item/tank/oxygen,
-/obj/item/clothing/shoes/magboots,
-/obj/item/clothing/shoes/magboots,
-/obj/item/rig/light/stealth,
-/turf/simulated/shuttle/plating,
-/area/shuttle/skipjack)
-"fF" = (
+"fr" = (
+/obj/machinery/sleeper/survival_pod,
+/turf/simulated/shuttle/floor/alien,
+/area/unknown/dorm1)
+"fs" = (
+/obj/structure/fans,
+/turf/simulated/shuttle/floor/alien,
+/area/unknown/dorm1)
+"ft" = (
 /obj/machinery/smartfridge/survival_pod,
 /obj/item/storage/mre/menu11,
 /obj/item/storage/mre/menu11,
@@ -1132,7 +1667,79 @@
 /obj/item/towel/random,
 /obj/item/towel/random,
 /turf/simulated/shuttle/floor/alien,
-/area/unknown/dorm4)
+/area/unknown/dorm1)
+"fv" = (
+/obj/machinery/sleeper/survival_pod,
+/turf/simulated/shuttle/floor/alien,
+/area/unknown/dorm2)
+"fw" = (
+/obj/structure/fans,
+/turf/simulated/shuttle/floor/alien,
+/area/unknown/dorm2)
+"fx" = (
+/obj/effect/floor_decal/corner/green{
+	dir = 10
+	},
+/turf/simulated/floor/holofloor/tiled,
+/area/holodeck/source_basketball)
+"fA" = (
+/obj/structure/sink{
+	dir = 8;
+	pixel_x = -12;
+	pixel_y = 2
+	},
+/obj/machinery/light/small,
+/turf/simulated/shuttle/floor/white,
+/area/shuttle/trade/centcom)
+"fB" = (
+/obj/machinery/washing_machine,
+/turf/simulated/shuttle/plating,
+/area/shuttle/skipjack)
+"fC" = (
+/obj/machinery/smartfridge/survival_pod,
+/obj/item/storage/mre/menu11,
+/obj/item/storage/mre/menu11,
+/obj/item/storage/mre/menu13,
+/obj/item/storage/mre/menu13,
+/obj/item/storage/mre/menu10,
+/obj/item/storage/mre/menu10,
+/obj/item/storage/mre/menu9,
+/obj/item/storage/mre/menu9,
+/obj/item/storage/mre/random,
+/obj/item/storage/mre/random,
+/obj/item/storage/mre/random,
+/obj/item/storage/mre/random,
+/obj/item/storage/mre/random,
+/obj/item/storage/mre/random,
+/obj/item/storage/mre/random,
+/obj/item/storage/mre/random,
+/obj/item/towel/random,
+/obj/item/towel/random,
+/turf/simulated/shuttle/floor/alien,
+/area/unknown/dorm2)
+"fD" = (
+/obj/structure/table/rack,
+/obj/item/gun/energy/ionrifle,
+/obj/item/material/harpoon,
+/obj/item/clothing/suit/space/void/merc,
+/obj/item/clothing/head/helmet/space/void/merc,
+/obj/item/clothing/head/helmet/space/void/engineering,
+/obj/item/clothing/suit/space/void/engineering,
+/obj/item/tank/oxygen,
+/obj/item/tank/oxygen,
+/obj/item/clothing/shoes/magboots,
+/obj/item/clothing/shoes/magboots,
+/obj/item/rig/light/stealth,
+/turf/simulated/shuttle/plating,
+/area/shuttle/skipjack)
+"fE" = (
+/obj/machinery/sleeper/survival_pod,
+/turf/simulated/shuttle/floor/alien,
+/area/unknown/dorm3)
+"fF" = (
+/obj/structure/fans,
+/turf/simulated/shuttle/floor/alien,
+/area/unknown/dorm3)
 "fG" = (
 /obj/structure/table/standard,
 /obj/effect/decal/cleanable/cobweb2,
@@ -1145,17 +1752,103 @@
 	},
 /area/syndicate_mothership)
 "fH" = (
-/obj/structure/prop/alien/power,
-/turf/simulated/shuttle/floor/alienplating,
-/area/unknown/dorm6)
+/obj/machinery/smartfridge/survival_pod,
+/obj/item/storage/mre/menu11,
+/obj/item/storage/mre/menu11,
+/obj/item/storage/mre/menu13,
+/obj/item/storage/mre/menu13,
+/obj/item/storage/mre/menu10,
+/obj/item/storage/mre/menu10,
+/obj/item/storage/mre/menu9,
+/obj/item/storage/mre/menu9,
+/obj/item/storage/mre/random,
+/obj/item/storage/mre/random,
+/obj/item/storage/mre/random,
+/obj/item/storage/mre/random,
+/obj/item/storage/mre/random,
+/obj/item/storage/mre/random,
+/obj/item/storage/mre/random,
+/obj/item/storage/mre/random,
+/obj/item/towel/random,
+/obj/item/towel/random,
+/turf/simulated/shuttle/floor/alien,
+/area/unknown/dorm3)
 "fI" = (
 /obj/machinery/light,
 /turf/simulated/shuttle/floor/darkred,
 /area/shuttle/trade/centcom)
+"fJ" = (
+/obj/machinery/recharge_station,
+/turf/simulated/shuttle/floor/alienplating,
+/area/unknown/dorm1)
+"fL" = (
+/obj/structure/toilet,
+/turf/simulated/shuttle/floor/alienplating,
+/area/unknown/dorm1)
+"fM" = (
+/obj/machinery/shower{
+	pixel_y = 13
+	},
+/obj/structure/curtain/open/shower,
+/obj/effect/floor_decal/steeldecal/steel_decals10{
+	dir = 5
+	},
+/turf/simulated/shuttle/floor/alienplating,
+/area/unknown/dorm1)
+"fN" = (
+/obj/machinery/recharge_station,
+/turf/simulated/shuttle/floor/alienplating,
+/area/unknown/dorm2)
+"fO" = (
+/obj/structure/toilet,
+/turf/simulated/shuttle/floor/alienplating,
+/area/unknown/dorm2)
+"fP" = (
+/obj/machinery/shower{
+	pixel_y = 13
+	},
+/obj/structure/curtain/open/shower,
+/obj/effect/floor_decal/steeldecal/steel_decals10{
+	dir = 5
+	},
+/turf/simulated/shuttle/floor/alienplating,
+/area/unknown/dorm2)
 "fQ" = (
 /obj/machinery/teleport/station,
 /turf/simulated/shuttle/floor/darkred,
 /area/shuttle/mercenary)
+"fR" = (
+/obj/machinery/recharge_station,
+/turf/simulated/shuttle/floor/alienplating,
+/area/unknown/dorm3)
+"fS" = (
+/obj/structure/toilet,
+/turf/simulated/shuttle/floor/alienplating,
+/area/unknown/dorm3)
+"fT" = (
+/obj/machinery/shower{
+	pixel_y = 13
+	},
+/obj/structure/curtain/open/shower,
+/obj/effect/floor_decal/steeldecal/steel_decals10{
+	dir = 5
+	},
+/turf/simulated/shuttle/floor/alienplating,
+/area/unknown/dorm3)
+"fU" = (
+/turf/unsimulated/wall/fakeglass2,
+/area/syndicate_mothership)
+"fV" = (
+/turf/unsimulated/wall/fake_pod{
+	dir = 4
+	},
+/area/syndicate_mothership)
+"fW" = (
+/turf/simulated/floor/smole/desert,
+/area/holodeck/source_smoleworld)
+"fX" = (
+/turf/simulated/floor/smole/megablocks,
+/area/holodeck/source_smoleworld)
 "ga" = (
 /obj/structure/bed/chair{
 	dir = 1
@@ -1235,17 +1928,6 @@
 	icon_state = "white"
 	},
 /area/syndicate_mothership/trader)
-"gm" = (
-/obj/machinery/sleeper/survival_pod,
-/turf/simulated/shuttle/floor/alien,
-/area/unknown/dorm6)
-"gq" = (
-/obj/machinery/teleport/station,
-/turf/simulated/shuttle/floor/alienplating,
-/area/unknown/dorm3)
-"gr" = (
-/turf/simulated/shuttle/wall/alien/blue/hard_corner,
-/area/unknown/dorm5)
 "gv" = (
 /obj/item/radio/intercom{
 	desc = "Talk through this. Evilly";
@@ -1374,10 +2056,6 @@
 	icon_state = "freezerfloor"
 	},
 /area/syndicate_mothership)
-"gU" = (
-/obj/structure/prop/alien/dispenser,
-/turf/simulated/shuttle/floor/alien,
-/area/unknown/dorm6)
 "gX" = (
 /obj/structure/flora/ausbushes/ywflowers,
 /obj/effect/floor_decal/spline/fancy/wood,
@@ -1414,10 +2092,6 @@
 	},
 /turf/simulated/floor/holofloor/tiled,
 /area/holodeck/source_basketball)
-"hl" = (
-/obj/structure/table/survival_pod,
-/turf/simulated/shuttle/floor/alien,
-/area/unknown/dorm4)
 "hm" = (
 /turf/simulated/floor/holofloor/reinforced,
 /area/holodeck/source_plating)
@@ -1442,16 +2116,6 @@
 	},
 /turf/simulated/shuttle/plating,
 /area/shuttle/trade/centcom)
-"hq" = (
-/obj/effect/step_trigger/thrower{
-	affect_ghosts = 1;
-	name = "thrower_throwdownside";
-	nostop = 1;
-	stopper = 0;
-	tiles = 0
-	},
-/turf/space/transit/north,
-/area/space)
 "hr" = (
 /obj/structure/urinal{
 	pixel_y = 32
@@ -1467,9 +2131,6 @@
 	icon_state = "dark"
 	},
 /area/wizard_station)
-"hu" = (
-/turf/simulated/floor/smole/desert,
-/area/holodeck/source_smoleworld)
 "hv" = (
 /obj/structure/window/reinforced{
 	dir = 8
@@ -1495,19 +2156,9 @@
 	dir = 8
 	},
 /area/holodeck/source_meetinghall)
-"hF" = (
-/obj/structure/table/survival_pod,
-/turf/simulated/shuttle/floor/alien,
-/area/unknown/dorm5)
 "hG" = (
 /turf/simulated/shuttle/floor/black,
 /area/shuttle/trade/centcom)
-"hM" = (
-/obj/machinery/computer/teleporter{
-	dir = 1
-	},
-/turf/simulated/shuttle/floor/alienplating,
-/area/unknown/dorm4)
 "hO" = (
 /turf/simulated/shuttle/wall/dark/hard_corner,
 /area/wizard_station)
@@ -1561,10 +2212,6 @@
 	},
 /turf/simulated/shuttle/floor/darkred,
 /area/shuttle/mercenary)
-"hV" = (
-/obj/structure/table/alien/blue,
-/turf/simulated/shuttle/floor/alien,
-/area/unknown/dorm4)
 "hW" = (
 /obj/item/toy/chess/knight_white,
 /turf/simulated/floor/holofloor/wmarble,
@@ -1573,10 +2220,6 @@
 /obj/machinery/body_scanconsole,
 /turf/simulated/shuttle/floor/black,
 /area/shuttle/trade/centcom)
-"hZ" = (
-/obj/structure/prop/alien/dispenser,
-/turf/simulated/shuttle/floor/alien,
-/area/unknown/dorm1)
 "ib" = (
 /obj/item/radio/intercom{
 	desc = "Talk through this. Evilly";
@@ -1588,10 +2231,6 @@
 	},
 /turf/simulated/shuttle/floor/darkred,
 /area/shuttle/mercenary)
-"id" = (
-/obj/structure/table/alien,
-/turf/simulated/shuttle/floor/alien,
-/area/unknown/dorm1)
 "ie" = (
 /obj/machinery/door/window/westleft{
 	name = "Storefront";
@@ -1618,10 +2257,6 @@
 	icon_state = "dark"
 	},
 /area/syndicate_mothership)
-"ik" = (
-/obj/machinery/door/airlock/alien/blue/public,
-/turf/simulated/shuttle/floor/alienplating,
-/area/unknown/dorm4)
 "im" = (
 /obj/effect/landmark{
 	name = "Syndicate-Spawn"
@@ -1634,10 +2269,6 @@
 /obj/structure/table/woodentable/holotable,
 /turf/simulated/floor/holofloor/wood,
 /area/holodeck/holodorm/source_basic)
-"ip" = (
-/obj/structure/table/survival_pod,
-/turf/simulated/shuttle/floor/alien,
-/area/unknown/dorm1)
 "ir" = (
 /obj/structure/table/steel_reinforced,
 /obj/structure/mirror,
@@ -1657,9 +2288,6 @@
 	},
 /turf/simulated/floor/holofloor/snow,
 /area/syndicate_mothership)
-"iu" = (
-/turf/simulated/shuttle/wall/alien/blue/hard_corner,
-/area/unknown/dorm4)
 "iv" = (
 /obj/effect/floor_decal/corner/green{
 	dir = 10
@@ -1824,25 +2452,9 @@
 /turf/simulated/shuttle/floor/black,
 /area/shuttle/trade/centcom)
 "je" = (
-/obj/effect/step_trigger/teleporter/random{
+/obj/effect/step_trigger/thrower{
 	affect_ghosts = 1;
-	name = "escapeshuttle_leave";
-	teleport_x = 25;
-	teleport_x_offset = 245;
-	teleport_y = 25;
-	teleport_y_offset = 245;
-	teleport_z = 6;
-	teleport_z_offset = 6
-	},
-/obj/effect/step_trigger/teleporter/random{
-	affect_ghosts = 1;
-	name = "escapeshuttle_leave";
-	teleport_x = 25;
-	teleport_x_offset = 245;
-	teleport_y = 25;
-	teleport_y_offset = 245;
-	teleport_z = 6;
-	teleport_z_offset = 6
+	name = "thrower_leftnostop"
 	},
 /turf/space/transit/east,
 /area/space)
@@ -1907,10 +2519,6 @@
 /obj/structure/bed/padded,
 /turf/simulated/shuttle/floor/red,
 /area/shuttle/skipjack)
-"jz" = (
-/obj/structure/bed/chair/comfy/black,
-/turf/simulated/shuttle/floor/alien,
-/area/unknown/dorm6)
 "jG" = (
 /obj/structure/table/rack,
 /obj/item/tank/jetpack/oxygen,
@@ -1945,9 +2553,6 @@
 "jO" = (
 /turf/simulated/floor/holofloor/beach/water,
 /area/holodeck/holodorm/source_beach)
-"jR" = (
-/turf/simulated/shuttle/wall/alien,
-/area/unknown/dorm3)
 "jX" = (
 /obj/machinery/portable_atmospherics/hydroponics,
 /turf/simulated/shuttle/plating,
@@ -1977,13 +2582,6 @@
 	},
 /turf/simulated/floor/holofloor/carpet,
 /area/holodeck/source_courtroom)
-"kg" = (
-/turf/simulated/shuttle/wall/alien/hard_corner,
-/area/unknown/dorm3)
-"kj" = (
-/obj/structure/bed/chair/comfy/black,
-/turf/simulated/shuttle/floor/alien,
-/area/unknown/dorm4)
 "kk" = (
 /obj/structure/table/standard,
 /obj/item/pda/syndicate,
@@ -2040,10 +2638,6 @@
 /obj/structure/closet/crate/freezer/rations,
 /turf/simulated/shuttle/floor/black,
 /area/shuttle/trade/centcom)
-"ku" = (
-/obj/structure/prop/alien/dispenser,
-/turf/simulated/shuttle/floor/alien,
-/area/unknown/dorm3)
 "kw" = (
 /obj/effect/floor_decal/industrial/warning{
 	dir = 6
@@ -2137,10 +2731,6 @@
 	icon_state = "dark"
 	},
 /area/syndicate_mothership/elite_squad)
-"kX" = (
-/obj/structure/prop/alien/power,
-/turf/simulated/shuttle/floor/alienplating,
-/area/unknown/dorm3)
 "kY" = (
 /obj/effect/floor_decal/carpet{
 	dir = 1
@@ -2169,10 +2759,6 @@
 /obj/item/modular_computer/laptop,
 /turf/simulated/shuttle/floor/darkred,
 /area/shuttle/trade/centcom)
-"ld" = (
-/obj/structure/closet/alien,
-/turf/simulated/shuttle/floor/alien,
-/area/unknown/dorm5)
 "lf" = (
 /obj/structure/closet,
 /turf/simulated/shuttle/floor/darkred,
@@ -2190,15 +2776,6 @@
 /obj/item/bedsheet/captain,
 /turf/simulated/shuttle/floor/black,
 /area/shuttle/trade/centcom)
-"lk" = (
-/obj/structure/table/alien,
-/turf/simulated/shuttle/floor/alien,
-/area/unknown/dorm3)
-"ln" = (
-/obj/effect/floor_decal/industrial/hatch/yellow,
-/obj/machinery/teleport/hub,
-/turf/simulated/shuttle/floor/voidcraft,
-/area/unknown/dorm4)
 "lq" = (
 /obj/structure/table/holotable,
 /obj/item/clothing/head/helmet/thunderdome,
@@ -2210,12 +2787,6 @@
 	},
 /turf/simulated/floor/holofloor/tiled,
 /area/holodeck/source_thunderdomecourt)
-"lt" = (
-/obj/structure/bed/chair/comfy/black{
-	dir = 4
-	},
-/turf/simulated/shuttle/floor/alien,
-/area/unknown/dorm2)
 "lv" = (
 /obj/structure/table/steel_reinforced,
 /obj/item/book/manual/robotics_cyborgs,
@@ -2285,11 +2856,6 @@
 	name = "plating"
 	},
 /area/wizard_station)
-"lR" = (
-/obj/structure/bed/double/padded,
-/obj/item/bedsheet/hopdouble,
-/turf/simulated/shuttle/floor/alien,
-/area/unknown/dorm6)
 "lT" = (
 /obj/machinery/shower{
 	pixel_y = 32
@@ -2349,11 +2915,6 @@
 	icon_state = "wood"
 	},
 /area/wizard_station)
-"mb" = (
-/obj/effect/floor_decal/industrial/hatch/yellow,
-/obj/machinery/teleport/hub,
-/turf/simulated/shuttle/floor/voidcraft,
-/area/unknown/dorm2)
 "mc" = (
 /obj/structure/table/reinforced,
 /obj/item/tray{
@@ -2409,9 +2970,6 @@
 	name = "plating"
 	},
 /area/syndicate_mothership)
-"mo" = (
-/turf/simulated/shuttle/wall/alien,
-/area/unknown/dorm2)
 "mp" = (
 /obj/item/firstaid_arm_assembly,
 /turf/unsimulated/floor{
@@ -2437,41 +2995,12 @@
 	name = "plating"
 	},
 /area/wizard_station)
-"mu" = (
-/obj/item/perfect_tele_beacon/stationary{
-	tele_name = "Unknown";
-	tele_network = "unktwo"
-	},
-/turf/simulated/shuttle/floor/alienplating,
-/area/unknown/dorm2)
 "mx" = (
 /obj/machinery/suit_cycler/syndicate{
 	locked = 0
 	},
 /turf/simulated/shuttle/floor/darkred,
 /area/shuttle/mercenary)
-"my" = (
-/obj/machinery/smartfridge/survival_pod,
-/obj/item/storage/mre/menu11,
-/obj/item/storage/mre/menu11,
-/obj/item/storage/mre/menu13,
-/obj/item/storage/mre/menu13,
-/obj/item/storage/mre/menu10,
-/obj/item/storage/mre/menu10,
-/obj/item/storage/mre/menu9,
-/obj/item/storage/mre/menu9,
-/obj/item/storage/mre/random,
-/obj/item/storage/mre/random,
-/obj/item/storage/mre/random,
-/obj/item/storage/mre/random,
-/obj/item/storage/mre/random,
-/obj/item/storage/mre/random,
-/obj/item/storage/mre/random,
-/obj/item/storage/mre/random,
-/obj/item/towel/random,
-/obj/item/towel/random,
-/turf/simulated/shuttle/floor/alien,
-/area/unknown/dorm1)
 "mz" = (
 /obj/structure/table/standard,
 /obj/item/radio/headset/alt/syndicate,
@@ -2556,10 +3085,6 @@
 	icon_state = "dark"
 	},
 /area/syndicate_mothership/trader)
-"nb" = (
-/obj/structure/closet/secure_closet/personal,
-/turf/simulated/shuttle/floor/alien,
-/area/unknown/dorm4)
 "nf" = (
 /obj/item/seeds/potatoseed,
 /obj/item/seeds/potatoseed,
@@ -2584,10 +3109,6 @@
 	name = "plating"
 	},
 /area/wizard_station)
-"nj" = (
-/obj/structure/toilet,
-/turf/simulated/shuttle/floor/alienplating,
-/area/unknown/dorm1)
 "nl" = (
 /obj/structure/flora/ausbushes/ywflowers,
 /obj/effect/floor_decal/spline/fancy/wood{
@@ -2698,13 +3219,6 @@
 	},
 /turf/simulated/shuttle/floor/white,
 /area/shuttle/trade/centcom)
-"ob" = (
-/obj/item/perfect_tele_beacon/stationary{
-	tele_name = "Unknown";
-	tele_network = "unkone"
-	},
-/turf/simulated/shuttle/floor/alienplating,
-/area/unknown/dorm1)
 "od" = (
 /turf/unsimulated/floor{
 	icon_state = "plating";
@@ -2782,10 +3296,6 @@
 /obj/mecha/working/ripley/firefighter,
 /turf/simulated/shuttle/floor/black,
 /area/shuttle/trade/centcom)
-"oz" = (
-/obj/structure/bed/chair/comfy/black,
-/turf/simulated/shuttle/floor/alien,
-/area/unknown/dorm2)
 "oA" = (
 /obj/item/weldingtool,
 /obj/machinery/light{
@@ -2840,12 +3350,6 @@
 	},
 /turf/simulated/shuttle/floor/black,
 /area/shuttle/trade/centcom)
-"oX" = (
-/obj/structure/bed/chair/comfy/black{
-	dir = 4
-	},
-/turf/simulated/shuttle/floor/alien,
-/area/unknown/dorm4)
 "oZ" = (
 /obj/structure/bed/chair/comfy/black{
 	dir = 4
@@ -2876,10 +3380,6 @@
 	},
 /turf/simulated/shuttle/plating,
 /area/shuttle/trade/centcom)
-"pc" = (
-/obj/machinery/sleeper/survival_pod,
-/turf/simulated/shuttle/floor/alien,
-/area/unknown/dorm2)
 "pk" = (
 /mob/living/simple_mob/animal/passive/crab/Coffee,
 /turf/unsimulated/beach/sand,
@@ -2910,23 +3410,6 @@
 	},
 /turf/simulated/shuttle/floor/darkred,
 /area/shuttle/mercenary)
-"pB" = (
-/obj/item/perfect_tele_beacon/stationary{
-	tele_name = "Unknown";
-	tele_network = "unksix"
-	},
-/turf/simulated/shuttle/floor/alienplating,
-/area/unknown/dorm6)
-"pE" = (
-/obj/machinery/shower{
-	pixel_y = 13
-	},
-/obj/structure/curtain/open/shower,
-/obj/effect/floor_decal/steeldecal/steel_decals10{
-	dir = 5
-	},
-/turf/simulated/shuttle/floor/alienplating,
-/area/unknown/dorm3)
 "pF" = (
 /obj/structure/bed/chair/office/dark,
 /turf/simulated/shuttle/floor/darkred,
@@ -3092,10 +3575,6 @@
 	icon_state = "white"
 	},
 /area/syndicate_mothership)
-"qt" = (
-/obj/structure/table/alien/blue,
-/turf/simulated/shuttle/floor/alien,
-/area/unknown/dorm5)
 "qu" = (
 /obj/structure/window/reinforced,
 /obj/structure/window/reinforced{
@@ -3123,12 +3602,6 @@
 	},
 /turf/simulated/floor/holofloor/tiled,
 /area/holodeck/source_basketball)
-"qy" = (
-/obj/structure/prop/alien/computer{
-	dir = 8
-	},
-/turf/simulated/shuttle/floor/alien,
-/area/unknown/dorm1)
 "qA" = (
 /obj/effect/floor_decal/carpet{
 	dir = 1
@@ -3308,12 +3781,6 @@
 /obj/item/toy/chess/rook_white,
 /turf/simulated/floor/holofloor/wmarble,
 /area/holodeck/source_chess)
-"rr" = (
-/obj/structure/prop/alien/computer{
-	dir = 8
-	},
-/turf/simulated/shuttle/floor/alien,
-/area/unknown/dorm3)
 "rs" = (
 /obj/structure/lattice,
 /obj/structure/window/reinforced{
@@ -3388,10 +3855,6 @@
 /obj/item/handcuffs/legcuffs,
 /turf/simulated/shuttle/floor/red,
 /area/shuttle/skipjack)
-"rL" = (
-/obj/machinery/recharge_station,
-/turf/simulated/shuttle/floor/alienplating,
-/area/unknown/dorm2)
 "rP" = (
 /obj/structure/closet/acloset,
 /turf/unsimulated/floor{
@@ -3462,10 +3925,6 @@
 	icon_state = "vault"
 	},
 /area/wizard_station)
-"sf" = (
-/obj/machinery/door/airlock/alien/blue/public,
-/turf/simulated/shuttle/floor/alienplating,
-/area/unknown/dorm6)
 "sg" = (
 /obj/effect/floor_decal/corner/blue/full{
 	dir = 8
@@ -3499,10 +3958,6 @@
 	icon_state = "dark"
 	},
 /area/wizard_station)
-"sl" = (
-/obj/structure/prop/alien/power,
-/turf/simulated/shuttle/floor/alienplating,
-/area/unknown/dorm1)
 "sm" = (
 /obj/structure/table/rack,
 /obj/item/gun/energy/ionrifle,
@@ -3515,28 +3970,6 @@
 	icon_state = "dark"
 	},
 /area/syndicate_mothership)
-"so" = (
-/obj/machinery/smartfridge/survival_pod,
-/obj/item/storage/mre/menu11,
-/obj/item/storage/mre/menu11,
-/obj/item/storage/mre/menu13,
-/obj/item/storage/mre/menu13,
-/obj/item/storage/mre/menu10,
-/obj/item/storage/mre/menu10,
-/obj/item/storage/mre/menu9,
-/obj/item/storage/mre/menu9,
-/obj/item/storage/mre/random,
-/obj/item/storage/mre/random,
-/obj/item/storage/mre/random,
-/obj/item/storage/mre/random,
-/obj/item/storage/mre/random,
-/obj/item/storage/mre/random,
-/obj/item/storage/mre/random,
-/obj/item/storage/mre/random,
-/obj/item/towel/random,
-/obj/item/towel/random,
-/turf/simulated/shuttle/floor/alien,
-/area/unknown/dorm5)
 "sq" = (
 /obj/machinery/atmospherics/pipe/simple/visible,
 /obj/item/tool/crowbar,
@@ -3573,11 +4006,6 @@
 	icon_state = "dark"
 	},
 /area/syndicate_mothership/elite_squad)
-"sw" = (
-/obj/structure/bed/double/padded,
-/obj/item/bedsheet/hopdouble,
-/turf/simulated/shuttle/floor/alien,
-/area/unknown/dorm5)
 "sy" = (
 /obj/structure/toilet{
 	dir = 4
@@ -3723,10 +4151,6 @@
 "ts" = (
 /turf/simulated/floor/holofloor/carpet,
 /area/holodeck/source_courtroom)
-"tv" = (
-/obj/structure/table/alien/blue,
-/turf/simulated/shuttle/floor/alien,
-/area/unknown/dorm6)
 "tw" = (
 /obj/effect/landmark/ai_multicam_room,
 /turf/unsimulated/ai_visible,
@@ -3746,10 +4170,6 @@
 /obj/item/storage/belt/medical/emt,
 /turf/simulated/shuttle/floor/darkred,
 /area/shuttle/mercenary)
-"tD" = (
-/obj/structure/closet/secure_closet/personal,
-/turf/simulated/shuttle/floor/alien,
-/area/unknown/dorm1)
 "tE" = (
 /turf/unsimulated/beach/sand{
 	density = 1;
@@ -3783,16 +4203,6 @@
 	icon_state = "dark"
 	},
 /area/syndicate_mothership)
-"tN" = (
-/obj/machinery/shower{
-	pixel_y = 13
-	},
-/obj/structure/curtain/open/shower,
-/obj/effect/floor_decal/steeldecal/steel_decals10{
-	dir = 5
-	},
-/turf/simulated/shuttle/floor/alienplating,
-/area/unknown/dorm1)
 "tO" = (
 /obj/structure/flora/ausbushes/fullgrass,
 /turf/simulated/floor/holofloor/grass,
@@ -3850,16 +4260,33 @@
 	name = "plating"
 	},
 /area/syndicate_mothership)
-"ug" = (
-/turf/simulated/shuttle/floor/alien,
-/area/unknown/dorm2)
+"uf" = (
+/obj/effect/step_trigger/teleporter/random{
+	affect_ghosts = 1;
+	name = "escapeshuttle_leave";
+	teleport_x = 25;
+	teleport_x_offset = 245;
+	teleport_y = 25;
+	teleport_y_offset = 245;
+	teleport_z = 6;
+	teleport_z_offset = 6
+	},
+/obj/effect/step_trigger/teleporter/random{
+	affect_ghosts = 1;
+	name = "escapeshuttle_leave";
+	teleport_x = 25;
+	teleport_x_offset = 245;
+	teleport_y = 25;
+	teleport_y_offset = 245;
+	teleport_z = 6;
+	teleport_z_offset = 6
+	},
+/turf/space/transit/east,
+/area/space)
 "uj" = (
 /obj/item/toy/chess/bishop_black,
 /turf/simulated/floor/holofloor/wmarble,
 /area/holodeck/source_chess)
-"uk" = (
-/turf/simulated/shuttle/floor/alienplating,
-/area/unknown/dorm5)
 "ul" = (
 /obj/structure/window/reinforced{
 	dir = 8
@@ -3884,17 +4311,6 @@
 	icon_state = "dark"
 	},
 /area/wizard_station)
-"up" = (
-/obj/structure/toilet,
-/turf/simulated/shuttle/floor/alienplating,
-/area/unknown/dorm5)
-"uq" = (
-/obj/item/perfect_tele_beacon/stationary{
-	tele_name = "Unknown";
-	tele_network = "unkfour"
-	},
-/turf/simulated/shuttle/floor/alienplating,
-/area/unknown/dorm4)
 "ut" = (
 /obj/structure/mirror{
 	pixel_x = -28
@@ -3906,10 +4322,6 @@
 "uu" = (
 /turf/simulated/floor/holofloor/wood,
 /area/holodeck/source_meetinghall)
-"uv" = (
-/obj/effect/overmap/bluespace_rift,
-/turf/unsimulated/map,
-/area/overmap)
 "uw" = (
 /obj/structure/window/reinforced,
 /obj/structure/window/reinforced{
@@ -3949,11 +4361,6 @@
 	},
 /turf/simulated/shuttle/floor/darkred,
 /area/shuttle/mercenary)
-"uz" = (
-/obj/effect/floor_decal/industrial/hatch/yellow,
-/obj/machinery/teleport/hub,
-/turf/simulated/shuttle/floor/voidcraft,
-/area/unknown/dorm6)
 "uB" = (
 /obj/machinery/button/remote/blast_door{
 	id = "syndieshutters_telebay";
@@ -4004,12 +4411,6 @@
 /obj/item/bedsheet/rd,
 /turf/simulated/shuttle/floor/black,
 /area/shuttle/trade/centcom)
-"uT" = (
-/obj/machinery/computer/teleporter{
-	dir = 1
-	},
-/turf/simulated/shuttle/floor/alienplating,
-/area/unknown/dorm6)
 "uU" = (
 /obj/machinery/door/window/westleft{
 	name = "Storefront";
@@ -4040,12 +4441,6 @@
 	},
 /turf/simulated/floor/holofloor/carpet,
 /area/holodeck/source_courtroom)
-"uW" = (
-/obj/structure/prop/alien/computer/hybrid{
-	dir = 8
-	},
-/turf/simulated/shuttle/floor/alien,
-/area/unknown/dorm4)
 "uZ" = (
 /obj/structure/window/reinforced,
 /obj/structure/window/reinforced{
@@ -4173,9 +4568,6 @@
 	icon_state = "lino"
 	},
 /area/syndicate_mothership)
-"vH" = (
-/turf/simulated/shuttle/wall/alien/blue,
-/area/unknown/dorm4)
 "vI" = (
 /obj/structure/table/rack,
 /obj/item/camera_film,
@@ -4303,18 +4695,10 @@
 /obj/structure/lattice,
 /turf/space,
 /area/space)
-"wn" = (
-/obj/structure/prop/alien/power,
-/turf/simulated/shuttle/floor/alienplating,
-/area/unknown/dorm4)
 "wp" = (
 /obj/machinery/computer/syndicate_elite_shuttle,
 /turf/simulated/shuttle/floor/red,
 /area/shuttle/syndicate_elite/mothership)
-"wq" = (
-/obj/machinery/door/airlock/alien/public,
-/turf/simulated/shuttle/floor/alienplating,
-/area/unknown/dorm3)
 "wr" = (
 /obj/effect/floor_decal/corner/green{
 	dir = 6
@@ -4419,10 +4803,6 @@
 	},
 /turf/simulated/shuttle/floor/black,
 /area/shuttle/trade/centcom)
-"wP" = (
-/obj/structure/table/survival_pod,
-/turf/simulated/shuttle/floor/alien,
-/area/unknown/dorm6)
 "wS" = (
 /turf/simulated/floor/holofloor/wmarble,
 /area/holodeck/source_chess)
@@ -4553,9 +4933,6 @@
 "xA" = (
 /turf/unsimulated/wall,
 /area/prison/solitary)
-"xB" = (
-/turf/simulated/shuttle/floor/alien,
-/area/unknown/dorm3)
 "xC" = (
 /obj/structure/table/standard,
 /obj/item/clothing/under/color/rainbow,
@@ -4731,15 +5108,6 @@
 "yB" = (
 /turf/unsimulated/wall,
 /area/syndicate_mothership)
-"yC" = (
-/turf/simulated/shuttle/floor/alienplating,
-/area/unknown/dorm4)
-"yD" = (
-/obj/machinery/computer/teleporter{
-	dir = 1
-	},
-/turf/simulated/shuttle/floor/alienplating,
-/area/unknown/dorm1)
 "yE" = (
 /turf/simulated/shuttle/wall/dark,
 /area/shuttle/trade/centcom)
@@ -4819,19 +5187,21 @@
 	},
 /turf/simulated/shuttle/floor/black,
 /area/shuttle/trade/centcom)
+"zl" = (
+/obj/effect/step_trigger/thrower{
+	affect_ghosts = 1;
+	direction = 8;
+	name = "thrower_escapeshuttletop(left)";
+	tiles = 0
+	},
+/turf/space/transit/north,
+/area/space)
 "zm" = (
 /obj/effect/floor_decal/corner/green{
 	dir = 6
 	},
 /turf/simulated/floor/holofloor/tiled,
 /area/holodeck/source_basketball)
-"zn" = (
-/obj/item/perfect_tele_beacon/stationary{
-	tele_name = "Unknown";
-	tele_network = "unkthree"
-	},
-/turf/simulated/shuttle/floor/alienplating,
-/area/unknown/dorm3)
 "zr" = (
 /obj/effect/overlay/palmtree_r,
 /turf/unsimulated/beach/sand,
@@ -4862,16 +5232,6 @@
 	},
 /turf/simulated/shuttle/floor/darkred,
 /area/shuttle/mercenary)
-"zy" = (
-/obj/machinery/shower{
-	pixel_y = 13
-	},
-/obj/structure/curtain/open/shower,
-/obj/effect/floor_decal/steeldecal/steel_decals10{
-	dir = 5
-	},
-/turf/simulated/shuttle/floor/alienplating,
-/area/unknown/dorm6)
 "zA" = (
 /obj/item/suit_cooling_unit,
 /obj/structure/table/steel_reinforced,
@@ -4944,9 +5304,10 @@
 	},
 /turf/simulated/shuttle/floor/darkred,
 /area/shuttle/mercenary)
-"zQ" = (
-/turf/unsimulated/mineral,
-/area/space)
+"zN" = (
+/obj/machinery/door/airlock/alien/blue/public,
+/turf/simulated/shuttle/floor/alienplating,
+/area/unknown/dorm5)
 "zR" = (
 /turf/space,
 /area/space)
@@ -4968,10 +5329,6 @@
 	icon_state = "white"
 	},
 /area/syndicate_mothership/trader)
-"zX" = (
-/obj/structure/closet/secure_closet/personal,
-/turf/simulated/shuttle/floor/alien,
-/area/unknown/dorm2)
 "zZ" = (
 /obj/structure/holostool,
 /obj/effect/floor_decal/carpet{
@@ -4985,12 +5342,6 @@
 	},
 /turf/simulated/floor/holofloor/carpet,
 /area/holodeck/source_meetinghall)
-"Ab" = (
-/obj/structure/bed/chair/comfy/black{
-	dir = 4
-	},
-/turf/simulated/shuttle/floor/alien,
-/area/unknown/dorm5)
 "Ae" = (
 /obj/structure/table/steel_reinforced,
 /obj/item/clothing/gloves/black,
@@ -5023,10 +5374,6 @@
 "Ah" = (
 /turf/simulated/floor/holofloor/tiled/dark,
 /area/holodeck/source_theatre)
-"Ai" = (
-/obj/machinery/door/airlock/alien/public,
-/turf/simulated/shuttle/floor/alienplating,
-/area/unknown/dorm1)
 "Ap" = (
 /obj/structure/bed/chair{
 	dir = 8
@@ -5046,10 +5393,6 @@
 	},
 /turf/simulated/shuttle/floor/black,
 /area/shuttle/trade/centcom)
-"As" = (
-/obj/structure/prop/alien/dispenser,
-/turf/simulated/shuttle/floor/alien,
-/area/unknown/dorm4)
 "At" = (
 /obj/structure/bed/chair/comfy/black{
 	dir = 1
@@ -5357,9 +5700,6 @@
 	},
 /turf/simulated/floor/holofloor/tiled/dark,
 /area/holodeck/holodorm/source_boxing)
-"Ce" = (
-/turf/simulated/shuttle/wall/alien/hard_corner,
-/area/unknown/dorm2)
 "Cg" = (
 /obj/structure/closet/wardrobe/mixed,
 /turf/unsimulated/floor{
@@ -5415,10 +5755,6 @@
 	icon_state = "white"
 	},
 /area/wizard_station)
-"Cv" = (
-/obj/structure/fans,
-/turf/simulated/shuttle/floor/alien,
-/area/unknown/dorm3)
 "Cx" = (
 /obj/structure/table/rack,
 /obj/item/gun/energy/sniperrifle,
@@ -5510,9 +5846,6 @@
 /obj/machinery/computer/security/nuclear,
 /turf/simulated/shuttle/floor/darkred,
 /area/shuttle/mercenary)
-"CS" = (
-/turf/simulated/shuttle/floor/alien,
-/area/unknown/dorm6)
 "CT" = (
 /obj/structure/bed/chair{
 	dir = 1
@@ -5608,10 +5941,6 @@
 "Do" = (
 /turf/simulated/shuttle/floor/white,
 /area/shuttle/mercenary)
-"Dq" = (
-/obj/machinery/door/airlock/alien/blue/public,
-/turf/simulated/shuttle/floor/alienplating,
-/area/unknown/dorm5)
 "Ds" = (
 /obj/structure/reagent_dispensers/beerkeg,
 /turf/unsimulated/floor{
@@ -5638,10 +5967,6 @@
 	},
 /turf/simulated/shuttle/floor/white,
 /area/shuttle/mercenary)
-"DA" = (
-/obj/structure/prop/alien/dispenser,
-/turf/simulated/shuttle/floor/alien,
-/area/unknown/dorm2)
 "DB" = (
 /obj/structure/table/woodentable/holotable,
 /obj/structure/window/reinforced/holowindow,
@@ -5684,12 +6009,6 @@
 	},
 /turf/space,
 /area/space)
-"DF" = (
-/obj/structure/prop/alien/computer{
-	dir = 8
-	},
-/turf/simulated/shuttle/floor/alien,
-/area/unknown/dorm2)
 "DG" = (
 /obj/machinery/microwave{
 	pixel_x = -1;
@@ -5769,10 +6088,6 @@
 	},
 /turf/simulated/floor/holofloor/carpet,
 /area/holodeck/source_theatre)
-"DV" = (
-/obj/machinery/recharge_station,
-/turf/simulated/shuttle/floor/alienplating,
-/area/unknown/dorm5)
 "DY" = (
 /obj/effect/floor_decal/industrial/warning,
 /obj/structure/closet/crate/secure/loot,
@@ -5850,14 +6165,6 @@
 	name = "plating"
 	},
 /area/prison/solitary)
-"Ey" = (
-/obj/machinery/recharge_station,
-/turf/simulated/shuttle/floor/alienplating,
-/area/unknown/dorm4)
-"Ez" = (
-/obj/structure/closet/alien,
-/turf/simulated/shuttle/floor/alien,
-/area/unknown/dorm1)
 "EB" = (
 /obj/machinery/light/small{
 	dir = 4
@@ -5883,16 +6190,6 @@
 /obj/structure/flora/tree/pine,
 /turf/simulated/floor/holofloor/snow,
 /area/holodeck/holodorm/source_snow)
-"EG" = (
-/obj/machinery/shower{
-	pixel_y = 13
-	},
-/obj/structure/curtain/open/shower,
-/obj/effect/floor_decal/steeldecal/steel_decals10{
-	dir = 5
-	},
-/turf/simulated/shuttle/floor/alienplating,
-/area/unknown/dorm4)
 "EI" = (
 /obj/effect/overlay/palmtree_l,
 /turf/simulated/floor/holofloor/beach/sand,
@@ -5956,10 +6253,6 @@
 	icon_state = "dark"
 	},
 /area/syndicate_mothership)
-"EX" = (
-/obj/machinery/teleport/station,
-/turf/simulated/shuttle/floor/alienplating,
-/area/unknown/dorm6)
 "EY" = (
 /obj/effect/floor_decal/corner/green{
 	dir = 6
@@ -5986,16 +6279,15 @@
 /obj/item/bikehorn,
 /turf/simulated/shuttle/floor/black,
 /area/shuttle/trade/centcom)
-"Fg" = (
-/obj/structure/table/alien,
-/turf/simulated/shuttle/floor/alien,
-/area/unknown/dorm2)
 "Fh" = (
-/obj/structure/bed/chair/comfy/black{
-	dir = 4
+/obj/effect/shuttle_landmark/transit{
+	base_area = /area/space;
+	base_turf = /turf/space/transit/east;
+	landmark_tag = "belter_transit";
+	name = "Belter Transit"
 	},
-/turf/simulated/shuttle/floor/alien,
-/area/unknown/dorm3)
+/turf/space/transit/east,
+/area/space)
 "Fi" = (
 /obj/effect/floor_decal/sign/small_7,
 /turf/simulated/floor/holofloor/wood,
@@ -6006,9 +6298,6 @@
 	icon_state = "dark"
 	},
 /area/wizard_station)
-"Fk" = (
-/turf/simulated/shuttle/floor/alien,
-/area/unknown/dorm4)
 "Fo" = (
 /obj/machinery/door/window{
 	base_state = "right";
@@ -6045,16 +6334,6 @@
 	icon_state = "dark"
 	},
 /area/syndicate_mothership)
-"Fy" = (
-/obj/structure/closet/secure_closet/personal,
-/turf/simulated/shuttle/floor/alien,
-/area/unknown/dorm5)
-"FF" = (
-/obj/structure/bed/chair/comfy/black{
-	dir = 4
-	},
-/turf/simulated/shuttle/floor/alien,
-/area/unknown/dorm6)
 "FM" = (
 /obj/item/radio/intercom{
 	desc = "Talk through this. Evilly";
@@ -6100,13 +6379,6 @@
 	name = "plating"
 	},
 /area/wizard_station)
-"FR" = (
-/turf/simulated/shuttle/floor/alienplating,
-/area/unknown/dorm6)
-"FS" = (
-/obj/structure/toilet,
-/turf/simulated/shuttle/floor/alienplating,
-/area/unknown/dorm2)
 "FT" = (
 /turf/simulated/shuttle/wall/dark,
 /area/shuttle/skipjack)
@@ -6127,9 +6399,6 @@
 	icon_state = "vault"
 	},
 /area/wizard_station)
-"FW" = (
-/turf/simulated/shuttle/wall/alien,
-/area/unknown/dorm1)
 "FX" = (
 /obj/structure/table/steel_reinforced,
 /obj/item/stack/material/mhydrogen,
@@ -6185,9 +6454,6 @@
 	},
 /turf/simulated/shuttle/floor/red,
 /area/shuttle/syndicate_elite/mothership)
-"Gp" = (
-/turf/simulated/shuttle/wall/alien/blue/hard_corner,
-/area/unknown/dorm6)
 "Gr" = (
 /obj/machinery/door/window{
 	dir = 8;
@@ -6201,10 +6467,6 @@
 /obj/item/deck/cards,
 /turf/simulated/shuttle/floor/red,
 /area/shuttle/skipjack)
-"Gu" = (
-/obj/machinery/sleeper/survival_pod,
-/turf/simulated/shuttle/floor/alien,
-/area/unknown/dorm4)
 "Gv" = (
 /obj/effect/floor_decal/corner/red/full{
 	dir = 8
@@ -6250,28 +6512,6 @@
 	name = "plating"
 	},
 /area/syndicate_mothership)
-"GJ" = (
-/obj/machinery/smartfridge/survival_pod,
-/obj/item/storage/mre/menu11,
-/obj/item/storage/mre/menu11,
-/obj/item/storage/mre/menu13,
-/obj/item/storage/mre/menu13,
-/obj/item/storage/mre/menu10,
-/obj/item/storage/mre/menu10,
-/obj/item/storage/mre/menu9,
-/obj/item/storage/mre/menu9,
-/obj/item/storage/mre/random,
-/obj/item/storage/mre/random,
-/obj/item/storage/mre/random,
-/obj/item/storage/mre/random,
-/obj/item/storage/mre/random,
-/obj/item/storage/mre/random,
-/obj/item/storage/mre/random,
-/obj/item/storage/mre/random,
-/obj/item/towel/random,
-/obj/item/towel/random,
-/turf/simulated/shuttle/floor/alien,
-/area/unknown/dorm2)
 "GK" = (
 /obj/machinery/power/emitter{
 	anchored = 1;
@@ -6295,9 +6535,6 @@
 	},
 /turf/simulated/shuttle/floor/darkred,
 /area/shuttle/mercenary)
-"GP" = (
-/turf/simulated/shuttle/wall/alien/blue,
-/area/unknown/dorm5)
 "GQ" = (
 /obj/effect/step_trigger/thrower{
 	affect_ghosts = 1;
@@ -6337,12 +6574,6 @@
 	},
 /turf/simulated/shuttle/floor/red,
 /area/shuttle/skipjack)
-"GS" = (
-/obj/structure/prop/alien/computer/hybrid{
-	dir = 8
-	},
-/turf/simulated/shuttle/floor/alien,
-/area/unknown/dorm5)
 "GT" = (
 /turf/unsimulated/beach/coastline,
 /area/beach)
@@ -6404,12 +6635,9 @@
 	},
 /turf/space,
 /area/space)
-"Hf" = (
-/turf/simulated/shuttle/floor/alienplating,
-/area/unknown/dorm1)
 "Hg" = (
 /obj/structure/table/woodentable,
-/obj/machinery/librarycomp{
+/obj/machinery/librarycomp/checkin_out{
 	pixel_y = 6
 	},
 /turf/unsimulated/floor{
@@ -6429,10 +6657,6 @@
 /obj/item/rig/industrial,
 /turf/simulated/shuttle/floor/red,
 /area/shuttle/skipjack)
-"Hk" = (
-/obj/structure/fans,
-/turf/simulated/shuttle/floor/alien,
-/area/unknown/dorm6)
 "Hl" = (
 /obj/machinery/portable_atmospherics/canister/oxygen,
 /turf/unsimulated/floor{
@@ -6732,9 +6956,6 @@
 "Iy" = (
 /turf/simulated/floor/wood,
 /area/syndicate_mothership)
-"IC" = (
-/turf/simulated/shuttle/floor/alienplating,
-/area/unknown/dorm2)
 "II" = (
 /turf/unsimulated/beach/sand{
 	icon_state = "beach"
@@ -6789,15 +7010,6 @@
 /obj/structure/shuttle/engine/propulsion,
 /turf/simulated/shuttle/plating/airless/carry,
 /area/syndicate_mothership)
-"Ja" = (
-/obj/effect/floor_decal/industrial/hatch/yellow,
-/obj/machinery/teleport/hub,
-/turf/simulated/shuttle/floor/voidcraft,
-/area/unknown/dorm3)
-"Jc" = (
-/obj/machinery/teleport/station,
-/turf/simulated/shuttle/floor/alienplating,
-/area/unknown/dorm2)
 "Jd" = (
 /obj/effect/floor_decal/carpet{
 	dir = 5
@@ -6867,6 +7079,10 @@
 	icon_state = "floor4"
 	},
 /area/shuttle/syndicate_elite/mothership)
+"Jq" = (
+/obj/effect/shuttle_landmark/premade/skipjack/transit,
+/turf/space/transit/north,
+/area/space)
 "Jt" = (
 /obj/structure/shuttle/engine/propulsion{
 	icon_state = "propulsion_l"
@@ -6910,11 +7126,6 @@
 /obj/machinery/vending/tool,
 /turf/simulated/shuttle/floor/black,
 /area/shuttle/trade/centcom)
-"JF" = (
-/obj/effect/floor_decal/industrial/hatch/yellow,
-/obj/machinery/teleport/hub,
-/turf/simulated/shuttle/floor/voidcraft,
-/area/unknown/dorm1)
 "JI" = (
 /obj/machinery/computer/teleporter,
 /turf/simulated/shuttle/floor{
@@ -7058,10 +7269,6 @@
 "Kr" = (
 /turf/unsimulated/wall,
 /area/alien)
-"Ks" = (
-/obj/structure/closet/alien,
-/turf/simulated/shuttle/floor/alien,
-/area/unknown/dorm2)
 "Kw" = (
 /obj/machinery/newscaster{
 	layer = 3.3;
@@ -7092,10 +7299,6 @@
 /obj/item/defib_kit/compact/combat/loaded,
 /turf/simulated/shuttle/floor/red,
 /area/shuttle/skipjack)
-"KD" = (
-/obj/structure/closet/alien,
-/turf/simulated/shuttle/floor/alien,
-/area/unknown/dorm4)
 "KE" = (
 /obj/effect/floor_decal/industrial/warning,
 /turf/unsimulated/floor{
@@ -7522,14 +7725,6 @@
 	},
 /turf/simulated/shuttle/floor/black,
 /area/shuttle/trade/centcom)
-"ML" = (
-/obj/structure/bed/chair/comfy/black,
-/turf/simulated/shuttle/floor/alien,
-/area/unknown/dorm1)
-"MR" = (
-/obj/structure/prop/alien/dispenser,
-/turf/simulated/shuttle/floor/alien,
-/area/unknown/dorm5)
 "MT" = (
 /obj/machinery/door/airlock/vault{
 	name = "Armory";
@@ -7638,20 +7833,6 @@
 	},
 /turf/simulated/floor/holofloor/tiled,
 /area/holodeck/source_thunderdomecourt)
-"Nn" = (
-/obj/effect/step_trigger/thrower{
-	affect_ghosts = 1;
-	name = "thrower_leftnostop"
-	},
-/turf/space/transit/east,
-/area/space)
-"Np" = (
-/turf/simulated/shuttle/floor/alien,
-/area/unknown/dorm1)
-"Nt" = (
-/obj/structure/fans,
-/turf/simulated/shuttle/floor/alien,
-/area/unknown/dorm2)
 "Nu" = (
 /obj/machinery/computer/arcade/orion_trail,
 /turf/unsimulated/floor{
@@ -7676,12 +7857,6 @@
 /obj/structure/flora/grass/green,
 /turf/simulated/floor/holofloor/snow,
 /area/holodeck/source_snowfield)
-"NF" = (
-/obj/machinery/computer/teleporter{
-	dir = 1
-	},
-/turf/simulated/shuttle/floor/alienplating,
-/area/unknown/dorm3)
 "NH" = (
 /obj/effect/landmark/start{
 	name = "wizard"
@@ -7763,10 +7938,6 @@
 	},
 /turf/simulated/shuttle/plating,
 /area/shuttle/mercenary)
-"Od" = (
-/obj/machinery/recharge_station,
-/turf/simulated/shuttle/floor/alienplating,
-/area/unknown/dorm3)
 "Oe" = (
 /obj/structure/window/reinforced{
 	dir = 4
@@ -7842,6 +8013,10 @@
 "Oo" = (
 /turf/simulated/floor/holofloor/desert,
 /area/holodeck/holodorm/source_desert)
+"Os" = (
+/obj/effect/shuttle_landmark/premade/mercenary/transit,
+/turf/space/transit/north,
+/area/space)
 "Ow" = (
 /obj/machinery/door/blast/shutters{
 	density = 0;
@@ -7910,10 +8085,6 @@
 	icon_state = "white"
 	},
 /area/syndicate_mothership)
-"OO" = (
-/obj/structure/table/survival_pod,
-/turf/simulated/shuttle/floor/alien,
-/area/unknown/dorm2)
 "OP" = (
 /obj/machinery/door/blast/shutters{
 	dir = 8;
@@ -8019,32 +8190,6 @@
 /obj/machinery/microwave,
 /turf/simulated/shuttle/floor/black,
 /area/shuttle/trade/centcom)
-"Pe" = (
-/obj/machinery/smartfridge/survival_pod,
-/obj/item/storage/mre/menu11,
-/obj/item/storage/mre/menu11,
-/obj/item/storage/mre/menu13,
-/obj/item/storage/mre/menu13,
-/obj/item/storage/mre/menu10,
-/obj/item/storage/mre/menu10,
-/obj/item/storage/mre/menu9,
-/obj/item/storage/mre/menu9,
-/obj/item/storage/mre/random,
-/obj/item/storage/mre/random,
-/obj/item/storage/mre/random,
-/obj/item/storage/mre/random,
-/obj/item/storage/mre/random,
-/obj/item/storage/mre/random,
-/obj/item/storage/mre/random,
-/obj/item/storage/mre/random,
-/obj/item/towel/random,
-/obj/item/towel/random,
-/turf/simulated/shuttle/floor/alien,
-/area/unknown/dorm3)
-"Pg" = (
-/obj/machinery/sleeper/survival_pod,
-/turf/simulated/shuttle/floor/alien,
-/area/unknown/dorm3)
 "Pi" = (
 /obj/effect/floor_decal/corner/green{
 	dir = 6
@@ -8093,16 +8238,6 @@
 /obj/item/gun/projectile/revolver/mateba,
 /turf/simulated/shuttle/floor/black,
 /area/shuttle/trade/centcom)
-"Pz" = (
-/obj/machinery/shower{
-	pixel_y = 13
-	},
-/obj/structure/curtain/open/shower,
-/obj/effect/floor_decal/steeldecal/steel_decals10{
-	dir = 5
-	},
-/turf/simulated/shuttle/floor/alienplating,
-/area/unknown/dorm2)
 "PB" = (
 /obj/structure/table/standard,
 /obj/item/tool/screwdriver,
@@ -8122,10 +8257,6 @@
 	name = "plating"
 	},
 /area/syndicate_mothership)
-"PJ" = (
-/obj/structure/closet/alien,
-/turf/simulated/shuttle/floor/alien,
-/area/unknown/dorm3)
 "PK" = (
 /obj/structure/table/standard,
 /obj/item/storage/box/glasses/square,
@@ -8221,10 +8352,6 @@
 	icon_state = "vault"
 	},
 /area/wizard_station)
-"Qh" = (
-/obj/structure/table/survival_pod,
-/turf/simulated/shuttle/floor/alien,
-/area/unknown/dorm3)
 "Qi" = (
 /obj/item/toy/chess/pawn_black,
 /turf/simulated/floor/holofloor/wmarble,
@@ -8291,10 +8418,6 @@
 	icon_state = "vault"
 	},
 /area/wizard_station)
-"QH" = (
-/obj/structure/closet/secure_closet/personal,
-/turf/simulated/shuttle/floor/alien,
-/area/unknown/dorm3)
 "QI" = (
 /obj/machinery/access_button{
 	command = "cycle_exterior";
@@ -8313,13 +8436,6 @@
 	},
 /turf/simulated/shuttle/floor/black,
 /area/shuttle/trade/centcom)
-"QJ" = (
-/obj/item/perfect_tele_beacon/stationary{
-	tele_name = "Unknown";
-	tele_network = "unkfive"
-	},
-/turf/simulated/shuttle/floor/alienplating,
-/area/unknown/dorm5)
 "QK" = (
 /obj/structure/grille,
 /obj/structure/window/reinforced{
@@ -8352,10 +8468,6 @@
 /obj/effect/floor_decal/sign/small_e,
 /turf/simulated/floor/holofloor/wood,
 /area/holodeck/source_chess)
-"QR" = (
-/obj/structure/closet/alien,
-/turf/simulated/shuttle/floor/alien,
-/area/unknown/dorm6)
 "QT" = (
 /obj/structure/table/standard,
 /obj/item/clothing/gloves/yellow,
@@ -8375,10 +8487,6 @@
 	icon_state = "wood"
 	},
 /area/wizard_station)
-"QY" = (
-/obj/machinery/sleeper/survival_pod,
-/turf/simulated/shuttle/floor/alien,
-/area/unknown/dorm1)
 "Rb" = (
 /obj/machinery/door/window{
 	dir = 1;
@@ -8387,10 +8495,6 @@
 	},
 /turf/simulated/shuttle/floor/darkred,
 /area/shuttle/mercenary)
-"Rd" = (
-/obj/structure/toilet,
-/turf/simulated/shuttle/floor/alienplating,
-/area/unknown/dorm3)
 "Rf" = (
 /obj/item/toy/chess/queen_white,
 /turf/simulated/floor/holofloor/wmarble,
@@ -8413,10 +8517,6 @@
 /obj/item/multitool,
 /turf/simulated/shuttle/floor/darkred,
 /area/shuttle/mercenary)
-"Rr" = (
-/obj/machinery/recharge_station,
-/turf/simulated/shuttle/floor/alienplating,
-/area/unknown/dorm1)
 "Rv" = (
 /obj/machinery/power/port_gen/pacman,
 /turf/unsimulated/floor{
@@ -8459,11 +8559,6 @@
 	icon_state = "dark"
 	},
 /area/wizard_station)
-"Ry" = (
-/obj/item/bedsheet/rddouble,
-/obj/structure/bed/double/padded,
-/turf/simulated/shuttle/floor/alien,
-/area/unknown/dorm1)
 "Rz" = (
 /obj/structure/flora/ausbushes/ywflowers,
 /obj/effect/floor_decal/spline/fancy/wood/corner{
@@ -8471,10 +8566,6 @@
 	},
 /turf/simulated/floor/holofloor/grass,
 /area/holodeck/source_picnicarea)
-"RA" = (
-/obj/structure/fans,
-/turf/simulated/shuttle/floor/alien,
-/area/unknown/dorm1)
 "RB" = (
 /obj/effect/step_trigger/thrower{
 	affect_ghosts = 1;
@@ -8560,9 +8651,6 @@
 "RZ" = (
 /turf/simulated/shuttle/wall,
 /area/shuttle/ninja)
-"Sa" = (
-/turf/simulated/shuttle/floor/alien,
-/area/unknown/dorm5)
 "Sb" = (
 /obj/structure/flora/pottedplant{
 	icon_state = "plant-06"
@@ -8615,15 +8703,6 @@
 	icon_state = "lino"
 	},
 /area/wizard_station)
-"SB" = (
-/obj/item/bedsheet/rddouble,
-/obj/structure/bed/double/padded,
-/turf/simulated/shuttle/floor/alien,
-/area/unknown/dorm3)
-"SC" = (
-/obj/structure/bed/chair/comfy/black,
-/turf/simulated/shuttle/floor/alien,
-/area/unknown/dorm5)
 "SD" = (
 /obj/structure/closet{
 	icon_state = "cabinet_closed"
@@ -8652,10 +8731,6 @@
 /obj/structure/frame/computer,
 /turf/simulated/shuttle/floor/black,
 /area/shuttle/trade/centcom)
-"SM" = (
-/obj/machinery/teleport/station,
-/turf/simulated/shuttle/floor/alienplating,
-/area/unknown/dorm5)
 "SO" = (
 /turf/simulated/shuttle/wall/dark,
 /area/shuttle/syndicate_elite/mothership)
@@ -8780,9 +8855,6 @@
 	icon_state = "dark"
 	},
 /area/syndicate_mothership)
-"Tr" = (
-/turf/simulated/shuttle/wall/alien/hard_corner,
-/area/unknown/dorm1)
 "Tt" = (
 /obj/structure/table/standard,
 /obj/item/surgical/cautery,
@@ -8826,10 +8898,6 @@
 	},
 /turf/space/transit/north,
 /area/space)
-"Tx" = (
-/obj/structure/toilet,
-/turf/simulated/shuttle/floor/alienplating,
-/area/unknown/dorm4)
 "TD" = (
 /obj/structure/window/reinforced/holowindow/disappearing,
 /obj/effect/floor_decal/corner/red/full{
@@ -8901,14 +8969,6 @@
 	icon_state = "steel"
 	},
 /area/syndicate_mothership/trader)
-"TY" = (
-/obj/machinery/teleport/station,
-/turf/simulated/shuttle/floor/alienplating,
-/area/unknown/dorm4)
-"TZ" = (
-/obj/machinery/door/airlock/alien/public,
-/turf/simulated/shuttle/floor/alienplating,
-/area/unknown/dorm2)
 "Ua" = (
 /obj/effect/floor_decal/corner/green/full{
 	dir = 4
@@ -8954,12 +9014,6 @@
 	icon_state = "dark"
 	},
 /area/wizard_station)
-"Up" = (
-/obj/machinery/computer/teleporter{
-	dir = 1
-	},
-/turf/simulated/shuttle/floor/alienplating,
-/area/unknown/dorm5)
 "Uq" = (
 /obj/structure/flora/ausbushes/sparsegrass,
 /turf/simulated/floor/holofloor/grass,
@@ -8983,10 +9037,6 @@
 /obj/structure/filingcabinet/filingcabinet,
 /turf/simulated/shuttle/floor/black,
 /area/shuttle/trade/centcom)
-"UA" = (
-/obj/machinery/recharge_station,
-/turf/simulated/shuttle/floor/alienplating,
-/area/unknown/dorm6)
 "UG" = (
 /obj/effect/floor_decal/corner/red/full{
 	dir = 1
@@ -9170,10 +9220,6 @@
 	icon_state = "asteroid"
 	},
 /area/syndicate_mothership)
-"VO" = (
-/obj/structure/toilet,
-/turf/simulated/shuttle/floor/alienplating,
-/area/unknown/dorm6)
 "VP" = (
 /obj/structure/table/woodentable,
 /turf/unsimulated/floor{
@@ -9418,9 +9464,6 @@
 "Xq" = (
 /turf/simulated/floor/holofloor/tiled/dark,
 /area/holodeck/source_basketball)
-"Xr" = (
-/turf/simulated/shuttle/floor/alienplating,
-/area/unknown/dorm3)
 "Xs" = (
 /obj/structure/table/rack,
 /obj/item/tank/jetpack/carbondioxide,
@@ -9444,10 +9487,6 @@
 /obj/structure/bed/chair/holochair,
 /turf/simulated/floor/holofloor/wood,
 /area/holodeck/source_courtroom)
-"Xy" = (
-/obj/structure/fans,
-/turf/simulated/shuttle/floor/alien,
-/area/unknown/dorm5)
 "Xz" = (
 /obj/structure/table/steel_reinforced,
 /turf/unsimulated/floor{
@@ -9532,9 +9571,6 @@
 /obj/structure/flora/ausbushes/ywflowers,
 /turf/simulated/floor/holofloor/grass,
 /area/holodeck/holodorm/source_garden)
-"Yh" = (
-/turf/simulated/floor/smole/megablocks,
-/area/holodeck/source_smoleworld)
 "Yi" = (
 /obj/effect/step_trigger/thrower{
 	affect_ghosts = 1;
@@ -9620,47 +9656,25 @@
 	},
 /turf/space,
 /area/space)
-"YG" = (
-/obj/machinery/smartfridge/survival_pod,
-/obj/item/storage/mre/menu11,
-/obj/item/storage/mre/menu11,
-/obj/item/storage/mre/menu13,
-/obj/item/storage/mre/menu13,
-/obj/item/storage/mre/menu10,
-/obj/item/storage/mre/menu10,
-/obj/item/storage/mre/menu9,
-/obj/item/storage/mre/menu9,
-/obj/item/storage/mre/random,
-/obj/item/storage/mre/random,
-/obj/item/storage/mre/random,
-/obj/item/storage/mre/random,
-/obj/item/storage/mre/random,
-/obj/item/storage/mre/random,
-/obj/item/storage/mre/random,
-/obj/item/storage/mre/random,
-/obj/item/towel/random,
-/obj/item/towel/random,
-/turf/simulated/shuttle/floor/alien,
-/area/unknown/dorm6)
 "YK" = (
 /turf/simulated/shuttle/wall/dark,
 /area/shuttle/mercenary)
+"YL" = (
+/obj/effect/step_trigger/thrower{
+	affect_ghosts = 1;
+	name = "thrower_throwdownside";
+	nostop = 1;
+	stopper = 0;
+	tiles = 0
+	},
+/turf/space/transit/north,
+/area/space)
 "YN" = (
 /obj/structure/flora/pottedplant{
 	icon_state = "plant-10"
 	},
 /turf/simulated/shuttle/floor/darkred,
 /area/shuttle/mercenary)
-"YR" = (
-/obj/structure/prop/alien/power,
-/turf/simulated/shuttle/floor/alienplating,
-/area/unknown/dorm5)
-"YT" = (
-/obj/structure/prop/alien/computer/hybrid{
-	dir = 8
-	},
-/turf/simulated/shuttle/floor/alien,
-/area/unknown/dorm6)
 "YV" = (
 /obj/machinery/door/airlock/external{
 	frequency = 1331;
@@ -9671,10 +9685,6 @@
 /obj/machinery/atmospherics/pipe/simple/visible,
 /turf/simulated/shuttle/floor/darkred,
 /area/shuttle/mercenary)
-"YX" = (
-/obj/structure/prop/alien/power,
-/turf/simulated/shuttle/floor/alienplating,
-/area/unknown/dorm2)
 "YY" = (
 /obj/structure/window/reinforced{
 	dir = 1
@@ -9730,12 +9740,6 @@
 /obj/item/storage/firstaid/regular,
 /turf/simulated/shuttle/floor/white,
 /area/shuttle/mercenary)
-"Zd" = (
-/obj/structure/bed/chair/comfy/black{
-	dir = 4
-	},
-/turf/simulated/shuttle/floor/alien,
-/area/unknown/dorm1)
 "Ze" = (
 /obj/structure/table/steel_reinforced,
 /obj/item/paper_bin{
@@ -9795,10 +9799,6 @@
 /obj/structure/bed/chair/holochair,
 /turf/simulated/floor/holofloor/wood,
 /area/holodeck/source_courtroom)
-"Zq" = (
-/obj/structure/bed/chair/comfy/black,
-/turf/simulated/shuttle/floor/alien,
-/area/unknown/dorm3)
 "Zt" = (
 /obj/item/radio/intercom{
 	desc = "Talk through this. Evilly";
@@ -11017,7 +11017,7 @@ HM
 HM
 HM
 HM
-uv
+aa
 HM
 HM
 HM
@@ -12961,7 +12961,7 @@ HM
 HM
 HM
 HM
-uv
+aa
 HM
 HM
 HM
@@ -16644,41 +16644,41 @@ zR
 zR
 zR
 zR
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
 zR
 zR
 Tw
@@ -16806,41 +16806,41 @@ zR
 zR
 zR
 zR
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
 zR
 zR
 Tw
@@ -16968,41 +16968,41 @@ zR
 zR
 zR
 zR
-zQ
-zQ
-Tr
-FW
-Tr
-FW
-FW
-FW
-FW
-FW
-FW
-Tr
-FW
-FW
-Tr
-zQ
-zQ
-zQ
-zQ
-zQ
-iu
-vH
-iu
-vH
-vH
-vH
-vH
-vH
-vH
-iu
-vH
-vH
-iu
-zQ
-zQ
+ab
+ab
+dc
+dd
+dc
+dd
+dd
+dd
+dd
+dd
+dd
+dc
+dd
+dd
+dc
+ab
+ab
+ab
+ab
+ab
+ac
+ae
+ac
+ae
+ae
+ae
+ae
+ae
+ae
+ac
+ae
+ae
+ac
+ab
+ab
 zR
 zR
 Tw
@@ -17035,7 +17035,7 @@ OX
 OX
 OX
 OX
-hq
+YL
 Yi
 Yi
 Yi
@@ -17130,41 +17130,41 @@ zR
 zR
 zR
 zR
-zQ
-zQ
-FW
-Rr
-Tr
-QY
-ip
-Ez
-qy
-tD
-tD
-Tr
-Np
-JF
-FW
-zQ
-zQ
-zQ
-zQ
-zQ
-vH
-Ey
-iu
-Gu
-hl
-KD
-uW
-nb
-nb
-iu
-Fk
-ln
-vH
-zQ
-zQ
+ab
+ab
+dd
+fJ
+dc
+fr
+fm
+eP
+eA
+eg
+eg
+dc
+dW
+dp
+dd
+ab
+ab
+ab
+ab
+ab
+ae
+cR
+ac
+cu
+cq
+bW
+bI
+bb
+bb
+ac
+aR
+ap
+ae
+ab
+ab
 zR
 zR
 Tw
@@ -17187,7 +17187,7 @@ Yi
 OX
 OX
 OX
-am
+zl
 Yi
 Yi
 Yi
@@ -17292,41 +17292,41 @@ zR
 zR
 zR
 zR
-zQ
-zQ
-FW
-Hf
-Ai
-Np
-Hf
-ob
-Hf
-Hf
-Np
-Ai
-Np
-at
-FW
-zQ
-zQ
-zQ
-zQ
-zQ
-vH
-yC
-ik
-Fk
-yC
-uq
-yC
-yC
-Fk
-ik
-Fk
-TY
-vH
-zQ
-zQ
+ab
+ab
+dd
+eu
+ea
+dW
+eu
+eQ
+eu
+eu
+dW
+ea
+dW
+dq
+dd
+ab
+ab
+ab
+ab
+ab
+ae
+bs
+aV
+aR
+bs
+bX
+bs
+bs
+aR
+aV
+aR
+ar
+ae
+ab
+ab
 zR
 zR
 Tw
@@ -17454,41 +17454,41 @@ zR
 zR
 zR
 zR
-zQ
-zQ
-FW
-nj
-Tr
-RA
-Hf
-Hf
-Hf
-Hf
-Zd
-Tr
-Np
-yD
-FW
-zQ
-zQ
-zQ
-zQ
-zQ
-vH
-Tx
-iu
-eS
-yC
-yC
-yC
-yC
-oX
-iu
-Fk
-hM
-vH
-zQ
-zQ
+ab
+ab
+dd
+fL
+dc
+fs
+eu
+eu
+eu
+eu
+eh
+dc
+dW
+ds
+dd
+ab
+ab
+ab
+ab
+ab
+ae
+cS
+ac
+cz
+bs
+bs
+bs
+bs
+be
+ac
+aR
+as
+ae
+ab
+ab
 zR
 zR
 Tw
@@ -17616,41 +17616,41 @@ zR
 zR
 zR
 zR
-zQ
-zQ
-FW
-tN
-FW
-my
-Np
-Ry
-hZ
-ML
-id
-FW
-Np
-sl
-FW
-zQ
-zQ
-zQ
-zQ
-zQ
-vH
-EG
-vH
-fF
-Fk
-af
-As
-kj
-hV
-vH
-Fk
-wn
-vH
-zQ
-zQ
+ab
+ab
+dd
+fM
+dd
+ft
+dW
+eR
+eC
+ev
+ei
+dd
+dW
+dx
+dd
+ab
+ab
+ab
+ab
+ab
+ae
+cU
+ae
+cC
+aR
+bZ
+bK
+bv
+bh
+ae
+aR
+at
+ae
+ab
+ab
 zR
 zR
 Tw
@@ -17778,41 +17778,41 @@ zR
 zR
 zR
 zR
-zQ
-zQ
-Tr
-FW
-Tr
-FW
-FW
-FW
-FW
-FW
-FW
-Tr
-FW
-FW
-Tr
-zQ
-zQ
-zQ
-zQ
-zQ
-iu
-vH
-iu
-vH
-vH
-vH
-vH
-vH
-vH
-iu
-vH
-vH
-iu
-zQ
-zQ
+ab
+ab
+dc
+dd
+dc
+dd
+dd
+dd
+dd
+dd
+dd
+dc
+dd
+dd
+dc
+ab
+ab
+ab
+ab
+ab
+ac
+ae
+ac
+ae
+ae
+ae
+ae
+ae
+ae
+ac
+ae
+ae
+ac
+ab
+ab
 zR
 zR
 Tw
@@ -17823,7 +17823,7 @@ Qf
 Qf
 Qf
 Yi
-am
+zl
 Qf
 Qf
 Qf
@@ -17940,41 +17940,41 @@ zR
 zR
 zR
 zR
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
 zR
 zR
 Tw
@@ -18102,41 +18102,41 @@ zR
 zR
 zR
 zR
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
 zR
 zR
 Tw
@@ -18264,41 +18264,41 @@ zR
 zR
 zR
 zR
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
 zR
 zR
 Tw
@@ -18426,41 +18426,41 @@ zR
 zR
 zR
 zR
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
 zR
 zR
 Tw
@@ -18588,41 +18588,41 @@ zR
 zR
 zR
 zR
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
 zR
 zR
 Tw
@@ -18750,41 +18750,41 @@ zR
 zR
 zR
 zR
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
 zR
 zR
 Tw
@@ -18912,41 +18912,41 @@ zR
 zR
 zR
 zR
-zQ
-zQ
-Ce
-mo
-Ce
-mo
-mo
-mo
-mo
-mo
-mo
-Ce
-mo
-mo
-Ce
-zQ
-zQ
-zQ
-zQ
-zQ
-gr
-GP
-gr
-GP
-GP
-GP
-GP
-GP
-GP
-gr
-GP
-GP
-gr
-zQ
-zQ
+ab
+ab
+dh
+di
+dh
+di
+di
+di
+di
+di
+di
+dh
+di
+di
+dh
+ab
+ab
+ab
+ab
+ab
+af
+ak
+af
+ak
+ak
+ak
+ak
+ak
+ak
+af
+ak
+ak
+af
+ab
+ab
 zR
 zR
 Tw
@@ -19074,41 +19074,41 @@ zR
 zR
 zR
 zR
-zQ
-zQ
-mo
-rL
-Ce
-pc
-OO
-Ks
-DF
-zX
-zX
-Ce
-ug
-mb
-mo
-zQ
-zQ
-zQ
-zQ
-zQ
-GP
-DV
-gr
-ev
-hF
-ld
-GS
-Fy
-Fy
-gr
-Sa
-aP
-GP
-zQ
-zQ
+ab
+ab
+di
+fN
+dh
+fv
+fo
+eS
+eE
+ek
+ek
+dh
+dX
+dz
+di
+ab
+ab
+ab
+ab
+ab
+ak
+cV
+af
+cD
+cs
+cb
+bL
+bi
+bi
+af
+aS
+au
+ak
+ab
+ab
 zR
 zR
 Tw
@@ -19236,41 +19236,41 @@ zR
 zR
 zR
 zR
-zQ
-zQ
-mo
-IC
-TZ
-ug
-IC
-mu
-IC
-IC
-ug
-TZ
-ug
-Jc
-mo
-zQ
-zQ
-zQ
-zQ
-zQ
-GP
-uk
-Dq
-Sa
-uk
-QJ
-uk
-uk
-Sa
-Dq
-Sa
-SM
-GP
-zQ
-zQ
+ab
+ab
+di
+ew
+ee
+dX
+ew
+eT
+ew
+ew
+dX
+ee
+dX
+dA
+di
+ab
+ab
+ab
+ab
+ab
+ak
+bw
+zN
+aS
+bw
+ce
+bw
+bw
+aS
+zN
+aS
+az
+ak
+ab
+ab
 zR
 zR
 Tw
@@ -19398,41 +19398,41 @@ zR
 zR
 zR
 zR
-zQ
-zQ
-mo
-FS
-Ce
-Nt
-IC
-IC
-IC
-IC
-lt
-Ce
-ug
-eh
-mo
-zQ
-zQ
-zQ
-zQ
-zQ
-GP
-up
-gr
-Xy
-uk
-uk
-uk
-uk
-Ab
-gr
-Sa
-Up
-GP
-zQ
-zQ
+ab
+ab
+di
+fO
+dh
+fw
+ew
+ew
+ew
+ew
+el
+dh
+dX
+dC
+di
+ab
+ab
+ab
+ab
+ab
+ak
+cW
+af
+cH
+bw
+bw
+bw
+bw
+bj
+af
+aS
+aC
+ak
+ab
+ab
 zR
 zR
 Tw
@@ -19453,7 +19453,7 @@ Qf
 Qf
 Yi
 Qf
-eG
+Os
 Qf
 Qf
 Qf
@@ -19560,41 +19560,41 @@ zR
 zR
 zR
 zR
-zQ
-zQ
-mo
-Pz
-mo
-GJ
-ug
-dA
-DA
-oz
-Fg
-mo
-ug
-YX
-mo
-zQ
-zQ
-zQ
-zQ
-zQ
-GP
-eL
-GP
-so
-Sa
-sw
-MR
-SC
-qt
-GP
-Sa
-YR
-GP
-zQ
-zQ
+ab
+ab
+di
+fP
+di
+fC
+dX
+eX
+eI
+ex
+em
+di
+dX
+dF
+di
+ab
+ab
+ab
+ab
+ab
+ak
+cX
+ak
+cI
+aS
+cg
+bM
+bz
+bm
+ak
+aS
+aE
+ak
+ab
+ab
 zR
 zR
 Tw
@@ -19722,41 +19722,41 @@ zR
 zR
 zR
 zR
-zQ
-zQ
-Ce
-mo
-Ce
-mo
-mo
-mo
-mo
-mo
-mo
-Ce
-mo
-mo
-Ce
-zQ
-zQ
-zQ
-zQ
-zQ
-gr
-GP
-gr
-GP
-GP
-GP
-GP
-GP
-GP
-gr
-GP
-GP
-gr
-zQ
-zQ
+ab
+ab
+dh
+di
+dh
+di
+di
+di
+di
+di
+di
+dh
+di
+di
+dh
+ab
+ab
+ab
+ab
+ab
+af
+ak
+af
+ak
+ak
+ak
+ak
+ak
+ak
+af
+ak
+ak
+af
+ab
+ab
 zR
 zR
 Tw
@@ -19884,41 +19884,41 @@ zR
 zR
 zR
 zR
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
 zR
 zR
 Tw
@@ -19951,7 +19951,7 @@ OX
 OX
 OX
 OX
-hq
+YL
 Yi
 Yi
 Yi
@@ -20046,41 +20046,41 @@ zR
 zR
 zR
 zR
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
 zR
 zR
 Tw
@@ -20208,41 +20208,41 @@ zR
 zR
 zR
 zR
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
 zR
 zR
 Tw
@@ -20370,41 +20370,41 @@ zR
 zR
 zR
 zR
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
 zR
 zR
 Tw
@@ -20532,41 +20532,41 @@ zR
 zR
 zR
 zR
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
 zR
 zR
 Tw
@@ -20694,41 +20694,41 @@ zR
 zR
 zR
 zR
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
 zR
 zR
 zR
@@ -20856,41 +20856,41 @@ zR
 zR
 zR
 zR
-zQ
-zQ
-kg
-jR
-kg
-jR
-jR
-jR
-jR
-jR
-jR
-kg
-jR
-jR
-kg
-zQ
-zQ
-zQ
-zQ
-zQ
-Gp
-bz
-Gp
-bz
-bz
-bz
-bz
-bz
-bz
-Gp
-bz
-bz
-Gp
-zQ
-zQ
+ab
+ab
+dj
+do
+dj
+do
+do
+do
+do
+do
+do
+dj
+do
+do
+dj
+ab
+ab
+ab
+ab
+ab
+al
+an
+al
+an
+an
+an
+an
+an
+an
+al
+an
+an
+al
+ab
+ab
 zR
 Tw
 Tw
@@ -21018,41 +21018,41 @@ zR
 zR
 zR
 zR
-zQ
-zQ
-jR
-Od
-kg
-Pg
-Qh
-PJ
-rr
-QH
-QH
-kg
-xB
-Ja
-jR
-zQ
-zQ
-zQ
-zQ
-zQ
-bz
-UA
-Gp
-gm
-wP
-QR
-YT
-br
-br
-Gp
-CS
-uz
-bz
-zQ
-zQ
+ab
+ab
+do
+fR
+dj
+fE
+fp
+eZ
+eL
+en
+en
+dj
+dZ
+dG
+do
+ab
+ab
+ab
+ab
+ab
+an
+cY
+al
+cJ
+ct
+ci
+bN
+bn
+bn
+al
+aT
+aH
+an
+ab
+ab
 zR
 Tw
 Qf
@@ -21180,41 +21180,41 @@ zR
 zR
 zR
 zR
-zQ
-zQ
-jR
-Xr
-wq
-xB
-Xr
-zn
-Xr
-Xr
-xB
-wq
-xB
-gq
-jR
-zQ
-zQ
-zQ
-zQ
-zQ
-bz
-FR
-sf
-CS
-FR
-pB
-FR
-FR
-CS
-sf
-CS
-EX
-bz
-zQ
-zQ
+ab
+ab
+do
+ey
+ef
+dZ
+ey
+fb
+ey
+ey
+dZ
+ef
+dZ
+dL
+do
+ab
+ab
+ab
+ab
+ab
+an
+bD
+aY
+aT
+bD
+cl
+bD
+bD
+aT
+aY
+aT
+aI
+an
+ab
+ab
 zR
 Tw
 Qf
@@ -21342,41 +21342,41 @@ zR
 zR
 zR
 zR
-zQ
-zQ
-jR
-Rd
-kg
-Cv
-Xr
-Xr
-Xr
-Xr
-Fh
-kg
-xB
-NF
-jR
-zQ
-zQ
-zQ
-zQ
-zQ
-bz
-VO
-Gp
-Hk
-FR
-FR
-FR
-FR
-FF
-Gp
-CS
-uT
-bz
-zQ
-zQ
+ab
+ab
+do
+fS
+dj
+fF
+ey
+ey
+ey
+ey
+ep
+dj
+dZ
+dQ
+do
+ab
+ab
+ab
+ab
+ab
+an
+cZ
+al
+cK
+bD
+bD
+bD
+bD
+bq
+al
+aT
+aM
+an
+ab
+ab
 zR
 Tw
 Qf
@@ -21504,41 +21504,41 @@ zR
 zR
 zR
 zR
-zQ
-zQ
-jR
-pE
-jR
-Pe
-xB
-SB
-ku
-Zq
-lk
-jR
-xB
-kX
-jR
-zQ
-zQ
-zQ
-zQ
-zQ
-bz
-zy
-bz
-YG
-CS
-lR
-gU
-jz
-tv
-bz
-CS
+ab
+ab
+do
+fT
+do
 fH
-bz
-zQ
-zQ
+dZ
+ff
+eO
+ez
+et
+do
+dZ
+dU
+do
+ab
+ab
+ab
+ab
+ab
+an
+db
+an
+cM
+aT
+cp
+bU
+bG
+br
+an
+aT
+aP
+an
+ab
+ab
 zR
 Tw
 Qf
@@ -21593,16 +21593,16 @@ JT
 Uj
 MC
 Bf
-hu
-hu
-hu
-hu
-hu
-hu
-hu
-hu
-hu
-hu
+fW
+fW
+fW
+fW
+fW
+fW
+fW
+fW
+fW
+fW
 DT
 zR
 zR
@@ -21666,41 +21666,41 @@ zR
 zR
 zR
 zR
-zQ
-zQ
-kg
-jR
-kg
-jR
-jR
-jR
-jR
-jR
-jR
-kg
-jR
-jR
-kg
-zQ
-zQ
-zQ
-zQ
-zQ
-Gp
-bz
-Gp
-bz
-bz
-bz
-bz
-bz
-bz
-Gp
-bz
-bz
-Gp
-zQ
-zQ
+ab
+ab
+dj
+do
+dj
+do
+do
+do
+do
+do
+do
+dj
+do
+do
+dj
+ab
+ab
+ab
+ab
+ab
+al
+an
+al
+an
+an
+an
+an
+an
+an
+al
+an
+an
+al
+ab
+ab
 zR
 Tw
 Qf
@@ -21755,16 +21755,16 @@ Bd
 Ta
 sS
 Bf
-hu
-hu
-hu
-hu
-hu
-hu
-hu
-hu
-hu
-hu
+fW
+fW
+fW
+fW
+fW
+fW
+fW
+fW
+fW
+fW
 DT
 zR
 zR
@@ -21828,41 +21828,41 @@ zR
 zR
 zR
 zR
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
 zR
 Tw
 Qf
@@ -21917,16 +21917,16 @@ bQ
 hW
 cG
 Bf
-hu
-hu
-Yh
-Yh
-Yh
-Yh
-Yh
-Yh
-hu
-hu
+fW
+fW
+fX
+fX
+fX
+fX
+fX
+fX
+fW
+fW
 DT
 zR
 zR
@@ -21990,41 +21990,41 @@ zR
 zR
 zR
 zR
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
-zQ
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
+ab
 zR
 Tw
 Qf
@@ -22079,16 +22079,16 @@ Bd
 dY
 LN
 Bf
-hu
-hu
-Yh
-Yh
-Yh
-Yh
-Yh
-Yh
-hu
-hu
+fW
+fW
+fX
+fX
+fX
+fX
+fX
+fX
+fW
+fW
 DT
 zR
 zR
@@ -22241,16 +22241,16 @@ bQ
 Rf
 Wz
 Bf
-hu
-hu
-Yh
-Yh
-Yh
-Yh
-Yh
-Yh
-hu
-hu
+fW
+fW
+fX
+fX
+fX
+fX
+fX
+fX
+fW
+fW
 DT
 zR
 zR
@@ -22403,16 +22403,16 @@ Bd
 bf
 QO
 Bf
-hu
-hu
-Yh
-Yh
-Yh
-Yh
-Yh
-Yh
-hu
-hu
+fW
+fW
+fX
+fX
+fX
+fX
+fX
+fX
+fW
+fW
 DT
 zR
 zR
@@ -22565,16 +22565,16 @@ bQ
 Je
 cy
 Bf
-hu
-hu
-Yh
-Yh
-Yh
-Yh
-Yh
-Yh
-hu
-hu
+fW
+fW
+fX
+fX
+fX
+fX
+fX
+fX
+fW
+fW
 DT
 zR
 zR
@@ -22727,16 +22727,16 @@ Bd
 tc
 Hy
 Bf
-hu
-hu
-Yh
-Yh
-Yh
-Yh
-Yh
-Yh
-hu
-hu
+fW
+fW
+fX
+fX
+fX
+fX
+fX
+fX
+fW
+fW
 DT
 zR
 zR
@@ -22889,16 +22889,16 @@ bQ
 rp
 bk
 Bf
-hu
-hu
-hu
-hu
-hu
-hu
-hu
-hu
-hu
-hu
+fW
+fW
+fW
+fW
+fW
+fW
+fW
+fW
+fW
+fW
 DT
 zR
 zR
@@ -23051,16 +23051,16 @@ MC
 MC
 MC
 Bf
-hu
-hu
-hu
-hu
-hu
-hu
-hu
-hu
-hu
-hu
+fW
+fW
+fW
+fW
+fW
+fW
+fW
+fW
+fW
+fW
 DT
 zR
 zR
@@ -24371,7 +24371,7 @@ SU
 SU
 Vh
 zR
-ab
+fV
 SO
 SO
 SO
@@ -24399,7 +24399,7 @@ lh
 ro
 LG
 jt
-aa
+fU
 JL
 ro
 lh
@@ -24533,7 +24533,7 @@ oj
 oj
 DT
 zR
-ab
+fV
 Wg
 Fr
 Go
@@ -24695,7 +24695,7 @@ gM
 si
 DT
 zR
-ab
+fV
 Zj
 Fr
 Go
@@ -24857,7 +24857,7 @@ vs
 Hi
 DT
 zR
-ab
+fV
 oD
 Fr
 Go
@@ -25019,7 +25019,7 @@ vs
 Hi
 DT
 zR
-ab
+fV
 SO
 SO
 SO
@@ -25116,7 +25116,7 @@ Qf
 OX
 Qf
 Qf
-cE
+Jq
 Qf
 Qf
 Qf
@@ -25205,8 +25205,8 @@ LG
 LG
 LG
 jt
-aa
-aa
+fU
+fU
 JL
 yB
 ax
@@ -25538,7 +25538,7 @@ Rg
 yB
 yB
 Nd
-aa
+fU
 JL
 yB
 yB
@@ -27247,7 +27247,7 @@ Jy
 Jy
 Jy
 Jy
-je
+uf
 Jy
 "}
 (108,1,1) = {"
@@ -28368,13 +28368,13 @@ UL
 UL
 UL
 UL
-Nn
-Nn
-Nn
-Nn
-Nn
-Nn
-Nn
+je
+je
+je
+je
+je
+je
+je
 UL
 UL
 UL
@@ -28530,13 +28530,13 @@ UL
 UL
 UL
 UL
-Nn
+je
 UL
 UL
 UL
 UL
 UL
-Nn
+je
 UL
 UL
 UL
@@ -28692,13 +28692,13 @@ UL
 UL
 UL
 UL
-Nn
+je
 UL
 UL
 UL
 UL
 UL
-Nn
+je
 UL
 UL
 UL
@@ -28854,13 +28854,13 @@ UL
 UL
 UL
 UL
-Nn
+je
 UL
 UL
 UL
 UL
 UL
-Nn
+je
 UL
 UL
 UL
@@ -29016,13 +29016,13 @@ UL
 UL
 UL
 UL
-Nn
+je
 UL
 UL
 UL
 UL
 UL
-Nn
+je
 UL
 UL
 UL
@@ -29178,13 +29178,13 @@ UL
 UL
 UL
 UL
-Nn
+je
 UL
 UL
 UL
 UL
 UL
-Nn
+je
 UL
 UL
 UL
@@ -29340,13 +29340,13 @@ UL
 UL
 UL
 UL
-Nn
+je
 UL
 UL
 UL
 UL
 UL
-Nn
+je
 UL
 UL
 UL
@@ -29502,13 +29502,13 @@ UL
 UL
 UL
 UL
-Nn
+je
 UL
 UL
 UL
 UL
 UL
-Nn
+je
 UL
 UL
 UL
@@ -29664,13 +29664,13 @@ UL
 UL
 UL
 UL
-Nn
+je
 UL
 UL
 UL
 UL
 UL
-Nn
+je
 UL
 UL
 UL
@@ -29826,13 +29826,13 @@ UL
 UL
 UL
 UL
-Nn
+je
 UL
 UL
 UL
 UL
 UL
-Nn
+je
 UL
 UL
 UL
@@ -29988,13 +29988,13 @@ UL
 UL
 UL
 UL
-Nn
-Nn
+je
+je
 UL
-fz
+Fh
 UL
-Nn
-Nn
+je
+je
 UL
 UL
 UL
@@ -30151,11 +30151,11 @@ UL
 UL
 UL
 UL
-Nn
-Nn
-Nn
-Nn
-Nn
+je
+je
+je
+je
+je
 UL
 UL
 UL

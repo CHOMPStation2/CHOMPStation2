@@ -10,7 +10,6 @@
 	icon_state ="bookParticleAccelerator"
 	item_state = "book15"
 	author = "Engineering Encyclopedia"		 // Who wrote the thing, can be changed by pen or PC. It is not automatically assigned
-	title = "Particle Accelerator User's Guide"
 	dat = {"<html>
 				<head>
 				<style>
@@ -55,7 +54,6 @@
 	icon_state = "bookSupermatter"
 	item_state = "book15"
 	author = "Central Engineering Division"
-	title = "Supermatter Engine Operating Manual"
 	//CHOMPEdit Start - Updated Supermatter Engine Manual
 	dat = {"<html>
 				<head>
@@ -139,7 +137,6 @@
 	icon_state ="bookTesla"
 	item_state = "book15"
 	author = "Engineering Encyclopedia"
-	title = "Tesla Engine User's Guide"
 	dat = {"<html>
 				<head>
 				<style>
@@ -210,7 +207,6 @@
 	icon_state = "bookRusty" 				// Chompedit : Changed this to a new unique R-UST manual icon rather than just re-using the Supermatter book cover sprite
 	item_state = "book15"
 	author = "Central Engineering Division"
-	title = "R-UST Operating Manual"
 	//R-UST guide Re-Writen by Gozulio to reflect how the R-UST actually operates. (CHOMPedit, re-written again :3 By Foxglove)
 	dat = {"<html>
 				<head>
@@ -293,7 +289,6 @@
 	icon_state ="bookEngineeringSingularitySafety"
 	item_state = "book15"
 	author = "Engineering Encyclopedia"		 // Who wrote the thing, can be changed by pen or PC. It is not automatically assigned
-	title = "Singularity Safety in Special Circumstances"
 
 	dat = {"<html>
 				<head>
@@ -346,7 +341,6 @@
 	icon_state ="bookHydroponicsPodPeople"
 	item_state = "book5"
 	author = "Farmer John"
-	title = "The Diona Harvest - From Seed to Market"
 
 	dat = {"<html>
 				<head>
@@ -381,11 +375,10 @@
 
 
 /obj/item/book/manual/medical_cloning
-	name = "Cloning Techniques of the 26th Century"
+	name = "Cloning Techniques of the 26th Century" // CHOMPEdit
 	icon_state ="bookCloning"
 	item_state = "book9"
 	author = "Medical Journal, volume 3"		 // Who wrote the thing, can be changed by pen or PC. It is not automatically assigned
-	title = "Cloning Techniques of the 26th Century"
 
 	dat = {"<html>
 				<head>
@@ -479,7 +472,6 @@
 	icon_state ="book"
 	item_state = "book"
 	author = "Randall Varn, Einstein Engines Senior Mechanic"		 // Who wrote the thing, can be changed by pen or PC. It is not automatically assigned
-	title = "APLU \"Ripley\" Construction and Operation Manual"
 
 	dat = {"<html>
 				<head>
@@ -557,7 +549,6 @@
 	icon_state = "rdbook"
 	item_state = "book7"
 	author = "Dr. L. Ight"
-	title = "Research and Development 101"
 
 	dat = {"<html>
 				<head>
@@ -626,7 +617,6 @@
 	icon_state = "borgbook"
 	item_state = "book1"
 	author = "XISC"
-	title = JOB_CYBORG + "s for Dummies"
 
 	dat = {"<html>
 				<head>
@@ -831,7 +821,6 @@
 	icon_state = "cooked_book"
 	item_state = "book16"
 	author = "Victoria Ponsonby"
-	title = JOB_CHEF + " Recipes"
 
 	dat = {"<html>
 				<head>
@@ -895,7 +884,6 @@
 	icon_state = "barbook"
 	item_state = "book14"
 	author = "Sir John Rose"
-	title = "Barman Recipes"
 
 	dat = {"<html>
 				<head>
@@ -951,7 +939,6 @@
 	icon_state ="bookDetective"
 	item_state = "book8"
 	author = "The Company"
-	title = "The Film Noir: Proper Procedures for Investigations"
 
 	dat = {"<html>
 				<head>
@@ -995,7 +982,6 @@
 	icon_state ="bookNuclear"
 	item_state = "book8"
 	author = "Stealth Assault Enterprises"
-	title = "Fission Mailed: Nuclear Sabotage 101"
 
 	dat = {"<html>
 				<head>
@@ -1047,7 +1033,6 @@
 	icon_state = "pipingbook"
 	item_state = "book3"
 	author = "Maria Crash, Senior Atmospherics Technician"
-	title = "Pipes and You: Getting To Know Your Scary Tools"
 	dat = {"<html>
 				<head>
 				<style>
@@ -1156,7 +1141,6 @@
 	icon_state = "evabook"
 	item_state = "book14"
 	author = "Maria Crash, Senior Atmospherics Technician"
-	title = "EVA Gear and You: Not Spending All Day Inside, 2nd Edition"
 	dat = {"<html>
 				<head>
 				<style>
@@ -1282,7 +1266,6 @@
 	icon_state = "bookvirology"
 	item_state = "book5"
 	author = "James Simpson, Chief " + JOB_ALT_VIROLOGIST
-	title = "Sneezes and Coughs: A Guide To Virology, 1st Edition"
 	dat = {"<html>
 				<head>
 				<style>
@@ -1728,7 +1711,6 @@
 	icon_state ="bookrefinery"
 	item_state = "book15"
 	author = "Engineering Encyclopedia"
-	title = "Chemical Refinery Basic Operations"
 
 	dat = {"<html>
 				<head>

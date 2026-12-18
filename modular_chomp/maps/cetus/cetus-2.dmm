@@ -48837,7 +48837,7 @@
 /area/quartermaster/disposal_sort)
 "pWS" = (
 /obj/structure/disposalpipe/segment,
-/obj/machinery/librarycomp,
+/obj/machinery/librarycomp/checkin_out,
 /obj/structure/table/hardwoodtable,
 /obj/item/radio/intercom{
 	dir = 4;
