@@ -1,0 +1,860 @@
+//MAP CONVERTED BY dmm2tgm.py THIS HEADER COMMENT PREVENTS RECONVERSION, DO NOT REMOVE
+"a" = (
+/turf/simulated/wall,
+/area/lighting_test)
+"b" = (
+/turf/space,
+/area/space)
+"c" = (
+/obj/item/flashlight/glowstick/blue,
+/obj/structure/table/standard,
+/turf/simulated/floor/tiled,
+/area/lighting_test/hall)
+"d" = (
+/obj/machinery/door/airlock,
+/turf/simulated/floor/tiled,
+/area/lighting_test/hall)
+"e" = (
+/obj/item/flashlight,
+/obj/structure/table/standard,
+/turf/simulated/floor/tiled,
+/area/lighting_test/hall)
+"f" = (
+/obj/item/flashlight/lamp{
+	light_color = "#20FF20"
+	},
+/turf/simulated/floor/tiled,
+/area/lighting_test/color_room)
+"g" = (
+/obj/effect/landmark{
+	name = "JoinLate"
+	},
+/turf/simulated/floor/tiled,
+/area/lighting_test/hall)
+"h" = (
+/obj/machinery/light{
+	dir = 1
+	},
+/turf/simulated/floor/tiled,
+/area/lighting_test/hall)
+"i" = (
+/obj/effect/landmark{
+	name = "Observer-Start"
+	},
+/turf/simulated/floor/tiled,
+/area/lighting_test/hall)
+"j" = (
+/obj/effect/landmark{
+	name = "start"
+	},
+/turf/simulated/floor/tiled,
+/area/lighting_test/hall)
+"k" = (
+/obj/item/flashlight/glowstick/red,
+/obj/structure/table/standard,
+/turf/simulated/floor/tiled,
+/area/lighting_test/hall)
+"l" = (
+/obj/machinery/light_switch,
+/turf/simulated/floor/tiled,
+/area/lighting_test/switch_room)
+"m" = (
+/obj/effect/fake_sun/lighting_test,
+/turf/simulated/floor/outdoors/grass,
+/area/lighting_test/yard)
+"n" = (
+/obj/item/flashlight/lamp{
+	light_color = "#FFFFFF"
+	},
+/turf/simulated/floor/tiled,
+/area/lighting_test/yard)
+"o" = (
+/obj/item/flashlight/lamp{
+	light_color = "#2040FF"
+	},
+/turf/simulated/floor/tiled,
+/area/lighting_test/color_room)
+"p" = (
+/turf/simulated/floor/tiled,
+/area/lighting_test/color_room)
+"q" = (
+/turf/simulated/floor/tiled,
+/area/lighting_test/dark)
+"r" = (
+/turf/simulated/floor/outdoors/grass,
+/area/lighting_test/yard)
+"s" = (
+/turf/simulated/floor/tiled,
+/area/lighting_test/hall)
+"t" = (
+/turf/simulated/floor/tiled,
+/area/lighting_test/yard)
+"u" = (
+/obj/machinery/light{
+	dir = 1
+	},
+/turf/simulated/floor/tiled,
+/area/lighting_test/switch_room)
+"v" = (
+/obj/item/flashlight/lamp{
+	light_color = "#FF2020"
+	},
+/turf/simulated/floor/tiled,
+/area/lighting_test/color_room)
+"w" = (
+/turf/simulated/floor/tiled,
+/area/lighting_test/switch_room)
+"x" = (
+/obj/item/flashlight/lamp{
+	light_color = "#FFFFFF"
+	},
+/turf/simulated/floor/tiled,
+/area/lighting_test/color_room)
+"y" = (
+/obj/item/flashlight/lamp{
+	light_color = "#FFD020"
+	},
+/turf/simulated/floor/tiled,
+/area/lighting_test/color_room)
+
+(1,1,1) = {"
+b
+b
+b
+b
+b
+b
+b
+b
+b
+b
+b
+b
+b
+b
+b
+b
+b
+"}
+(2,1,1) = {"
+b
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+b
+"}
+(3,1,1) = {"
+b
+a
+r
+r
+r
+r
+r
+r
+r
+a
+s
+s
+s
+s
+s
+a
+b
+"}
+(4,1,1) = {"
+b
+a
+r
+r
+r
+r
+t
+t
+t
+a
+s
+s
+s
+s
+s
+a
+b
+"}
+(5,1,1) = {"
+b
+a
+r
+r
+r
+r
+t
+t
+t
+a
+h
+s
+s
+g
+s
+a
+b
+"}
+(6,1,1) = {"
+b
+a
+r
+r
+r
+r
+t
+n
+t
+a
+s
+s
+s
+s
+s
+a
+b
+"}
+(7,1,1) = {"
+b
+a
+r
+r
+r
+r
+t
+t
+t
+a
+s
+s
+s
+i
+s
+a
+b
+"}
+(8,1,1) = {"
+b
+a
+r
+r
+r
+r
+t
+t
+t
+s
+s
+s
+s
+s
+s
+a
+b
+"}
+(9,1,1) = {"
+b
+a
+r
+r
+r
+r
+r
+r
+r
+a
+s
+s
+s
+j
+s
+a
+b
+"}
+(10,1,1) = {"
+b
+a
+r
+r
+r
+r
+r
+r
+r
+a
+s
+s
+s
+s
+s
+a
+b
+"}
+(11,1,1) = {"
+b
+a
+r
+m
+r
+r
+r
+r
+r
+a
+h
+s
+s
+s
+s
+a
+b
+"}
+(12,1,1) = {"
+b
+a
+r
+r
+r
+r
+r
+r
+r
+a
+s
+s
+s
+s
+s
+a
+b
+"}
+(13,1,1) = {"
+b
+a
+r
+r
+r
+r
+r
+r
+r
+a
+s
+s
+s
+e
+s
+a
+b
+"}
+(14,1,1) = {"
+b
+a
+a
+a
+a
+a
+a
+a
+a
+a
+s
+s
+s
+k
+s
+a
+b
+"}
+(15,1,1) = {"
+b
+a
+q
+q
+q
+q
+q
+q
+q
+a
+s
+s
+s
+c
+s
+a
+b
+"}
+(16,1,1) = {"
+b
+a
+q
+q
+q
+q
+q
+q
+q
+a
+s
+s
+s
+s
+s
+a
+b
+"}
+(17,1,1) = {"
+b
+a
+q
+q
+q
+q
+q
+q
+q
+a
+h
+s
+s
+s
+s
+a
+b
+"}
+(18,1,1) = {"
+b
+a
+q
+q
+q
+q
+q
+q
+q
+d
+s
+s
+s
+s
+s
+a
+b
+"}
+(19,1,1) = {"
+b
+a
+q
+q
+q
+q
+q
+q
+q
+a
+s
+s
+s
+s
+s
+a
+b
+"}
+(20,1,1) = {"
+b
+a
+q
+q
+q
+q
+q
+q
+q
+a
+s
+s
+s
+s
+s
+a
+b
+"}
+(21,1,1) = {"
+b
+a
+q
+q
+q
+q
+q
+q
+q
+a
+s
+s
+s
+s
+s
+a
+b
+"}
+(22,1,1) = {"
+b
+a
+a
+a
+a
+a
+a
+a
+a
+a
+s
+s
+s
+s
+s
+a
+b
+"}
+(23,1,1) = {"
+b
+a
+w
+w
+w
+w
+w
+w
+w
+a
+h
+s
+s
+s
+s
+a
+b
+"}
+(24,1,1) = {"
+b
+a
+u
+w
+w
+w
+w
+w
+w
+a
+s
+s
+s
+s
+s
+a
+b
+"}
+(25,1,1) = {"
+b
+a
+w
+w
+w
+w
+w
+w
+l
+a
+s
+s
+s
+s
+s
+a
+b
+"}
+(26,1,1) = {"
+b
+a
+u
+w
+w
+w
+w
+w
+w
+s
+s
+s
+s
+s
+s
+a
+b
+"}
+(27,1,1) = {"
+b
+a
+w
+w
+w
+w
+w
+w
+w
+a
+s
+s
+s
+s
+s
+a
+b
+"}
+(28,1,1) = {"
+b
+a
+u
+w
+w
+w
+w
+w
+w
+a
+s
+s
+s
+s
+s
+a
+b
+"}
+(29,1,1) = {"
+b
+a
+w
+w
+w
+w
+w
+w
+w
+a
+h
+s
+s
+s
+s
+a
+b
+"}
+(30,1,1) = {"
+b
+a
+a
+a
+a
+a
+a
+a
+a
+a
+s
+s
+s
+s
+s
+a
+b
+"}
+(31,1,1) = {"
+b
+a
+v
+p
+p
+p
+p
+p
+f
+a
+s
+s
+s
+s
+s
+a
+b
+"}
+(32,1,1) = {"
+b
+a
+p
+p
+p
+p
+p
+p
+p
+a
+s
+s
+s
+s
+s
+a
+b
+"}
+(33,1,1) = {"
+b
+a
+p
+p
+p
+p
+p
+p
+p
+a
+s
+s
+s
+s
+s
+a
+b
+"}
+(34,1,1) = {"
+b
+a
+p
+p
+p
+x
+p
+p
+p
+s
+s
+s
+s
+s
+s
+a
+b
+"}
+(35,1,1) = {"
+b
+a
+p
+p
+p
+p
+p
+p
+p
+a
+h
+s
+s
+s
+s
+a
+b
+"}
+(36,1,1) = {"
+b
+a
+p
+p
+p
+p
+p
+p
+p
+a
+s
+s
+s
+s
+s
+a
+b
+"}
+(37,1,1) = {"
+b
+a
+o
+p
+p
+p
+p
+p
+y
+a
+s
+s
+s
+s
+s
+a
+b
+"}
+(38,1,1) = {"
+b
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+b
+"}
+(39,1,1) = {"
+b
+b
+b
+b
+b
+b
+b
+b
+b
+b
+b
+b
+b
+b
+b
+b
+b
+"}
