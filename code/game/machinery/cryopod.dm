@@ -548,11 +548,12 @@
 		if(istype(to_despawn, /mob/living/dominated_brain))
 			depart_announce = FALSE
 
-<<<<<<< HEAD
-		if(src.quiet) // CHOMPEdit - No announcement.
-=======
+		// CHOMPAdd Start - No annoumcement
+		if(src.quiet)
+			depart_announce = FALSE
+		// CHOMPAdd End
+
 		if(to_despawn.absorbed)
->>>>>>> 58f1fde5b1 (Make it so absorbed peeps don't get announced on the radio when departing (#19958))
 			depart_announce = FALSE
 
 		if(depart_announce)
