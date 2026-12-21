@@ -1,3 +1,432 @@
+//Outdoors Area
+
+/area/borealis2
+	icon = 'icons/turf/areas_vr.dmi'
+/area/borealis2/outdoors
+	name = "Outside - Surface"
+	icon_state = "outside1"
+	sound_env = SOUND_ENVIRONMENT_MOUNTAINS
+	outdoors = OUTDOORS_YES
+
+/area/borealis2/outdoors/exterior
+	name = "wilderness"
+	icon_state = "outside1unex"
+	flags = AREA_FLAG_IS_NOT_PERSISTENT
+
+/area/borealis2/outdoors/exterior/upper
+	name = "wilderness"
+	icon_state = "outside2unex"
+
+//Outdoors Area - Wilderness
+/area/borealis2/outdoors/exterior/traderpad
+	name = "\improper Cryogaia Commerce Pad"
+	icon_state = "landingpad"
+
+/area/borealis2/outdoors/exterior/traderpad/interior
+	name = "\improper Cryogaia Commerce Pad"
+	icon_state = "landingpad"
+	outdoors = OUTDOORS_NO
+
+/area/borealis2/outdoors/exterior/explore1
+	name = "Abandoned building"
+	icon_state = "outside1"
+
+/area/borealis2/outdoors/exterior/explore1/interior
+	name = "Abandoned building"
+	icon_state = "outside1"
+	outdoors = OUTDOORS_NO
+
+/area/borealis2/outdoors/exterior/explore2
+	name = "Unexplored Area"
+	icon_state = "outside2"
+
+/area/borealis2/outdoors/exterior/explore3
+	name = "Unexplored Caves"
+	icon_state = "outside3"
+
+/area/borealis2/outdoors/exterior/lake
+	name = "The Ice Lake"
+
+// Outdoors Area - grounds
+/area/borealis2/outdoors/grounds
+	name = "outpost grounds"
+	flags = AREA_FLAG_IS_NOT_PERSISTENT
+
+/area/borealis2/outdoors/grounds/upper
+	name = "outpost grounds"
+	base_turf = /turf/simulated/open/cryogaia
+	icon_state = "outside2"
+
+/area/borealis2/outdoors/grounds/upper/solars
+	name = "solar array"
+	icon = 'icons/turf/areas.dmi'
+	icon_state = "panelsA"
+
+/area/borealis2/outdoors/grounds/power
+	name = "Exterior Powerline"
+	icon = 'icons/turf/areas.dmi'
+	icon_state = "yellow"
+
+/area/borealis2/outdoors/grounds/walkway
+	name = "Perimeter Wall Walkway"
+	icon = 'icons/turf/areas.dmi'
+	icon_state = "submap_trespass_area"
+
+/area/borealis2/outdoors/grounds/walkway/exploration
+	name = "Exploration - Exterior Rooftop"
+
+//Outpost Area
+
+/area/cryogaia/outpost/bonfire
+	name = "Bonfire Room"
+	icon = 'icons/turf/areas.dmi'
+	icon_state = "red"
+
+/area/cryogaia/outpost/checkpoint
+	name = "Perimeter Checkpoint"
+	icon = 'icons/turf/areas.dmi'
+	icon_state = "submap_trespass_alt"
+
+/area/cryogaia/outpost/wall
+	name = "Perimeter Wall"
+	icon = 'icons/turf/areas.dmi'
+	icon_state = "submap_hostile_area"
+
+/area/cryogaia/outpost/tower
+	name = "Perimeter Tower"
+	sound_env = SMALL_ENCLOSED
+	flags = AREA_FORBID_EVENTS
+
+/area/cryogaia/outpost/tower/north
+	name = "Perimeter Tower - N"
+	icon = 'icons/turf/areas.dmi'
+	icon_state = "north"
+
+/area/cryogaia/outpost/tower/northeast
+	name = "Perimeter Tower - NE"
+	icon = 'icons/turf/areas.dmi'
+	icon_state = "northeast"
+
+/area/cryogaia/outpost/tower/east
+	name = "Perimeter Tower - E"
+	icon = 'icons/turf/areas.dmi'
+	icon_state = "east"
+
+/area/cryogaia/outpost/tower/southeast
+	name = "Perimeter Tower - SE"
+	icon = 'icons/turf/areas.dmi'
+	icon_state = "southeast"
+
+/area/cryogaia/outpost/tower/south
+	name = "Perimeter Tower - S"
+	icon = 'icons/turf/areas.dmi'
+	icon_state = "south"
+
+/area/cryogaia/outpost/tower/southwest
+	name = "Perimeter Tower - SW"
+	icon = 'icons/turf/areas.dmi'
+	icon_state = "southwest"
+
+/area/cryogaia/outpost/tower/west
+	name = "Perimeter Tower - W"
+	icon = 'icons/turf/areas.dmi'
+	icon_state = "west"
+
+/area/cryogaia/outpost/tower/northwest
+	name = "Perimeter Tower - NW"
+	icon = 'icons/turf/areas.dmi'
+	icon_state = "northwest"
+
+
+// Elevators
+/area/cryogaia/outpost/elevator/medbasement
+	name = "Elevator shaft - Lower Medical"
+	flags = AREA_FLAG_IS_NOT_PERSISTENT
+/area/cryogaia/outpost/elevator/medbay
+	name = "Elevator shaft - Main Medical"
+	flags = AREA_FLAG_IS_NOT_PERSISTENT
+/area/cryogaia/outpost/elevator/medupper
+	name = "Elevator shaft - Upper Medical"
+	flags = AREA_FLAG_IS_NOT_PERSISTENT
+/area/cryogaia/outpost/elevator/dorms
+	name = "Elevator shaft - Dorms"
+/area/cryogaia/outpost/elevator/scicargo
+	name = "Elevator shaft - Sci-Cargo"
+/area/cryogaia/outpost/elevator/scimining
+	name = "Elevator shaft - Sci-Mining"
+/area/cryogaia/outpost/elevator/sciminingtransit
+	name = "Elevator shaft - Depth tranist"
+/area/cryogaia/outpost/elevator/uppermining
+	name = "Elevator shaft - Upper Level"
+
+//crew quarters-dorms
+
+/area/crew_quarters/meeting
+	name = "\improper Public Conference"
+	icon_state = "courtroom"
+
+//
+/area/chapel/monastery
+	name = "Monastery"
+	icon_state = "chapel"
+
+/area/chapel/monastery/kitchen
+	name = "Monastery Kitchen"
+
+/area/chapel/monastery/atmos
+	name = "Monastery Atmospherics"
+
+/area/chapel/monastery/brew
+	name = "Monastery Brewery"
+
+/area/chapel/monastery/recreation
+	name = "Monastery Recreation"
+
+/area/chapel/monastery/upper
+	name = "Monastery Upper Floor"
+
+/area/chapel/monastery/music
+	name = "Monastery Music Room"
+
+// Mining Underdark < does this name really apply anymoore?
+
+/area/maintenance/maintroom1
+	name = "Forgotten Maintenance"
+	icon_state = "amaint"
+/area/maintenance/maintroom2
+	name = "Forgotten Maintenance"
+	icon_state = "amaint"
+/area/maintenance/maintroom3
+	name = "Forgotten Maintenance"
+	icon_state = "amaint"
+/area/maintenance/maintroom4
+	name = "Forgotten Maintenance"
+	icon_state = "amaint"
+/area/maintenance/maintroom5
+	name = "Forgotten Maintenance"
+	icon_state = "amaint"
+/area/maintenance/maintroom6
+	name = "Forgotten Maintenance"
+	icon_state = "amaint"
+/area/maintenance/maintroom7
+	name = "Forgotten Maintenance"
+	icon_state = "amaint"
+
+/area/maintenance/maintroom8
+	name = "Forgotten Maintenance"
+	icon_state = "amaint"
+
+/area/maintenance/holo
+	name = "Holodeck Maintenance"
+	icon_state = "pmaint"
+
+/area/maintenance/dorm
+	name = "Dormitory Maintenance"
+	icon_state = "amaint"
+
+/area/maintenance/fish
+	name = "Civilian Maintenance"
+	icon_state = "pmaint"
+
+/area/crew_quarters/kitchen/lower
+	name = "Lower Kitchen"
+
+/area/crew_quarters/kitchen/fish_farm
+	name = "\improper Fish Farm"
+	icon_state = "red"
+
+
+// Exploration Shuttle stuff //
+/area/cryogaia/station/excursion_dock
+	name = "\improper Exploration Vessel Dock"
+
+/area/cryogaia/station/excursion_overhang
+	name = "The outpost grounds"
+
+/area/cryogaia/station/explorer_entrance
+	name = "\improper Explorer Entrance Room"
+
+/area/cryogaia/station/explorer_prep
+	name = "\improper Explorer Prep Room"
+
+/area/cryogaia/station/explorer_meeting
+	name = "\improper Explorer Meeting Room"
+
+/area/cryogaia/station/pathfinder_office
+	name = "\improper Pathfinder's Office"
+
+/area/cryogaia/station/ert_arrival
+	name = "\improper Emergency Responder Point"
+
+/area/cryogaia/station/hallway/primary/upper/south
+	name = "\improper Upper Southern Level Hallways"
+	icon_state = "hallC1"
+
+/area/cryogaia/station/medical/upper
+	name = "\improper Medical Loft"
+	icon_state = "medbay_primary_storage"
+	flags = AREA_FLAG_IS_NOT_PERSISTENT
+
+/area/constructionsite/cryogaia/upper
+	name = "\improper Upper Level Construction Area"
+
+/area/shuttle/security
+	name = "\improper Security Interceptor"
+	icon_state = "shuttle2"
+	requires_power = 1
+	base_turf = /turf/space
+
+//Exploration area locations.
+
+// Exploration area - Plains
+/area/cryogaia/outpost/exploration_plains
+	name = "\improper Plains Exploration Zone"
+	icon_state = "green"
+	flags = AREA_FLAG_IS_NOT_PERSISTENT
+/area/cryogaia/outpost/exploration_shed
+	name = "\improper Plains Entrance Shed"
+/area/cryogaia_away/cave/unexplored/normal
+	flags = AREA_FLAG_IS_NOT_PERSISTENT
+
+// Security stuff
+
+/area/security/auxiliarrystation
+	name = "\improper Security Auxiliary Station"
+	icon_state = "security"
+
+/area/security/pilotroom
+	name = "\improper Security Pilot Ready Room"
+	icon_state = "red2"
+
+/area/security/hangar
+	name = "\improper Security Interceptor Hangar"
+	icon_state = "security"
+
+/area/security/watchtower
+	name = "\improper Security Watchtower"
+	icon_state = "security"
+
+/area/maintenance/security_tower
+	name = "\improper Security Tower Maintenance"
+	icon_state = "darkred"
+
+/area/security/sorting
+	name = "\improper Security disposals processing"
+	icon_state = "security"
+	flags = PHASE_SHIELDED // YW Addition adds phase shielding to tcoms
+
+/area/maintenance/security
+	name = "Security Maintenance"
+	icon_state = "maint_security_starboard"
+
+/area/maintenance/security_lower
+	name = "Underground Security Maintenance"
+	icon_state = "maint_security_starboard"
+
+/area/maintenance/medical_lower
+	name = "Underground Medical Maintenance"
+	icon_state = "maint_medbay_fore"
+	flags = AREA_FLAG_IS_NOT_PERSISTENT
+
+/area/maintenance/medical_upper
+	name = "Upper Level Medical Maintenance"
+	icon_state = "maint_medbay_aft"
+	flags = AREA_FLAG_IS_NOT_PERSISTENT
+
+/area/mine/unexplored/lower_rock
+	name = "Unexplored Underground rock"
+	icon_state = "explored"
+
+//Medical stuff
+/area/medical/medbaylower
+	name = "\improper Medbay Annex"
+	icon_state = "medbay4"
+	music = 'sound/ambience/signal.ogg'
+	flags = AREA_FLAG_IS_NOT_PERSISTENT
+/area/medical/biostorage2
+	name = "\improper Auxiliary Storage"
+	icon_state = "medbay2"
+	music = 'sound/ambience/signal.ogg'
+	flags = AREA_FLAG_IS_NOT_PERSISTENT
+/area/medical/biostorage3
+	name = "\improper Secondary Auxiliary Storage"
+	icon_state = "medbay2"
+	music = 'sound/ambience/signal.ogg'
+	flags = AREA_FLAG_IS_NOT_PERSISTENT
+/area/medical/toilet
+	name = "\improper Medical bathroom"
+	icon = 'icons/turf/areas.dmi'
+	icon_state = "medbay_restroom"
+	sound_env = SMALL_ENCLOSED
+	flags = AREA_FLAG_IS_NOT_PERSISTENT
+/area/medical/pyschwarde
+	name = "\improper Psychiatric lockup"
+	icon_state = "medbay2"
+	flags = AREA_FLAG_IS_NOT_PERSISTENT
+/area/medical/triage
+	name = "\improper Medbay Triage"
+	icon = 'icons/turf/areas.dmi'
+	icon_state = "medbay_triage"
+	flags = AREA_FLAG_IS_NOT_PERSISTENT
+/area/medical/scanning
+	name = "\improper Medical Diagnostics Center"
+	icon_state = "medbay"
+	flags = AREA_FLAG_IS_NOT_PERSISTENT
+
+//Science outpost
+/area/rnd/nanite
+	name = "\improper Nanite Research"
+	icon_state = "toxmisc"
+
+// Substations & engineering
+
+/area/maintenance/bridge
+	name = "Bridge Maintenance"
+	icon_state = "maintcentral"
+
+/area/engineering/hallway_lower
+	name = "\improper Lower Engineering Hallway"
+	icon_state = "engineering_aft_hallway"
+
+
+/area/tcomstorage
+	name = "\improper Telecommunications Storage"
+	icon_state = "tcomsateast"
+	ambience = AMBIENCE_ENGINEERING
+
+// vacant
+/area/vacant/vacant_site/locker
+	name = "\improper Extra locker room"
+/area/vacant/vacant_site/private
+	name = "\improper Vacant PI Office"
+
+/area/solar/primary
+	name = "primary Solar Array"
+	icon_state = "panelsA"
+
+/area/storage/emergency_storage/engineering
+	name = "Engineering Emergency Storage"
+	icon_state = "emergencystorage"
+
+/area/maintenance/substation/civilian_lower // Atmos substation
+	name = "Lower Civilian Substation"
+
+
+/area/bridge/blueshield
+	name = "\improper Blueshield Office"
+	icon_state = "bridge"
+	music = null
+	sound_env = MEDIUM_SOFTFLOOR
+
+/area/ai_foyer
+	name = "\improper AI Chamber foyer"
+	icon_state = "ai_chamber"
+	ambience = AMBIENCE_AI
+
+/area/hallway/secondary/exit_link
+	name = "\improper Docking Area link"
+	icon_state = "escape"
+
 /area/maintenance/lowfloor1
 	name = "Maintenance"
 	icon_state = "amaint"
@@ -99,7 +528,6 @@
 /area/outpost/research/hallway/entry
 	name = "Research Outpost Entry"
 
-
 /area/hallway/lower/dorms
 	name = "\improper Dormitory Hallway"
 	icon_state = "hallC4"
@@ -115,6 +543,10 @@
 /area/hallway/lower/fore
 	name = "\improper Lower Fore Primary Hallway"
 	icon_state = "hallF"
+
+/area/hallway/primary/southeast
+	name = "\improper South Central Storage Hallway"
+	icon_state = "hallC1"
 
 /area/vacant/vacant_office
 	name = "\improper Abandoned Office"
@@ -211,3 +643,10 @@
 /area/security/shuttledock
 	name = "\improper Security Interceptor Dock"
 	icon_state = "security"
+
+// Misc
+/area/mine/explored/cryogaia_wilds
+	name = "\improper cryogaia Wilderness Outer Perimeter"
+
+/area/mine/unexplored/cryogaia_wilds
+	name = "\improper cryogaia Wilderness Inner Perimeter"
