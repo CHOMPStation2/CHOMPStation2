@@ -6,51 +6,23 @@
 	warmup_time = 10
 	docking_controller_tag = "escape_shuttle"
 	shuttle_area = /area/shuttle/escape
-	landmark_offsite = "escape_centcom"
+	landmark_offsite = "escape_offsite"
 	landmark_station = "escape_station"
 	landmark_transition = "escape_transit"
 	move_time = SHUTTLE_TRANSIT_DURATION_RETURN
 	ceiling_type = /turf/simulated/shuttle/floor/white/cryogaia
 
-/obj/effect/shuttle_landmark/premade/escape/centcom
+/obj/effect/shuttle_landmark/southern_cross/escape/offsite
 	name = "NSC Serenity"
-	landmark_tag = "escape_centcom"
-	docking_controller = "centcom_dock"
-	base_area = /area/space
-	base_turf = /turf/space
 
-/obj/effect/shuttle_landmark/premade/escape/transit
-	name = "Space"
-	landmark_tag = "escape_transit"
-
-/obj/effect/shuttle_landmark/premade/escape/station
+/obj/effect/shuttle_landmark/southern_cross/escape/station
 	name = "NSB Cryogaia"
-	landmark_tag = "escape_station"
-	docking_controller = "escape_dock"
+
 
 //////////////////////////////////////////////////////////////
 // Supply shuttle
 /datum/shuttle/autodock/ferry/supply/cargo
-	name = "Supply"
-	location = FERRY_LOCATION_OFFSITE
-	warmup_time = 10
-	shuttle_area = /area/shuttle/supply
-	landmark_offsite = "supply_centcom"
-	landmark_station = "supply_station"
-	docking_controller_tag = "supply_shuttle"
-	flags = SHUTTLE_FLAGS_PROCESS|SHUTTLE_FLAGS_SUPPLY
 	ceiling_type = /turf/simulated/shuttle/floor/white/cryogaia
-
-/obj/effect/shuttle_landmark/premade/supply/centcom
-	name = "NSC Serenity"
-	landmark_tag = "supply_centcom"
-	base_area = /area/space
-	base_turf = /turf/space
-
-/obj/effect/shuttle_landmark/premade/supply/station
-	name = "NSB Cryogaia"
-	landmark_tag = "supply_station"
-	docking_controller = "cargo_bay"
 
 //////////////////////////////////////////////////////////////
 // Trade Ship
@@ -144,38 +116,12 @@
 	ceiling_type = /turf/simulated/shuttle/floor/black/cryogaia
 
 	destination_tags = list(
-		"skipjack_base",
-		"skipjack_station_ne",
-		"skipjack_station_nw",
-		"skipjack_station_se",
-		"skipjack_station_sw"
+		"skipjack_start"
+		//"skipjack_station_ne",
+		//"skipjack_station_nw",
+		//"skipjack_station_se",
+		//"skipjack_station_sw"
 	)
-
-/obj/effect/shuttle_landmark/premade/skipjack/base
-	name = "Home Base"
-	landmark_tag = "skipjack_base"
-	base_area = /area/space
-	base_turf = /turf/space
-
-/obj/effect/shuttle_landmark/premade/skipjack/transit
-	name = "Deep Space"
-	landmark_tag = "skipjack_transit"
-
-/obj/effect/shuttle_landmark/premade/skipjack/station_ne
-	name = "NSB Cryogaia (NE)"
-	landmark_tag = "skipjack_station_ne"
-
-/obj/effect/shuttle_landmark/premade/skipjack/station_nw
-	name = "NSB Cryogaia (NW)"
-	landmark_tag = "skipjack_station_nw"
-
-/obj/effect/shuttle_landmark/premade/skipjack/station_se
-	name = "NSB Cryogaia (SE)"
-	landmark_tag = "skipjack_station_se"
-
-/obj/effect/shuttle_landmark/premade/skipjack/station_sw
-	name = "NSB Cryogaia (SW)"
-	landmark_tag = "skipjack_station_sw"
 
 //////////////////////////////////////////////////////////////
 // ERT Shuttle

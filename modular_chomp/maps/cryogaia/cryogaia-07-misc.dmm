@@ -4018,7 +4018,12 @@
 	id_tag = "vox_east_sensor";
 	pixel_x = -25
 	},
-/obj/effect/shuttle_landmark/premade/skipjack/base,
+/obj/effect/shuttle_landmark{
+	base_area = /area/space;
+	base_turf = /turf/space;
+	landmark_tag = "skipjack_start";
+	name = "Home Base"
+	},
 /turf/simulated/shuttle/plating,
 /area/shuttle/skipjack)
 "sD" = (
@@ -7080,7 +7085,12 @@
 	},
 /area/shuttle/syndicate_elite/mothership)
 "Jq" = (
-/obj/effect/shuttle_landmark/premade/skipjack/transit,
+/obj/effect/shuttle_landmark/transit{
+	base_area = /area/space;
+	base_turf = /turf/space/transit/north;
+	landmark_tag = "skipjack_transit";
+	name = "Deep Space"
+	},
 /turf/space/transit/north,
 /area/space)
 "Jt" = (

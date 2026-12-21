@@ -128,7 +128,7 @@
 /turf/simulated/shuttle/wall/dark,
 /area/shuttle/administration/centcom)
 "ao" = (
-/obj/effect/shuttle_landmark/premade/escape/transit,
+/obj/effect/shuttle_landmark/southern_cross/escape/transit,
 /turf/space/transit/north,
 /area/space)
 "ap" = (
@@ -1020,7 +1020,7 @@
 	},
 /area/centcom/main_hall)
 "cs" = (
-/obj/effect/shuttle_landmark/premade/escape/centcom,
+/obj/effect/shuttle_landmark/southern_cross/escape/offsite,
 /turf/simulated/shuttle/floor,
 /area/shuttle/escape)
 "cu" = (
@@ -8448,7 +8448,13 @@
 	dir = 8;
 	id = "QMLoad2"
 	},
-/obj/effect/shuttle_landmark/premade/supply/centcom,
+/obj/effect/shuttle_landmark{
+	    name = "NSC Serenity";
+	base_area = /area/space;
+	base_turf = /turf/space;
+	landmark_tag = "supply_offsite";
+	name = "Centcom Supply Depot"
+	},
 /turf/simulated/shuttle/floor,
 /area/shuttle/supply)
 "My" = (

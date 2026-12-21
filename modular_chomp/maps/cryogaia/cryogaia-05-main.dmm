@@ -19591,7 +19591,7 @@
 /turf/simulated/floor/tiled/white,
 /area/medical/surgeryprep)
 "hNt" = (
-/obj/effect/shuttle_landmark/premade/escape/station,
+/obj/effect/shuttle_landmark/southern_cross/escape/station,
 /turf/simulated/floor/plating/snow/plating/cryogaia,
 /area/borealis2/outdoors/grounds)
 "hNy" = (
@@ -44502,7 +44502,7 @@
 /turf/simulated/floor/wood,
 /area/crew_quarters/bar)
 "rLx" = (
-/obj/effect/shuttle_landmark/premade/supply/station,
+/datum/shuttle/autodock/ferry/supply/cargo,
 /turf/simulated/floor/plating/snow/plating/cryogaia,
 /area/borealis2/outdoors/grounds)
 "rLC" = (
