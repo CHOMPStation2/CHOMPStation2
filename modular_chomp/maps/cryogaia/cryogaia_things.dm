@@ -9,29 +9,6 @@
 	planet = GLOB.planet_borealis2
 
 
-
-/obj/machinery/smartfridge/produce/plantvator
-	name = "\improper Smart plantavator - Upper"
-	desc = "A refrigerated storage unit for Food and plant storage. Now sporting a fancy system of pulleys to lift bottles up and down."
-	var/obj/machinery/smartfridge/produce/plantvator/attached
-
-/obj/machinery/smartfridge/produce/plantvator/down/Destroy()
-	attached = null
-	return ..()
-
-/obj/machinery/smartfridge/produce/plantvator/down
-	name = "\improper Smart Plantavator - Lower"
-
-/obj/machinery/smartfridge/produce/plantvator/down/Initialize()
-	. = ..()
-	var/obj/machinery/smartfridge/produce/plantvator/above = locate(/obj/machinery/smartfridge/produce/plantvator,get_zstep(src,UP))
-	if(istype(above))
-		above.attached = src
-		attached = above
-		item_records = attached.item_records
-	else
-		to_chat(world,"<span class='danger'>[src] at [x],[y],[z] cannot find the unit above it!</span>")
-
 // Small Ship Holodeck
 /obj/machinery/computer/HolodeckControl/houseboat
 	projection_area = /area/houseboat/holodeck_area
