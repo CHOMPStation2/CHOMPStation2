@@ -279,3 +279,15 @@
 
 /datum/map_template/common_lateload/tyr
 	associated_map_datum = /datum/map_z_level/cetus_lateload/valley
+
+/* // Event Casino
+/datum/map_z_level/cetus_lateload/casino
+	name = Z_NAME_CETUS_CASINO
+	flags = MAP_LEVEL_CONTACT|MAP_LEVEL_PLAYER|MAP_LEVEL_SEALED|MAP_LEVEL_CONSOLES
+	base_turf = /turf/simulated/floor/outdoors/rocks
+
+/datum/map_template/cetus_lateload/casino
+	name = Z_NAME_CETUS_CASINO
+	mappath = "modular_chomp/maps/event_maps/casinotest.dmm" //REPLACE WITH CASINO BEFORE MERGE
+	associated_map_datum = /datum/map_z_level/cetus_lateload/casino
+*/
