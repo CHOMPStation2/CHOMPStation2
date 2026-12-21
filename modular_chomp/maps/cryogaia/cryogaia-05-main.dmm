@@ -32049,7 +32049,12 @@
 /turf/simulated/floor/tiled/techmaint,
 /area/security/outpost)
 "mLN" = (
-/obj/effect/shuttle_landmark/premade/specops/station,
+/obj/effect/shuttle_landmark{
+	landmark_tag = "specops_station";
+	name = "NSB Cryogaia";
+	docking_controller = "specops_dock_airlock";
+	special_dock_targets = list("Special Operations" = "specops_shuttle_fore")
+	},
 /turf/simulated/floor/plating/snow/plating/cryogaia,
 /area/borealis2/outdoors/grounds)
 "mLQ" = (

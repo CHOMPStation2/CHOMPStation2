@@ -8276,7 +8276,13 @@
 	pixel_y = -25;
 	tag_door = "specops_shuttle_fore_hatch"
 	},
-/obj/effect/shuttle_landmark/premade/specops/centcom,
+/obj/effect/shuttle_landmark{
+	landmark_tag = "specops_base";
+	name = "NSC Serenity";
+	docking_controller = "specops_centcom_dock";
+	base_area = /area/space;
+	base_turf = /turf/space
+	},
 /turf/simulated/shuttle/floor{
 	icon_state = "floor_red"
 	},
@@ -8449,11 +8455,10 @@
 	id = "QMLoad2"
 	},
 /obj/effect/shuttle_landmark{
-	    name = "NSC Serenity";
+	name = "NSC Serenity";
 	base_area = /area/space;
 	base_turf = /turf/space;
-	landmark_tag = "supply_offsite";
-	name = "Centcom Supply Depot"
+	landmark_tag = "supply_offsite"
 	},
 /turf/simulated/shuttle/floor,
 /area/shuttle/supply)
