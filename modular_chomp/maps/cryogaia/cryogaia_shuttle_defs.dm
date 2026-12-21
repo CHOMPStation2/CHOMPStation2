@@ -106,7 +106,7 @@
 	name = "Skipjack"
 	warmup_time = 0
 	shuttle_area = /area/shuttle/skipjack
-	current_location = "skipjack_base"
+	current_location = "skipjack_start"
 	landmark_transition = "skipjack_transit"
 	can_cloak = TRUE
 	cloaked = TRUE
