@@ -12,7 +12,7 @@
 "g" = (
 /obj/effect/floor_decal/rust,
 /obj/machinery/light/poi,
-/turf/simulated/floor/plating/snow/plating,
+/turf/simulated/floor/plating/snow,
 /area/cryogaia/outpost/exploration_shed)
 "h" = (
 /turf/simulated/mineral/turfpack/cryogaia,
@@ -32,7 +32,7 @@
 	name = "Anti-Fauna shutters";
 	pixel_x = 25
 	},
-/turf/simulated/floor/plating/snow/plating,
+/turf/simulated/floor/plating/snow,
 /area/cryogaia/outpost/exploration_shed)
 "p" = (
 /turf/unsimulated/wall/planetary/borealis2,
@@ -64,7 +64,7 @@
 /area/mine/unexplored/cryogaia_wilds)
 "E" = (
 /obj/effect/floor_decal/rust,
-/turf/simulated/floor/plating/snow/plating,
+/turf/simulated/floor/plating/snow,
 /area/cryogaia/outpost/exploration_shed)
 "F" = (
 /obj/effect/floor_decal/rust,
@@ -72,7 +72,7 @@
 	dir = 4
 	},
 /obj/effect/map_effect/perma_light,
-/turf/simulated/floor/plating/snow/plating,
+/turf/simulated/floor/plating/snow,
 /area/cryogaia/outpost/exploration_shed)
 "G" = (
 /obj/effect/floor_decal/rust,
@@ -81,7 +81,7 @@
 	portal_id = "cryogaia_plains_1"
 	},
 /obj/effect/map_effect/perma_light,
-/turf/simulated/floor/plating/snow/plating,
+/turf/simulated/floor/plating/snow,
 /area/cryogaia/outpost/exploration_shed)
 "J" = (
 /turf/simulated/wall/r_wall,
@@ -93,7 +93,7 @@
 	id = "wilderness";
 	name = "Anti-Fauna Shutters"
 	},
-/turf/simulated/floor/plating/snow/plating,
+/turf/simulated/floor/plating/snow,
 /area/cryogaia/outpost/exploration_shed)
 "M" = (
 /obj/machinery/door/blast/shutters{
@@ -101,7 +101,7 @@
 	id = "wilderness";
 	name = "Anti-Fauna Shutters"
 	},
-/turf/simulated/floor/plating/snow/plating,
+/turf/simulated/floor/plating/snow,
 /area/cryogaia/outpost/exploration_shed)
 "N" = (
 /turf/unsimulated/wall/planetary/borealis2,
@@ -121,7 +121,7 @@
 /obj/machinery/light/poi{
 	dir = 1
 	},
-/turf/simulated/floor/plating/snow/plating,
+/turf/simulated/floor/plating/snow,
 /area/cryogaia/outpost/exploration_shed)
 "W" = (
 /mob/living/simple_mob/animal/space/goose/virgo3b,

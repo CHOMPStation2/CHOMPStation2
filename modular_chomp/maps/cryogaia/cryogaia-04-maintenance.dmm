@@ -33815,7 +33815,7 @@
 /obj/machinery/atmospherics/pipe/zpipe/up{
 	dir = 4
 	},
-/turf/simulated/floor/plating/snow/plating/turfpack/cryogaia,
+/turf/simulated/floor/plating/snow/turfpack/cryogaia,
 /area/engineering/atmos)
 "rhi" = (
 /obj/structure/cable/green{

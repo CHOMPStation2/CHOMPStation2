@@ -6,4 +6,7 @@
 	icon = 'icons/turf/snow.dmi'
 	icon_state = "Icerock"
 	alpha = 0xFF
-	CRYOGAIA_SET_ATMOS
+	oxygen = 93.9542
+	nitrogen = 31.3181
+	carbon_dioxide = 5.21968
+	temperature = 233.15

@@ -15,7 +15,7 @@
 /area/borealis2/outdoors/exterior/explore1/interior)
 "eT" = (
 /obj/structure/grille,
-/turf/simulated/floor/plating/snow/plating/turfpack/cryogaia,
+/turf/simulated/floor/plating/snow/turfpack/cryogaia,
 /area/borealis2/outdoors/exterior/explore1/interior)
 "fg" = (
 /obj/effect/floor_decal/industrial/outline/yellow,
@@ -124,7 +124,7 @@
 /area/borealis2/outdoors/exterior/traderpad/interior)
 "jP" = (
 /obj/effect/floor_decal/snow/floor/edges3,
-/turf/simulated/floor/plating/snow/plating/turfpack/cryogaia,
+/turf/simulated/floor/plating/snow/turfpack/cryogaia,
 /area/borealis2/outdoors/exterior/explore1)
 "kg" = (
 /turf/simulated/floor/outdoors/ice/turfpack/cryogaia,
@@ -144,7 +144,7 @@
 /obj/effect/floor_decal/snow/floor/edges3{
 	dir = 1
 	},
-/turf/simulated/floor/plating/snow/plating/turfpack/cryogaia,
+/turf/simulated/floor/plating/snow/turfpack/cryogaia,
 /area/borealis2/outdoors/exterior/traderpad)
 "kW" = (
 /obj/effect/floor_decal/rust,
@@ -175,7 +175,7 @@
 	req_access = newlist()
 	},
 /obj/machinery/atmospheric_field_generator/perma/underdoors,
-/turf/simulated/floor/plating/snow/plating,
+/turf/simulated/floor/plating/snow,
 /area/borealis2/outdoors/exterior/traderpad/interior)
 "os" = (
 /obj/machinery/door/airlock/glass_external/public{
@@ -212,7 +212,7 @@
 /turf/simulated/floor/outdoors/snow/turfpack/cryogaia,
 /area/borealis2/outdoors/exterior)
 "qG" = (
-/turf/simulated/floor/plating/snow/plating/turfpack/cryogaia,
+/turf/simulated/floor/plating/snow/turfpack/cryogaia,
 /area/borealis2/outdoors/exterior/explore1)
 "rc" = (
 /obj/effect/floor_decal/industrial/warning{
@@ -312,7 +312,7 @@
 /turf/simulated/floor/tiled/old_tile/gray/turfpack/cryogaia,
 /area/borealis2/outdoors/exterior/explore1/interior)
 "yX" = (
-/turf/simulated/floor/plating/snow/plating/turfpack/cryogaia,
+/turf/simulated/floor/plating/snow/turfpack/cryogaia,
 /area/borealis2/outdoors/exterior/traderpad)
 "ze" = (
 /turf/unsimulated/wall/planetary/borealis2,
@@ -322,7 +322,7 @@
 /area/borealis2/outdoors/exterior/explore1)
 "zQ" = (
 /obj/structure/grille/broken,
-/turf/simulated/floor/plating/snow/plating/turfpack/cryogaia,
+/turf/simulated/floor/plating/snow/turfpack/cryogaia,
 /area/borealis2/outdoors/exterior/explore1)
 "Az" = (
 /obj/effect/floor_decal/rust/mono_rusted2,
@@ -336,7 +336,7 @@
 /area/borealis2/outdoors/exterior)
 "AW" = (
 /obj/effect/overlay/snow/floor,
-/turf/simulated/floor/plating/snow/plating/turfpack/cryogaia,
+/turf/simulated/floor/plating/snow/turfpack/cryogaia,
 /area/borealis2/outdoors/exterior/traderpad)
 "AZ" = (
 /obj/structure/fence/corner{
@@ -352,7 +352,7 @@
 /area/borealis2/outdoors/exterior/lake)
 "Cp" = (
 /obj/structure/girder,
-/turf/simulated/floor/plating/snow/plating/turfpack/cryogaia,
+/turf/simulated/floor/plating/snow/turfpack/cryogaia,
 /area/borealis2/outdoors/exterior/explore1/interior)
 "DC" = (
 /turf/simulated/floor/outdoors/snow/turfpack/cryogaia,
@@ -370,7 +370,7 @@
 /area/borealis2/outdoors/exterior/explore1/interior)
 "EP" = (
 /obj/effect/shuttle_landmark/premade/trade/station,
-/turf/simulated/floor/plating/snow/plating/turfpack/cryogaia,
+/turf/simulated/floor/plating/snow/turfpack/cryogaia,
 /area/borealis2/outdoors/exterior/traderpad)
 "FH" = (
 /obj/effect/floor_decal/rust,
@@ -568,7 +568,7 @@
 /area/borealis2/outdoors/exterior/explore1/interior)
 "Ul" = (
 /obj/effect/overlay/snow/floor,
-/turf/simulated/floor/plating/snow/plating/turfpack/cryogaia,
+/turf/simulated/floor/plating/snow/turfpack/cryogaia,
 /area/borealis2/outdoors/exterior/explore1)
 "VE" = (
 /obj/machinery/portable_atmospherics/canister/air/airlock,
@@ -586,7 +586,7 @@
 /area/borealis2/outdoors/exterior/traderpad/interior)
 "VY" = (
 /obj/structure/girder,
-/turf/simulated/floor/plating/snow/plating/turfpack/cryogaia,
+/turf/simulated/floor/plating/snow/turfpack/cryogaia,
 /area/borealis2/outdoors/exterior/explore1)
 "Wx" = (
 /obj/structure/grille,

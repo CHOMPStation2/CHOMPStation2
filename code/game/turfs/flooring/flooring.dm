@@ -219,11 +219,13 @@ GLOBAL_LIST_INIT(flooring_types, populate_flooring_types())
 
 /datum/decl/flooring/snow/gravsnow
 	name = "snow"
+	icon = 'icons/turf/snow.dmi'
 	icon_base = "gravsnow"
 
 /datum/decl/flooring/snow/plating
 	name = "snowy plating"
 	desc = "Steel plating coated with a light layer of snow."
+	icon = 'icons/turf/snow.dmi'
 	icon_base = "snowyplating"
 	flags = NONE
 

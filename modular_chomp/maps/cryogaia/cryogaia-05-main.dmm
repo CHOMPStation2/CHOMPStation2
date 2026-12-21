@@ -212,7 +212,7 @@
 /obj/structure/disposaloutlet{
 	dir = 4
 	},
-/turf/simulated/floor/plating/snow/plating/turfpack/cryogaia,
+/turf/simulated/floor/plating/snow/turfpack/cryogaia,
 /area/borealis2/outdoors/exterior)
 "abc" = (
 /obj/effect/floor_decal/rust,
@@ -895,7 +895,7 @@
 /obj/machinery/door/airlock/glass_external{
 	req_one_access = list()
 	},
-/turf/simulated/floor/plating/snow/plating,
+/turf/simulated/floor/plating/snow,
 /area/cryogaia/outpost/tower/west)
 "apa" = (
 /turf/simulated/shuttle/wall/voidcraft/hard_corner/blue,
@@ -1293,7 +1293,7 @@
 	c_tag = "Departures Landing Pad";
 	dir = 8
 	},
-/turf/simulated/floor/plating/snow/plating/turfpack/cryogaia,
+/turf/simulated/floor/plating/snow/turfpack/cryogaia,
 /area/borealis2/outdoors/grounds)
 "awT" = (
 /obj/structure/closet/emcloset,
@@ -1356,7 +1356,7 @@
 /obj/effect/floor_decal/industrial/warning/dust{
 	dir = 4
 	},
-/turf/simulated/floor/plating/snow/plating/turfpack/cryogaia,
+/turf/simulated/floor/plating/snow/turfpack/cryogaia,
 /area/borealis2/outdoors/grounds)
 "aym" = (
 /obj/machinery/atmospherics/unary/vent_pump/siphon/on/atmos/relief{
@@ -1877,7 +1877,7 @@
 /obj/machinery/atmospherics/pipe/manifold/visible/scrubbers{
 	dir = 8
 	},
-/turf/simulated/floor/plating/snow/plating/turfpack/cryogaia,
+/turf/simulated/floor/plating/snow/turfpack/cryogaia,
 /area/borealis2/outdoors/grounds/power)
 "aJA" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
@@ -3465,7 +3465,7 @@
 	id_tag = "Engineering_exit_exterior";
 	locked = 1
 	},
-/turf/simulated/floor/plating/snow/plating,
+/turf/simulated/floor/plating/snow,
 /area/engineering/hallway)
 "bpx" = (
 /obj/machinery/atmospherics/unary/vent_pump/on{
@@ -3624,7 +3624,7 @@
 	dir = 1
 	},
 /obj/structure/trailblazer/yellow,
-/turf/simulated/floor/plating/snow/plating/turfpack/cryogaia,
+/turf/simulated/floor/plating/snow/turfpack/cryogaia,
 /area/borealis2/outdoors/grounds)
 "btv" = (
 /obj/machinery/light/small,
@@ -3842,7 +3842,7 @@
 /obj/structure/cable/green{
 	icon_state = "0-2"
 	},
-/turf/simulated/floor/plating/snow/plating/turfpack/cryogaia,
+/turf/simulated/floor/plating/snow/turfpack/cryogaia,
 /area/security/armoury)
 "bAE" = (
 /obj/structure/cable/green{
@@ -3928,7 +3928,7 @@
 /obj/machinery/atmospherics/pipe/simple/visible/supply{
 	dir = 4
 	},
-/turf/simulated/floor/plating/snow/plating/turfpack/cryogaia,
+/turf/simulated/floor/plating/snow/turfpack/cryogaia,
 /area/borealis2/outdoors/grounds/power)
 "bDf" = (
 /obj/item/reagent_containers/food/condiment/small/peppermill{
@@ -4293,7 +4293,7 @@
 	name = "\improper OUTPOST RADIATION PROOF";
 	pixel_x = -30
 	},
-/turf/simulated/floor/plating/snow/plating/turfpack/cryogaia,
+/turf/simulated/floor/plating/snow/turfpack/cryogaia,
 /area/borealis2/outdoors/grounds)
 "bKi" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
@@ -4638,7 +4638,7 @@
 /obj/machinery/atmospherics/pipe/simple/heat_exchanging{
 	dir = 4
 	},
-/turf/simulated/floor/plating/snow/plating/turfpack/cryogaia,
+/turf/simulated/floor/plating/snow/turfpack/cryogaia,
 /area/borealis2/outdoors/grounds)
 "bPb" = (
 /obj/machinery/door/firedoor/glass,
@@ -4666,7 +4666,7 @@
 /obj/effect/floor_decal/industrial/warning/dust/corner{
 	dir = 1
 	},
-/turf/simulated/floor/plating/snow/plating/turfpack/cryogaia,
+/turf/simulated/floor/plating/snow/turfpack/cryogaia,
 /area/borealis2/outdoors/exterior)
 "bPo" = (
 /obj/effect/floor_decal/corner/paleblue/full{
@@ -4733,7 +4733,7 @@
 "bQM" = (
 /obj/structure/lattice,
 /obj/structure/grille/broken,
-/turf/simulated/floor/plating/snow/plating/turfpack/cryogaia,
+/turf/simulated/floor/plating/snow/turfpack/cryogaia,
 /area/borealis2/outdoors/grounds)
 "bQW" = (
 /obj/effect/floor_decal/industrial/outline/grey,
@@ -5958,10 +5958,10 @@
 /obj/machinery/door/airlock/glass_external{
 	req_one_access = list()
 	},
-/turf/simulated/floor/plating/snow/plating,
+/turf/simulated/floor/plating/snow,
 /area/cryogaia/outpost/exploration_shed)
 "cpw" = (
-/turf/simulated/floor/plating/snow/plating/turfpack/cryogaia,
+/turf/simulated/floor/plating/snow/turfpack/cryogaia,
 /area/borealis2/outdoors/grounds)
 "cpz" = (
 /obj/effect/floor_decal/industrial/outline/yellow,
@@ -7413,7 +7413,7 @@
 /obj/machinery/door/airlock/glass_external{
 	req_one_access = list()
 	},
-/turf/simulated/floor/plating/snow/plating,
+/turf/simulated/floor/plating/snow,
 /area/cryogaia/outpost/exploration_shed)
 "cSX" = (
 /obj/structure/railing{
@@ -7422,7 +7422,7 @@
 /obj/structure/railing{
 	flags = null
 	},
-/turf/simulated/floor/plating/snow/plating/turfpack/cryogaia,
+/turf/simulated/floor/plating/snow/turfpack/cryogaia,
 /area/borealis2/outdoors/grounds)
 "cTa" = (
 /obj/structure/cable/green{
@@ -8003,7 +8003,7 @@
 /obj/machinery/camera/network/outside{
 	c_tag = "Emergency Ejection Port - Chamber Wall"
 	},
-/turf/simulated/floor/plating/snow/plating/turfpack/cryogaia,
+/turf/simulated/floor/plating/snow/turfpack/cryogaia,
 /area/borealis2/outdoors/grounds)
 "deH" = (
 /obj/machinery/camera/network/engineering{
@@ -8581,7 +8581,7 @@
 /obj/effect/floor_decal/rust,
 /obj/machinery/atmospherics/pipe/simple/visible/scrubbers,
 /obj/machinery/atmospherics/pipe/simple/visible/supply,
-/turf/simulated/floor/plating/snow/plating/turfpack/cryogaia,
+/turf/simulated/floor/plating/snow/turfpack/cryogaia,
 /area/borealis2/outdoors/grounds/power)
 "dpM" = (
 /obj/structure/disposalpipe/trunk,
@@ -9836,7 +9836,7 @@
 	health = 25;
 	name = "Reinforced Grille"
 	},
-/turf/simulated/floor/plating/snow/plating/turfpack/cryogaia,
+/turf/simulated/floor/plating/snow/turfpack/cryogaia,
 /area/security/armoury)
 "dSw" = (
 /obj/machinery/atmospherics/pipe/simple/visible/black,
@@ -10362,7 +10362,7 @@
 	c_tag = "Armory Exterior (Motion)";
 	dir = 8
 	},
-/turf/simulated/floor/plating/snow/plating/turfpack/cryogaia,
+/turf/simulated/floor/plating/snow/turfpack/cryogaia,
 /area/security/armoury)
 "ebZ" = (
 /obj/structure/window/reinforced{
@@ -11521,7 +11521,7 @@
 /obj/machinery/atmospherics/pipe/simple/visible/red{
 	dir = 9
 	},
-/turf/simulated/floor/plating/snow/plating/turfpack/cryogaia,
+/turf/simulated/floor/plating/snow/turfpack/cryogaia,
 /area/borealis2/outdoors/grounds)
 "eBj" = (
 /turf/simulated/wall,
@@ -12312,7 +12312,7 @@
 /obj/structure/disposalpipe/segment,
 /obj/structure/railing,
 /obj/structure/catwalk,
-/turf/simulated/floor/plating/snow/plating/turfpack/cryogaia,
+/turf/simulated/floor/plating/snow/turfpack/cryogaia,
 /area/borealis2/outdoors/grounds)
 "eUc" = (
 /obj/structure/cable{
@@ -12612,7 +12612,7 @@
 /obj/machinery/camera/network/outside{
 	c_tag = "Wilderness Checkpoint - Exterior"
 	},
-/turf/simulated/floor/plating/snow/plating/turfpack/cryogaia,
+/turf/simulated/floor/plating/snow/turfpack/cryogaia,
 /area/borealis2/outdoors/exterior)
 "faF" = (
 /obj/machinery/computer/security{
@@ -12692,7 +12692,7 @@
 /obj/structure/railing{
 	dir = 1
 	},
-/turf/simulated/floor/plating/snow/plating/turfpack/cryogaia,
+/turf/simulated/floor/plating/snow/turfpack/cryogaia,
 /area/borealis2/outdoors/grounds)
 "fch" = (
 /obj/random/maintenance/research,
@@ -14172,7 +14172,7 @@
 "fHH" = (
 /obj/structure/lattice,
 /obj/structure/grille,
-/turf/simulated/floor/plating/snow/plating/turfpack/cryogaia,
+/turf/simulated/floor/plating/snow/turfpack/cryogaia,
 /area/borealis2/outdoors/grounds)
 "fIi" = (
 /obj/structure/cable/green{
@@ -15229,7 +15229,7 @@
 	pixel_x = 26;
 	pixel_y = -6
 	},
-/turf/simulated/floor/plating/snow/plating,
+/turf/simulated/floor/plating/snow,
 /area/chapel/monastery)
 "gbo" = (
 /obj/item/radio/intercom{
@@ -15283,7 +15283,7 @@
 	health = 25;
 	name = "Reinforced Grille"
 	},
-/turf/simulated/floor/plating/snow/plating/turfpack/cryogaia,
+/turf/simulated/floor/plating/snow/turfpack/cryogaia,
 /area/security/armoury)
 "gcn" = (
 /obj/machinery/atmospherics/unary/vent_pump/on{
@@ -15770,7 +15770,7 @@
 	c_tag = "Plains Access Shed";
 	dir = 8
 	},
-/turf/simulated/floor/plating/snow/plating/turfpack/cryogaia,
+/turf/simulated/floor/plating/snow/turfpack/cryogaia,
 /area/borealis2/outdoors/exterior)
 "gkM" = (
 /turf/simulated/wall,
@@ -15880,7 +15880,7 @@
 /obj/effect/floor_decal/industrial/warning/dust{
 	dir = 1
 	},
-/turf/simulated/floor/plating/snow/plating/turfpack/cryogaia,
+/turf/simulated/floor/plating/snow/turfpack/cryogaia,
 /area/borealis2/outdoors/grounds)
 "gnQ" = (
 /obj/effect/floor_decal/industrial/hatch/yellow,
@@ -17148,7 +17148,7 @@
 /obj/structure/railing{
 	dir = 8
 	},
-/turf/simulated/floor/plating/snow/plating/turfpack/cryogaia,
+/turf/simulated/floor/plating/snow/turfpack/cryogaia,
 /area/borealis2/outdoors/grounds/power)
 "gOH" = (
 /obj/effect/floor_decal/borderfloorblack{
@@ -17526,7 +17526,7 @@
 	dir = 9
 	},
 /obj/structure/railing,
-/turf/simulated/floor/plating/snow/plating/turfpack/cryogaia,
+/turf/simulated/floor/plating/snow/turfpack/cryogaia,
 /area/borealis2/outdoors/grounds)
 "gXr" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
@@ -18495,7 +18495,7 @@
 /obj/machinery/atmospherics/pipe/simple/heat_exchanging{
 	dir = 9
 	},
-/turf/simulated/floor/plating/snow/plating/turfpack/cryogaia,
+/turf/simulated/floor/plating/snow/turfpack/cryogaia,
 /area/borealis2/outdoors/grounds)
 "hqj" = (
 /turf/simulated/wall/r_wall,
@@ -18636,7 +18636,7 @@
 /area/crew_quarters/barrestroom)
 "hsW" = (
 /obj/effect/overlay/snow/floor,
-/turf/simulated/floor/plating/snow/plating/turfpack/cryogaia,
+/turf/simulated/floor/plating/snow/turfpack/cryogaia,
 /area/borealis2/outdoors/exterior)
 "hti" = (
 /obj/machinery/computer/secure_data{
@@ -18970,7 +18970,7 @@
 	pixel_x = 5;
 	pixel_y = -25
 	},
-/turf/simulated/floor/plating/snow/plating,
+/turf/simulated/floor/plating/snow,
 /area/engineering/engine_airlock)
 "hzN" = (
 /turf/simulated/floor/tiled/techmaint,
@@ -19075,7 +19075,7 @@
 /obj/machinery/atmospherics/pipe/simple/visible/supply{
 	dir = 4
 	},
-/turf/simulated/floor/plating/snow/plating/turfpack/cryogaia,
+/turf/simulated/floor/plating/snow/turfpack/cryogaia,
 /area/borealis2/outdoors/grounds/power)
 "hCg" = (
 /obj/machinery/atmospherics/pipe/manifold/hidden/scrubbers{
@@ -19484,7 +19484,7 @@
 /obj/machinery/door/airlock/glass_external{
 	req_one_access = list()
 	},
-/turf/simulated/floor/plating/snow/plating,
+/turf/simulated/floor/plating/snow,
 /area/cryogaia/outpost/tower/south)
 "hLT" = (
 /obj/machinery/atmospherics/unary/vent_pump/on,
@@ -19589,7 +19589,7 @@
 /area/medical/surgeryprep)
 "hNt" = (
 /obj/effect/shuttle_landmark/southern_cross/escape/station,
-/turf/simulated/floor/plating/snow/plating/turfpack/cryogaia,
+/turf/simulated/floor/plating/snow/turfpack/cryogaia,
 /area/borealis2/outdoors/grounds)
 "hNy" = (
 /obj/machinery/atmospherics/unary/vent_scrubber/on,
@@ -19808,7 +19808,7 @@
 	dir = 1
 	},
 /obj/effect/floor_decal/snow/floor/surround,
-/turf/simulated/floor/plating/snow/plating/turfpack/cryogaia,
+/turf/simulated/floor/plating/snow/turfpack/cryogaia,
 /area/borealis2/outdoors/grounds)
 "hRd" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
@@ -19828,7 +19828,7 @@
 	dir = 1
 	},
 /obj/effect/floor_decal/industrial/warning/dust/corner,
-/turf/simulated/floor/plating/snow/plating/turfpack/cryogaia,
+/turf/simulated/floor/plating/snow/turfpack/cryogaia,
 /area/borealis2/outdoors/grounds)
 "hSA" = (
 /obj/structure/railing{
@@ -20153,7 +20153,7 @@
 	},
 /obj/machinery/atmospherics/pipe/simple/visible/scrubbers,
 /obj/machinery/atmospherics/pipe/simple/visible/supply,
-/turf/simulated/floor/plating/snow/plating/turfpack/cryogaia,
+/turf/simulated/floor/plating/snow/turfpack/cryogaia,
 /area/borealis2/outdoors/grounds/power)
 "hYk" = (
 /obj/structure/disposalpipe/trunk{
@@ -20263,7 +20263,7 @@
 /obj/structure/railing{
 	dir = 4
 	},
-/turf/simulated/floor/plating/snow/plating/turfpack/cryogaia,
+/turf/simulated/floor/plating/snow/turfpack/cryogaia,
 /area/borealis2/outdoors/grounds/power)
 "iaH" = (
 /obj/effect/floor_decal/corner/paleblue{
@@ -20275,7 +20275,7 @@
 /obj/machinery/door/airlock/glass_external{
 	req_one_access = list()
 	},
-/turf/simulated/floor/plating/snow/plating,
+/turf/simulated/floor/plating/snow,
 /area/cryogaia/outpost/tower/east)
 "ibu" = (
 /turf/simulated/open,
@@ -20771,7 +20771,7 @@
 /area/cryogaia/outpost/tower/south)
 "imQ" = (
 /obj/effect/shuttle_landmark/cryogaia/arrivals_station,
-/turf/simulated/floor/plating/snow/plating/turfpack/cryogaia,
+/turf/simulated/floor/plating/snow/turfpack/cryogaia,
 /area/borealis2/outdoors/grounds)
 "imT" = (
 /obj/machinery/door/firedoor/glass,
@@ -21194,7 +21194,7 @@
 	c_tag = "Wilderness Checkpoint - Interior";
 	dir = 1
 	},
-/turf/simulated/floor/plating/snow/plating/turfpack/cryogaia,
+/turf/simulated/floor/plating/snow/turfpack/cryogaia,
 /area/borealis2/outdoors/grounds)
 "ixr" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
@@ -21862,7 +21862,7 @@
 /obj/effect/floor_decal/industrial/warning/dust{
 	dir = 10
 	},
-/turf/simulated/floor/plating/snow/plating/turfpack/cryogaia,
+/turf/simulated/floor/plating/snow/turfpack/cryogaia,
 /area/borealis2/outdoors/grounds)
 "iKq" = (
 /obj/machinery/atmospherics/pipe/manifold/visible/black{
@@ -22077,7 +22077,7 @@
 /obj/structure/cable/green{
 	icon_state = "1-4"
 	},
-/turf/simulated/floor/plating/snow/plating/turfpack/cryogaia,
+/turf/simulated/floor/plating/snow/turfpack/cryogaia,
 /area/borealis2/outdoors/exterior)
 "iOG" = (
 /obj/structure/disposalpipe/sortjunction{
@@ -22572,7 +22572,7 @@
 /obj/effect/floor_decal/industrial/warning/dust/corner{
 	dir = 1
 	},
-/turf/simulated/floor/plating/snow/plating/turfpack/cryogaia,
+/turf/simulated/floor/plating/snow/turfpack/cryogaia,
 /area/borealis2/outdoors/grounds)
 "jdk" = (
 /obj/structure/bed/chair/comfy/black{
@@ -23297,7 +23297,7 @@
 /obj/structure/railing{
 	dir = 1
 	},
-/turf/simulated/floor/plating/snow/plating/turfpack/cryogaia,
+/turf/simulated/floor/plating/snow/turfpack/cryogaia,
 /area/borealis2/outdoors/exterior)
 "jrF" = (
 /obj/structure/disposalpipe/segment{
@@ -23361,7 +23361,7 @@
 /obj/machinery/atmospherics/pipe/simple/heat_exchanging{
 	dir = 5
 	},
-/turf/simulated/floor/plating/snow/plating/turfpack/cryogaia,
+/turf/simulated/floor/plating/snow/turfpack/cryogaia,
 /area/borealis2/outdoors/grounds)
 "jsP" = (
 /obj/machinery/atmospherics/binary/circulator{
@@ -23862,7 +23862,7 @@
 /obj/machinery/light/small{
 	dir = 8
 	},
-/turf/simulated/floor/plating/snow/plating,
+/turf/simulated/floor/plating/snow,
 /area/cryogaia/outpost/exploration_shed)
 "jCH" = (
 /obj/effect/floor_decal/rust,
@@ -24003,7 +24003,7 @@
 /obj/structure/railing{
 	dir = 1
 	},
-/turf/simulated/floor/plating/snow/plating/turfpack/cryogaia,
+/turf/simulated/floor/plating/snow/turfpack/cryogaia,
 /area/borealis2/outdoors/grounds)
 "jFp" = (
 /obj/structure/disposalpipe/junction{
@@ -26276,7 +26276,7 @@
 	dir = 1
 	},
 /obj/structure/catwalk,
-/turf/simulated/floor/plating/snow/plating/turfpack/cryogaia,
+/turf/simulated/floor/plating/snow/turfpack/cryogaia,
 /area/borealis2/outdoors/grounds)
 "kAV" = (
 /obj/machinery/clonepod/transhuman,
@@ -27617,7 +27617,7 @@
 /obj/effect/floor_decal/industrial/warning/dust/corner{
 	dir = 4
 	},
-/turf/simulated/floor/plating/snow/plating/turfpack/cryogaia,
+/turf/simulated/floor/plating/snow/turfpack/cryogaia,
 /area/borealis2/outdoors/grounds)
 "leE" = (
 /obj/machinery/appliance/cooker/grill,
@@ -27876,7 +27876,7 @@
 	req_access = list(11,24);
 	req_one_access = null
 	},
-/turf/simulated/floor/plating/snow/plating,
+/turf/simulated/floor/plating/snow,
 /area/engineering/engine_airlock)
 "llp" = (
 /obj/effect/decal/cleanable/blood/oil{
@@ -28158,7 +28158,7 @@
 	pixel_x = 7;
 	pixel_y = 25
 	},
-/turf/simulated/floor/plating/snow/plating,
+/turf/simulated/floor/plating/snow,
 /area/security/airlock)
 "lqY" = (
 /obj/machinery/atmospherics/unary/vent_pump/on{
@@ -28279,7 +28279,7 @@
 	name = "Thermal Regulator Vent"
 	},
 /obj/machinery/door/airlock/glass_external,
-/turf/simulated/floor/plating/snow/plating,
+/turf/simulated/floor/plating/snow,
 /area/cryogaia/outpost/bonfire)
 "luU" = (
 /obj/structure/cable/green{
@@ -28709,7 +28709,7 @@
 /obj/structure/railing{
 	dir = 8
 	},
-/turf/simulated/floor/plating/snow/plating/turfpack/cryogaia,
+/turf/simulated/floor/plating/snow/turfpack/cryogaia,
 /area/borealis2/outdoors/grounds)
 "lCj" = (
 /obj/structure/railing,
@@ -28815,7 +28815,7 @@
 /obj/machinery/door/airlock/glass_external{
 	req_one_access = list()
 	},
-/turf/simulated/floor/plating/snow/plating,
+/turf/simulated/floor/plating/snow,
 /area/cryogaia/outpost/tower/northwest)
 "lFi" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
@@ -29847,7 +29847,7 @@
 /area/engineering/engineering_monitoring)
 "maK" = (
 /obj/effect/floor_decal/industrial/warning/dust/corner,
-/turf/simulated/floor/plating/snow/plating/turfpack/cryogaia,
+/turf/simulated/floor/plating/snow/turfpack/cryogaia,
 /area/borealis2/outdoors/grounds)
 "maO" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
@@ -30050,7 +30050,7 @@
 /area/rnd/lab)
 "mes" = (
 /obj/effect/overlay/snow/floor,
-/turf/simulated/floor/plating/snow/plating/turfpack/cryogaia,
+/turf/simulated/floor/plating/snow/turfpack/cryogaia,
 /area/borealis2/outdoors/grounds)
 "mex" = (
 /obj/structure/window/reinforced{
@@ -30132,7 +30132,7 @@
 	dir = 1
 	},
 /obj/structure/railing,
-/turf/simulated/floor/plating/snow/plating/turfpack/cryogaia,
+/turf/simulated/floor/plating/snow/turfpack/cryogaia,
 /area/borealis2/outdoors/grounds/power)
 "mgj" = (
 /obj/machinery/stationboiler_radiator{
@@ -30509,7 +30509,7 @@
 	portal_id = "cryogaia_plains_1"
 	},
 /obj/effect/map_effect/perma_light,
-/turf/simulated/floor/plating/snow/plating,
+/turf/simulated/floor/plating/snow,
 /area/cryogaia/outpost/exploration_shed)
 "mnG" = (
 /obj/machinery/portable_atmospherics/hydroponics/soil,
@@ -31209,7 +31209,7 @@
 /obj/structure/cable/green{
 	icon_state = "1-8"
 	},
-/turf/simulated/floor/plating/snow/plating,
+/turf/simulated/floor/plating/snow,
 /area/cryogaia/outpost/exploration_shed)
 "mAC" = (
 /turf/simulated/wall/r_wall,
@@ -31601,7 +31601,7 @@
 	dir = 4
 	},
 /obj/structure/railing,
-/turf/simulated/floor/plating/snow/plating/turfpack/cryogaia,
+/turf/simulated/floor/plating/snow/turfpack/cryogaia,
 /area/borealis2/outdoors/grounds/power)
 "mFM" = (
 /obj/structure/cable/green{
@@ -31681,7 +31681,7 @@
 	icon_state = "1-4"
 	},
 /obj/structure/railing,
-/turf/simulated/floor/plating/snow/plating/turfpack/cryogaia,
+/turf/simulated/floor/plating/snow/turfpack/cryogaia,
 /area/borealis2/outdoors/grounds/power)
 "mHb" = (
 /obj/machinery/door/firedoor/border_only,
@@ -31736,7 +31736,7 @@
 	c_tag = "Engineering Access West";
 	dir = 8
 	},
-/turf/simulated/floor/plating/snow/plating/turfpack/cryogaia,
+/turf/simulated/floor/plating/snow/turfpack/cryogaia,
 /area/borealis2/outdoors/grounds)
 "mHL" = (
 /obj/structure/bed/chair/shuttle{
@@ -31989,7 +31989,7 @@
 	c_tag = "Cargo Landing Pad";
 	dir = 4
 	},
-/turf/simulated/floor/plating/snow/plating/turfpack/cryogaia,
+/turf/simulated/floor/plating/snow/turfpack/cryogaia,
 /area/borealis2/outdoors/grounds)
 "mLz" = (
 /obj/structure/grille,
@@ -32046,7 +32046,7 @@
 	docking_controller = "specops_dock_airlock";
 	special_dock_targets = list("Special Operations" = "specops_shuttle_fore")
 	},
-/turf/simulated/floor/plating/snow/plating/turfpack/cryogaia,
+/turf/simulated/floor/plating/snow/turfpack/cryogaia,
 /area/borealis2/outdoors/grounds)
 "mLQ" = (
 /obj/effect/floor_decal/industrial/outline/yellow,
@@ -32898,7 +32898,7 @@
 /obj/effect/floor_decal/industrial/warning/dust/corner{
 	dir = 1
 	},
-/turf/simulated/floor/plating/snow/plating/turfpack/cryogaia,
+/turf/simulated/floor/plating/snow/turfpack/cryogaia,
 /area/borealis2/outdoors/grounds)
 "ncl" = (
 /turf/simulated/floor/tiled/techmaint,
@@ -33291,7 +33291,7 @@
 /obj/effect/floor_decal/industrial/warning/dust{
 	dir = 8
 	},
-/turf/simulated/floor/plating/snow/plating/turfpack/cryogaia,
+/turf/simulated/floor/plating/snow/turfpack/cryogaia,
 /area/borealis2/outdoors/grounds)
 "njB" = (
 /obj/effect/floor_decal/industrial/warning{
@@ -33576,7 +33576,7 @@
 /area/bridge)
 "npu" = (
 /obj/effect/floor_decal/rust,
-/turf/simulated/floor/plating/snow/plating,
+/turf/simulated/floor/plating/snow,
 /area/cryogaia/outpost/exploration_shed)
 "npM" = (
 /obj/structure/bed/chair{
@@ -33631,7 +33631,7 @@
 /obj/effect/floor_decal/industrial/warning/dust/corner{
 	dir = 8
 	},
-/turf/simulated/floor/plating/snow/plating/turfpack/cryogaia,
+/turf/simulated/floor/plating/snow/turfpack/cryogaia,
 /area/borealis2/outdoors/grounds)
 "nql" = (
 /obj/machinery/stationboiler_radiator{
@@ -34399,7 +34399,7 @@
 	external_pressure_bound_default = 105;
 	power_rating = 960000
 	},
-/turf/simulated/floor/plating/snow/plating/turfpack/cryogaia,
+/turf/simulated/floor/plating/snow/turfpack/cryogaia,
 /area/engineering/atmos)
 "nEu" = (
 /obj/structure/cable/green{
@@ -34521,13 +34521,13 @@
 /area/rnd/research)
 "nIt" = (
 /obj/machinery/porta_turret/stationary,
-/turf/simulated/floor/plating/snow/plating/turfpack/cryogaia,
+/turf/simulated/floor/plating/snow/turfpack/cryogaia,
 /area/security/armoury)
 "nIT" = (
 /obj/machinery/door/airlock/glass_external{
 	req_one_access = list()
 	},
-/turf/simulated/floor/plating/snow/plating,
+/turf/simulated/floor/plating/snow,
 /area/cryogaia/outpost/tower/southeast)
 "nJa" = (
 /obj/structure/cable/green{
@@ -35169,7 +35169,7 @@
 	dir = 8
 	},
 /obj/structure/catwalk,
-/turf/simulated/floor/plating/snow/plating/turfpack/cryogaia,
+/turf/simulated/floor/plating/snow/turfpack/cryogaia,
 /area/borealis2/outdoors/grounds/power)
 "nVF" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
@@ -35407,7 +35407,7 @@
 	pixel_x = -7;
 	pixel_y = -25
 	},
-/turf/simulated/floor/plating/snow/plating,
+/turf/simulated/floor/plating/snow,
 /area/hallway/secondary/entry/docking_lounge)
 "oaJ" = (
 /obj/machinery/shield_capacitor,
@@ -35491,7 +35491,7 @@
 /obj/machinery/door/airlock/glass_external{
 	req_one_access = list()
 	},
-/turf/simulated/floor/plating/snow/plating,
+/turf/simulated/floor/plating/snow,
 /area/cryogaia/outpost/tower/southwest)
 "ocM" = (
 /obj/structure/table/standard{
@@ -35801,7 +35801,7 @@
 /obj/structure/cable/green{
 	icon_state = "2-4"
 	},
-/turf/simulated/floor/plating/snow/plating,
+/turf/simulated/floor/plating/snow,
 /area/cryogaia/outpost/exploration_shed)
 "oiE" = (
 /obj/machinery/door/firedoor/glass,
@@ -35885,7 +35885,7 @@
 /obj/structure/railing{
 	dir = 1
 	},
-/turf/simulated/floor/plating/snow/plating/turfpack/cryogaia,
+/turf/simulated/floor/plating/snow/turfpack/cryogaia,
 /area/borealis2/outdoors/grounds/power)
 "olt" = (
 /obj/structure/disposalpipe/segment{
@@ -36120,7 +36120,7 @@
 	dir = 1
 	},
 /obj/structure/railing,
-/turf/simulated/floor/plating/snow/plating/turfpack/cryogaia,
+/turf/simulated/floor/plating/snow/turfpack/cryogaia,
 /area/borealis2/outdoors/grounds)
 "osl" = (
 /turf/simulated/wall,
@@ -36188,7 +36188,7 @@
 /obj/structure/railing{
 	dir = 1
 	},
-/turf/simulated/floor/plating/snow/plating/turfpack/cryogaia,
+/turf/simulated/floor/plating/snow/turfpack/cryogaia,
 /area/borealis2/outdoors/grounds)
 "osQ" = (
 /obj/item/tool/crowbar,
@@ -36398,7 +36398,7 @@
 	pixel_y = 25;
 	req_one_access = newlist()
 	},
-/turf/simulated/floor/plating/snow/plating,
+/turf/simulated/floor/plating/snow,
 /area/quartermaster/miningwing)
 "owe" = (
 /obj/effect/floor_decal/corner/yellow{
@@ -36969,7 +36969,7 @@
 /obj/machinery/atmospherics/pipe/simple/heat_exchanging{
 	dir = 10
 	},
-/turf/simulated/floor/plating/snow/plating/turfpack/cryogaia,
+/turf/simulated/floor/plating/snow/turfpack/cryogaia,
 /area/borealis2/outdoors/grounds)
 "oJf" = (
 /obj/structure/cable{
@@ -37105,7 +37105,7 @@
 /obj/structure/cable/heavyduty{
 	icon_state = "4-8"
 	},
-/turf/simulated/floor/plating/snow/plating/turfpack/cryogaia,
+/turf/simulated/floor/plating/snow/turfpack/cryogaia,
 /area/borealis2/outdoors/grounds/power)
 "oMy" = (
 /obj/machinery/mech_recharger,
@@ -37507,7 +37507,7 @@
 /obj/structure/railing{
 	dir = 1
 	},
-/turf/simulated/floor/plating/snow/plating/turfpack/cryogaia,
+/turf/simulated/floor/plating/snow/turfpack/cryogaia,
 /area/borealis2/outdoors/exterior)
 "oSV" = (
 /obj/structure/cable/green{
@@ -37669,7 +37669,7 @@
 /obj/effect/floor_decal/industrial/warning/dust/corner{
 	dir = 8
 	},
-/turf/simulated/floor/plating/snow/plating/turfpack/cryogaia,
+/turf/simulated/floor/plating/snow/turfpack/cryogaia,
 /area/borealis2/outdoors/exterior)
 "oXx" = (
 /obj/effect/floor_decal/corner/brown{
@@ -37729,7 +37729,7 @@
 /obj/machinery/atmospherics/pipe/simple/visible/red{
 	dir = 10
 	},
-/turf/simulated/floor/plating/snow/plating/turfpack/cryogaia,
+/turf/simulated/floor/plating/snow/turfpack/cryogaia,
 /area/borealis2/outdoors/grounds)
 "oZd" = (
 /obj/structure/table/steel_reinforced,
@@ -37842,7 +37842,7 @@
 /turf/simulated/floor/tiled/dark,
 /area/security/warden)
 "pbz" = (
-/turf/simulated/floor/plating/snow/plating/turfpack/cryogaia,
+/turf/simulated/floor/plating/snow/turfpack/cryogaia,
 /area/security/armoury)
 "pbB" = (
 /obj/structure/extinguisher_cabinet{
@@ -38793,7 +38793,7 @@
 	dir = 8
 	},
 /obj/structure/trailblazer/yellow,
-/turf/simulated/floor/plating/snow/plating/turfpack/cryogaia,
+/turf/simulated/floor/plating/snow/turfpack/cryogaia,
 /area/borealis2/outdoors/grounds)
 "prG" = (
 /obj/machinery/atmospherics/pipe/manifold/hidden/supply,
@@ -38929,7 +38929,7 @@
 	pixel_x = 5;
 	pixel_y = 25
 	},
-/turf/simulated/floor/plating/snow/plating,
+/turf/simulated/floor/plating/snow,
 /area/crew_quarters/locker)
 "puv" = (
 /obj/structure/cable/green{
@@ -39306,7 +39306,7 @@
 /obj/effect/floor_decal/rust,
 /obj/machinery/atmospherics/pipe/simple/visible/scrubbers,
 /obj/machinery/atmospherics/pipe/simple/visible/supply,
-/turf/simulated/floor/plating/snow/plating/turfpack/cryogaia,
+/turf/simulated/floor/plating/snow/turfpack/cryogaia,
 /area/borealis2/outdoors/grounds/power)
 "pBB" = (
 /obj/structure/cable{
@@ -39506,7 +39506,7 @@
 	dir = 8
 	},
 /obj/structure/trailblazer/yellow,
-/turf/simulated/floor/plating/snow/plating/turfpack/cryogaia,
+/turf/simulated/floor/plating/snow/turfpack/cryogaia,
 /area/borealis2/outdoors/grounds)
 "pGA" = (
 /obj/machinery/door/airlock{
@@ -39552,7 +39552,7 @@
 /obj/machinery/atmospherics/pipe/simple/visible/supply{
 	dir = 4
 	},
-/turf/simulated/floor/plating/snow/plating/turfpack/cryogaia,
+/turf/simulated/floor/plating/snow/turfpack/cryogaia,
 /area/borealis2/outdoors/grounds/power)
 "pHk" = (
 /obj/machinery/door/airlock/engineeringatmos{
@@ -39602,7 +39602,7 @@
 /obj/machinery/door/window/brigdoor/westleft{
 	name = "Security Checkpoint"
 	},
-/turf/simulated/floor/plating/snow/plating/turfpack/cryogaia,
+/turf/simulated/floor/plating/snow/turfpack/cryogaia,
 /area/borealis2/outdoors/grounds)
 "pJr" = (
 /obj/structure/cable/green{
@@ -40007,7 +40007,7 @@
 /obj/structure/cable/green{
 	icon_state = "1-2"
 	},
-/turf/simulated/floor/plating/snow/plating/turfpack/cryogaia,
+/turf/simulated/floor/plating/snow/turfpack/cryogaia,
 /area/borealis2/outdoors/exterior)
 "pSG" = (
 /obj/effect/floor_decal/corner/grey/diagonal,
@@ -40673,7 +40673,7 @@
 /obj/effect/floor_decal/industrial/warning/dust/corner{
 	dir = 4
 	},
-/turf/simulated/floor/plating/snow/plating/turfpack/cryogaia,
+/turf/simulated/floor/plating/snow/turfpack/cryogaia,
 /area/borealis2/outdoors/grounds)
 "qiO" = (
 /obj/effect/floor_decal/techfloor/orange,
@@ -41343,7 +41343,7 @@
 /obj/structure/railing{
 	dir = 8
 	},
-/turf/simulated/floor/plating/snow/plating/turfpack/cryogaia,
+/turf/simulated/floor/plating/snow/turfpack/cryogaia,
 /area/borealis2/outdoors/grounds)
 "qwf" = (
 /obj/structure/table/reinforced,
@@ -41712,7 +41712,7 @@
 /obj/effect/floor_decal/corner_steel_grid{
 	dir = 6
 	},
-/turf/simulated/floor/plating/snow/plating/turfpack/cryogaia,
+/turf/simulated/floor/plating/snow/turfpack/cryogaia,
 /area/borealis2/outdoors/grounds)
 "qEt" = (
 /obj/structure/table/standard,
@@ -41894,7 +41894,7 @@
 	dir = 8
 	},
 /obj/structure/trailblazer/yellow,
-/turf/simulated/floor/plating/snow/plating/turfpack/cryogaia,
+/turf/simulated/floor/plating/snow/turfpack/cryogaia,
 /area/borealis2/outdoors/grounds)
 "qGR" = (
 /obj/structure/table/woodentable,
@@ -42171,7 +42171,7 @@
 /area/quartermaster)
 "qNg" = (
 /obj/machinery/atmospherics/pipe/simple/heat_exchanging,
-/turf/simulated/floor/plating/snow/plating/turfpack/cryogaia,
+/turf/simulated/floor/plating/snow/turfpack/cryogaia,
 /area/borealis2/outdoors/grounds)
 "qNr" = (
 /obj/structure/cable/green{
@@ -42679,7 +42679,7 @@
 	dir = 8
 	},
 /obj/effect/map_effect/perma_light,
-/turf/simulated/floor/plating/snow/plating,
+/turf/simulated/floor/plating/snow,
 /area/cryogaia/outpost/exploration_shed)
 "qXH" = (
 /obj/effect/floor_decal/borderfloorblack/corner{
@@ -43342,7 +43342,7 @@
 	locked = 1;
 	req_one_access = newlist()
 	},
-/turf/simulated/floor/plating/snow/plating,
+/turf/simulated/floor/plating/snow,
 /area/security/outpost)
 "rlM" = (
 /obj/effect/decal/cleanable/dirt,
@@ -43413,7 +43413,7 @@
 	pixel_x = 25;
 	pixel_y = -7
 	},
-/turf/simulated/floor/plating/snow/plating,
+/turf/simulated/floor/plating/snow,
 /area/hallway/secondary/exit)
 "rmH" = (
 /obj/structure/cable{
@@ -43992,7 +43992,7 @@
 /area/quartermaster/warehouse)
 "rzG" = (
 /obj/effect/floor_decal/industrial/warning/dust,
-/turf/simulated/floor/plating/snow/plating/turfpack/cryogaia,
+/turf/simulated/floor/plating/snow/turfpack/cryogaia,
 /area/borealis2/outdoors/grounds)
 "rzT" = (
 /obj/machinery/light/small{
@@ -44005,7 +44005,7 @@
 	dir = 1
 	},
 /obj/structure/railing,
-/turf/simulated/floor/plating/snow/plating/turfpack/cryogaia,
+/turf/simulated/floor/plating/snow/turfpack/cryogaia,
 /area/borealis2/outdoors/exterior)
 "rAn" = (
 /obj/machinery/computer/atmoscontrol{
@@ -44499,7 +44499,7 @@
 /area/crew_quarters/bar)
 "rLx" = (
 /obj/effect/shuttle_landmark/southern_cross/supply_station,
-/turf/simulated/floor/plating/snow/plating/turfpack/cryogaia,
+/turf/simulated/floor/plating/snow/turfpack/cryogaia,
 /area/borealis2/outdoors/grounds)
 "rLC" = (
 /obj/machinery/door/blast/regular{
@@ -44993,7 +44993,7 @@
 /obj/structure/railing{
 	dir = 8
 	},
-/turf/simulated/floor/plating/snow/plating/turfpack/cryogaia,
+/turf/simulated/floor/plating/snow/turfpack/cryogaia,
 /area/borealis2/outdoors/grounds)
 "rUK" = (
 /obj/effect/floor_decal/corner/red{
@@ -45725,7 +45725,7 @@
 /obj/structure/railing{
 	dir = 4
 	},
-/turf/simulated/floor/plating/snow/plating/turfpack/cryogaia,
+/turf/simulated/floor/plating/snow/turfpack/cryogaia,
 /area/borealis2/outdoors/grounds/power)
 "skG" = (
 /obj/structure/cable/green{
@@ -46724,7 +46724,7 @@
 /obj/machinery/door/airlock/glass_external{
 	req_one_access = list()
 	},
-/turf/simulated/floor/plating/snow/plating,
+/turf/simulated/floor/plating/snow,
 /area/cryogaia/outpost/checkpoint)
 "sDK" = (
 /obj/effect/floor_decal/industrial/outline/yellow,
@@ -46794,14 +46794,14 @@
 /obj/structure/railing{
 	dir = 4
 	},
-/turf/simulated/floor/plating/snow/plating/turfpack/cryogaia,
+/turf/simulated/floor/plating/snow/turfpack/cryogaia,
 /area/borealis2/outdoors/grounds)
 "sEG" = (
 /obj/effect/floor_decal/rust,
 /obj/machinery/light/small{
 	dir = 8
 	},
-/turf/simulated/floor/plating/snow/plating,
+/turf/simulated/floor/plating/snow,
 /area/cryogaia/outpost/exploration_shed)
 "sER" = (
 /obj/effect/floor_decal/industrial/warning{
@@ -47475,7 +47475,7 @@
 /obj/effect/floor_decal/snow/floor/edges{
 	dir = 1
 	},
-/turf/simulated/floor/plating/snow/plating/turfpack/cryogaia,
+/turf/simulated/floor/plating/snow/turfpack/cryogaia,
 /area/borealis2/outdoors/grounds)
 "sWe" = (
 /obj/structure/flora/pottedplant{
@@ -48085,7 +48085,7 @@
 /obj/effect/floor_decal/industrial/warning/dust{
 	dir = 8
 	},
-/turf/simulated/floor/plating/snow/plating/turfpack/cryogaia,
+/turf/simulated/floor/plating/snow/turfpack/cryogaia,
 /area/borealis2/outdoors/exterior)
 "tjw" = (
 /obj/structure/cable{
@@ -48649,7 +48649,7 @@
 /obj/structure/railing{
 	dir = 4
 	},
-/turf/simulated/floor/plating/snow/plating/turfpack/cryogaia,
+/turf/simulated/floor/plating/snow/turfpack/cryogaia,
 /area/borealis2/outdoors/grounds/power)
 "twJ" = (
 /turf/simulated/open,
@@ -49493,7 +49493,7 @@
 /obj/machinery/atmospherics/pipe/simple/visible/supply{
 	dir = 4
 	},
-/turf/simulated/floor/plating/snow/plating/turfpack/cryogaia,
+/turf/simulated/floor/plating/snow/turfpack/cryogaia,
 /area/borealis2/outdoors/grounds/power)
 "tMF" = (
 /obj/structure/sign/directions/security{
@@ -50086,7 +50086,7 @@
 	c_tag = "Wilderness Checkpoint - Interior";
 	dir = 4
 	},
-/turf/simulated/floor/plating/snow/plating/turfpack/cryogaia,
+/turf/simulated/floor/plating/snow/turfpack/cryogaia,
 /area/borealis2/outdoors/grounds)
 "tZL" = (
 /obj/machinery/hologram/holopad,
@@ -50347,7 +50347,7 @@
 	health = 25;
 	name = "Reinforced Grille"
 	},
-/turf/simulated/floor/plating/snow/plating/turfpack/cryogaia,
+/turf/simulated/floor/plating/snow/turfpack/cryogaia,
 /area/security/armoury)
 "ufA" = (
 /obj/structure/cable/green{
@@ -50572,7 +50572,7 @@
 /area/rnd/research/testingrange)
 "umU" = (
 /obj/structure/stairs/spawner/west,
-/turf/simulated/floor/plating/snow/plating/turfpack/cryogaia,
+/turf/simulated/floor/plating/snow/turfpack/cryogaia,
 /area/borealis2/outdoors/grounds)
 "uni" = (
 /obj/structure/grille,
@@ -51183,7 +51183,7 @@
 /area/borealis2/outdoors/grounds)
 "uDm" = (
 /obj/effect/landmark/teleplumb_exit,
-/turf/simulated/floor/plating/snow/plating/turfpack/cryogaia,
+/turf/simulated/floor/plating/snow/turfpack/cryogaia,
 /area/borealis2/outdoors/exterior)
 "uDs" = (
 /obj/effect/floor_decal/spline/fancy/wood{
@@ -51485,7 +51485,7 @@
 /obj/structure/cable/green{
 	icon_state = "0-8"
 	},
-/turf/simulated/floor/plating/snow/plating,
+/turf/simulated/floor/plating/snow,
 /area/cryogaia/outpost/exploration_shed)
 "uKf" = (
 /obj/structure/cable{
@@ -51555,7 +51555,7 @@
 	c_tag = "Emergency Ejection Port - Interior Wall";
 	dir = 1
 	},
-/turf/simulated/floor/plating/snow/plating/turfpack/cryogaia,
+/turf/simulated/floor/plating/snow/turfpack/cryogaia,
 /area/borealis2/outdoors/grounds)
 "uMt" = (
 /obj/structure/cable/green{
@@ -53069,7 +53069,7 @@
 /obj/effect/floor_decal/industrial/warning/dust/corner{
 	dir = 4
 	},
-/turf/simulated/floor/plating/snow/plating/turfpack/cryogaia,
+/turf/simulated/floor/plating/snow/turfpack/cryogaia,
 /area/borealis2/outdoors/grounds)
 "vtz" = (
 /turf/simulated/wall,
@@ -53390,7 +53390,7 @@
 /obj/structure/cable/green{
 	icon_state = "0-8"
 	},
-/turf/simulated/floor/plating/snow/plating/turfpack/cryogaia,
+/turf/simulated/floor/plating/snow/turfpack/cryogaia,
 /area/borealis2/outdoors/grounds/power)
 "vBI" = (
 /obj/machinery/computer/operating{
@@ -53886,7 +53886,7 @@
 /obj/machinery/atmospherics/pipe/simple/visible/supply{
 	dir = 5
 	},
-/turf/simulated/floor/plating/snow/plating/turfpack/cryogaia,
+/turf/simulated/floor/plating/snow/turfpack/cryogaia,
 /area/borealis2/outdoors/grounds/power)
 "vMB" = (
 /obj/structure/cable/green{
@@ -54121,7 +54121,7 @@
 /obj/effect/floor_decal/industrial/warning/dust{
 	dir = 8
 	},
-/turf/simulated/floor/plating/snow/plating/turfpack/cryogaia,
+/turf/simulated/floor/plating/snow/turfpack/cryogaia,
 /area/borealis2/outdoors/grounds)
 "vRw" = (
 /obj/structure/table/rack/shelf,
@@ -55519,7 +55519,7 @@
 	pixel_x = 25;
 	pixel_y = 7
 	},
-/turf/simulated/floor/plating/snow/plating,
+/turf/simulated/floor/plating/snow,
 /area/hallway/secondary/exit)
 "wsz" = (
 /obj/structure/table/standard,
@@ -55718,7 +55718,7 @@
 /obj/effect/floor_decal/industrial/warning/dust{
 	dir = 1
 	},
-/turf/simulated/floor/plating/snow/plating/turfpack/cryogaia,
+/turf/simulated/floor/plating/snow/turfpack/cryogaia,
 /area/borealis2/outdoors/grounds)
 "wwW" = (
 /obj/item/stool/padded,
@@ -56300,7 +56300,7 @@
 /turf/simulated/floor/plating,
 /area/maintenance/research_starboard)
 "wHV" = (
-/turf/simulated/floor/plating/snow/plating/turfpack/cryogaia,
+/turf/simulated/floor/plating/snow/turfpack/cryogaia,
 /area/borealis2/outdoors/exterior)
 "wIi" = (
 /obj/machinery/atmospherics/unary/vent_scrubber/on{
@@ -56405,7 +56405,7 @@
 /obj/structure/railing{
 	dir = 8
 	},
-/turf/simulated/floor/plating/snow/plating/turfpack/cryogaia,
+/turf/simulated/floor/plating/snow/turfpack/cryogaia,
 /area/borealis2/outdoors/grounds)
 "wJF" = (
 /obj/machinery/atmospherics/unary/outlet_injector{
@@ -56773,7 +56773,7 @@
 /obj/structure/railing{
 	flags = null
 	},
-/turf/simulated/floor/plating/snow/plating/turfpack/cryogaia,
+/turf/simulated/floor/plating/snow/turfpack/cryogaia,
 /area/borealis2/outdoors/grounds)
 "wPa" = (
 /obj/structure/window/reinforced{
@@ -57152,7 +57152,7 @@
 /area/storage/tech)
 "xae" = (
 /obj/effect/floor_decal/snow/floor/surround,
-/turf/simulated/floor/plating/snow/plating/turfpack/cryogaia,
+/turf/simulated/floor/plating/snow/turfpack/cryogaia,
 /area/borealis2/outdoors/grounds)
 "xaf" = (
 /obj/machinery/computer/security/telescreen{
@@ -57316,7 +57316,7 @@
 /obj/effect/floor_decal/snow/floor/surround{
 	dir = 1
 	},
-/turf/simulated/floor/plating/snow/plating/turfpack/cryogaia,
+/turf/simulated/floor/plating/snow/turfpack/cryogaia,
 /area/borealis2/outdoors/grounds)
 "xdq" = (
 /obj/machinery/holosign/bar{
@@ -57823,7 +57823,7 @@
 /obj/effect/floor_decal/industrial/warning/dust{
 	dir = 9
 	},
-/turf/simulated/floor/plating/snow/plating/turfpack/cryogaia,
+/turf/simulated/floor/plating/snow/turfpack/cryogaia,
 /area/borealis2/outdoors/grounds)
 "xod" = (
 /obj/structure/cable{
@@ -58343,7 +58343,7 @@
 /obj/machinery/door/airlock/glass_external{
 	req_one_access = list()
 	},
-/turf/simulated/floor/plating/snow/plating,
+/turf/simulated/floor/plating/snow,
 /area/cryogaia/outpost/tower/northeast)
 "xyF" = (
 /obj/structure/cable/green{
@@ -58782,7 +58782,7 @@
 	pixel_y = -25;
 	req_one_access = newlist()
 	},
-/turf/simulated/floor/plating/snow/plating,
+/turf/simulated/floor/plating/snow,
 /area/engineering/hallway)
 "xIY" = (
 /obj/structure/cable{
@@ -58867,7 +58867,7 @@
 /obj/machinery/atmospherics/pipe/simple/heat_exchanging{
 	dir = 6
 	},
-/turf/simulated/floor/plating/snow/plating/turfpack/cryogaia,
+/turf/simulated/floor/plating/snow/turfpack/cryogaia,
 /area/borealis2/outdoors/grounds)
 "xKQ" = (
 /turf/simulated/floor/wood,
@@ -59406,7 +59406,7 @@
 /area/bridge_hallway)
 "xVE" = (
 /obj/structure/lattice,
-/turf/simulated/floor/plating/snow/plating/turfpack/cryogaia,
+/turf/simulated/floor/plating/snow/turfpack/cryogaia,
 /area/borealis2/outdoors/grounds)
 "xVH" = (
 /obj/machinery/computer/security/wooden_tv,
@@ -60024,7 +60024,7 @@
 	dir = 1
 	},
 /obj/effect/floor_decal/snow/floor/surround,
-/turf/simulated/floor/plating/snow/plating/turfpack/cryogaia,
+/turf/simulated/floor/plating/snow/turfpack/cryogaia,
 /area/borealis2/outdoors/grounds)
 "yhh" = (
 /obj/structure/table/standard,
