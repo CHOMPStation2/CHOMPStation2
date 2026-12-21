@@ -2192,36 +2192,6 @@
 	},
 /turf/simulated/floor/wood,
 /area/crew_quarters/sleep/cetus/jrdorm1)
-"aet" = (
-/obj/structure/micro_tunnel/random{
-	dir = 1
-	},
-/turf/simulated/floor/outdoors/rocks/cetus,
-/area/crew_quarters/cetus/atrium/primary)
-"aeu" = (
-/obj/machinery/light/spot{
-	dir = 4
-	},
-/turf/simulated/open,
-/area/crew_quarters/cetus/atrium/primary)
-"aev" = (
-/obj/structure/railing/overhang/grey{
-	dir = 1
-	},
-/turf/simulated/floor/outdoors/rocks/cetus,
-/area/crew_quarters/cetus/atrium/primary)
-"aew" = (
-/obj/structure/railing/overhang/grey{
-	dir = 1
-	},
-/obj/structure/railing/overhang/grey{
-	dir = 4
-	},
-/obj/structure/railing/overhang/grey{
-	dir = 4
-	},
-/turf/simulated/floor/outdoors/rocks/cetus,
-/area/crew_quarters/cetus/atrium/primary)
 "aeH" = (
 /obj/machinery/hologram/holopad,
 /obj/effect/floor_decal/corner/blue/bordercorner,
@@ -19332,6 +19302,12 @@
 "fTk" = (
 /turf/simulated/wall/r_wall,
 /area/expoutpost/stationshuttle)
+"fTl" = (
+/obj/machinery/light/spot{
+	dir = 4
+	},
+/turf/simulated/open,
+/area/crew_quarters/cetus/atrium/primary)
 "fTw" = (
 /obj/structure/disposalpipe/segment{
 	dir = 1;
@@ -39235,6 +39211,18 @@
 /obj/machinery/smartfridge/produce/persistent_lossy,
 /turf/simulated/wall,
 /area/hydroponics)
+"mOc" = (
+/obj/structure/railing/overhang/grey{
+	dir = 1
+	},
+/obj/structure/railing/overhang/grey{
+	dir = 4
+	},
+/obj/structure/railing/overhang/grey{
+	dir = 4
+	},
+/turf/simulated/floor/outdoors/rocks/cetus,
+/area/crew_quarters/cetus/atrium/primary)
 "mOh" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
@@ -61713,6 +61701,12 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
 /turf/simulated/floor/tiled/techfloor,
 /area/security/Wardens_Office)
+"unF" = (
+/obj/structure/micro_tunnel/random{
+	dir = 1
+	},
+/turf/simulated/floor/outdoors/rocks/cetus,
+/area/crew_quarters/cetus/atrium/primary)
 "unT" = (
 /obj/structure/disposalpipe/segment,
 /obj/machinery/light{
@@ -63483,6 +63477,12 @@
 	},
 /turf/simulated/floor/plating,
 /area/maintenance/cetus/twoap)
+"uQN" = (
+/obj/structure/railing/overhang/grey{
+	dir = 1
+	},
+/turf/simulated/floor/outdoors/rocks/cetus,
+/area/crew_quarters/cetus/atrium/primary)
 "uQS" = (
 /obj/structure/disposalpipe/segment{
 	dir = 4
@@ -110536,7 +110536,7 @@ qWu
 qWu
 qWu
 qWu
-aeu
+fTl
 tdd
 tdd
 vmM
@@ -111049,11 +111049,11 @@ wZn
 lvX
 mKC
 snK
-aev
+uQN
 iVK
 iVK
 iVK
-aet
+unF
 tdd
 iVK
 wKK
@@ -111307,7 +111307,7 @@ dAB
 aKg
 oHE
 fra
-aev
+uQN
 tdd
 tdd
 iVK
@@ -111565,7 +111565,7 @@ fKg
 nUb
 mTR
 nvC
-aew
+mOc
 gys
 gys
 gys
