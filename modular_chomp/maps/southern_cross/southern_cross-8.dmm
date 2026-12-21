@@ -2704,7 +2704,7 @@
 /area/shadekin)
 "bPm" = (
 /obj/structure/table/reinforced,
-/obj/machinery/librarycomp,
+/obj/machinery/librarycomp/checkin_out,
 /turf/simulated/shuttle/floor/red,
 /area/shuttle/administration)
 "bPF" = (
@@ -13769,7 +13769,7 @@
 /area/skipjack_station)
 "mhZ" = (
 /obj/structure/table/woodentable,
-/obj/machinery/librarycomp{
+/obj/machinery/librarycomp/checkin_out{
 	pixel_y = 6
 	},
 /turf/unsimulated/floor{

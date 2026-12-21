@@ -407,7 +407,7 @@
 /area/submap/intactemptyship)
 "UL" = (
 /obj/structure/table/woodentable,
-/obj/machinery/librarypubliccomp,
+/obj/machinery/librarycomp,
 /turf/simulated/shuttle/floor/purple,
 /area/submap/intactemptyship)
 "UW" = (
