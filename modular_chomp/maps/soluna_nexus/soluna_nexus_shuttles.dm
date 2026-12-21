@@ -60,3 +60,15 @@ ESCAPE_POD(13)
 ESCAPE_POD(14)
 
 #undef ESCAPE_POD
+
+// Disabled shuttles
+/datum/shuttle/autodock/ferry/trade
+	defer_initialisation = TRUE
+/datum/shuttle/autodock/ferry/specialops
+	defer_initialisation = TRUE
+/datum/shuttle/autodock/ferry/belter
+	defer_initialisation = TRUE
+/datum/shuttle/autodock/multi/heist
+	defer_initialisation = TRUE
+/datum/shuttle/autodock/multi/mercenary
+	defer_initialisation = TRUE
