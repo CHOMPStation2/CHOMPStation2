@@ -44498,7 +44498,7 @@
 /turf/simulated/floor/wood,
 /area/crew_quarters/bar)
 "rLx" = (
-/datum/shuttle/autodock/ferry/supply/cargo,
+/obj/effect/shuttle_landmark/southern_cross/supply_station,
 /turf/simulated/floor/plating/snow/plating/turfpack/cryogaia,
 /area/borealis2/outdoors/grounds)
 "rLC" = (
