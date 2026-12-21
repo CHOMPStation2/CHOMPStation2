@@ -7,7 +7,6 @@
 	// Map specific
 	#include "cryogaia_things.dm"
 	#include "cryogaia_areas.dm"
-	#include "cryogaia_shuttle_defs.dm"
 	#include "cryogaia_shuttles.dm"
 	#include "cryogaia_telecomms.dm"
 	#include "residential/_residential.dm"

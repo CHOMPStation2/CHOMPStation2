@@ -389,3 +389,74 @@ GLOBAL_LIST_EMPTY(station_waypoints) //Create global list for station waypoints,
 	tmp.pixel_x = skybox_offset_x
 	tmp.pixel_y = skybox_offset_y
 	return tmp
+
+
+// Overmap represetation of cryogaia
+/obj/effect/overmap/visitable/sector/cryogaia
+	name = "Borealis Majoris"
+	desc = "Home to coldness, and your workplace."
+	scanner_desc = @{"[i]Registration[/i]: NSB Cryogaia
+[i]Class[/i]: Installation
+[i]Transponder[/i]: Transmitting (CIV), NanoTrasen IFF
+[b]Notice[/b]: NanoTrasen Colony, authorized personnel only"}
+	base = TRUE
+	icon_state = "globe"
+	color = "#00AAFF"
+	initial_generic_waypoints = list(
+		"cryogaia_excursion_hangar",
+		"cryogaia_security_hangar"
+	)
+	//Despite not being in the multi-z complex, these levels are part of the overmap sector
+	extra_z_levels = list(
+		Z_NAME_ALIAS_SURFACE,
+		Z_NAME_ALIAS_SURFACE_WILDS
+	)
+
+	levels_for_distress = list()
+
+/obj/effect/overmap/visitable/sector/cryogaia/Crossed(atom/movable/AM)
+	. = ..()
+	announce_atc(AM,going = FALSE)
+
+/obj/effect/overmap/visitable/sector/cryogaia/Uncrossed(atom/movable/AM)
+	. = ..()
+	announce_atc(AM,going = TRUE)
+
+/obj/effect/overmap/visitable/sector/cryogaia/announce_atc(var/atom/movable/AM, going = FALSE)
+	if(istype(AM, /obj/effect/overmap/visitable/ship/simplemob))
+		if(world.time < mob_announce_cooldown)
+			return
+		else
+			mob_announce_cooldown = world.time + 5 MINUTES
+	var/message = "Sensor contact for vessel '[AM.name]' has [going ? "left" : "entered"] ATC control area."
+	//For landables, we need to see if their shuttle is cloaked
+	if(istype(AM, /obj/effect/overmap/visitable/ship/landable))
+		var/obj/effect/overmap/visitable/ship/landable/SL = AM //Phew
+		var/datum/shuttle/autodock/multi/shuttle = SSshuttles.shuttles[SL.shuttle]
+		if(!istype(shuttle) || !shuttle.cloaked) //Not a multishuttle (the only kind that can cloak) or not cloaked
+			SSatc.msg(message)
+
+	//For ships, it's safe to assume they're big enough to not be sneaky
+	else if(istype(AM, /obj/effect/overmap/visitable/ship))
+		SSatc.msg(message)
+
+/obj/effect/overmap/visitable/sector/cryogaia/get_space_zlevels()
+	return list() //None!
+
+/obj/effect/overmap/visitable/sector/virgo3b/announce_atc(var/atom/movable/AM, going = FALSE)
+	if(istype(AM, /obj/effect/overmap/visitable/ship/simplemob))
+		if(world.time < mob_announce_cooldown)
+			return
+		else
+			mob_announce_cooldown = world.time + 5 MINUTES
+	var/message = "Sensor contact for vessel '[AM.name]' has [going ? "left" : "entered"] ATC control area."
+	//For landables, we need to see if their shuttle is cloaked
+	if(istype(AM, /obj/effect/overmap/visitable/ship/landable))
+		var/obj/effect/overmap/visitable/ship/landable/SL = AM //Phew
+		var/datum/shuttle/autodock/multi/shuttle = SSshuttles.shuttles[SL.shuttle]
+		if(!istype(shuttle) || !shuttle.cloaked) //Not a multishuttle (the only kind that can cloak) or not cloaked
+			SSatc.msg(message)
+
+	//For ships, it's safe to assume they're big enough to not be sneaky
+	else if(istype(AM, /obj/effect/overmap/visitable/ship))
+		SSatc.msg(message)
