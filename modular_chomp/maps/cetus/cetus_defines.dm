@@ -3,7 +3,6 @@
 	full_name = "Cetus Station"
 	path = "cetus"
 
-
 	lobby_screens = list('modular_chomp/html/lobby/chompstation.webp')
 	id_hud_icons = 'icons/mob/hud_jobs_vr.dmi'
 
@@ -77,7 +76,7 @@
 	unit_test_exempt_areas = list(/area/ninja_dojo, /area/shuttle/ninja, /area/thirddeck/roof, /area/hallway/secondary/entry/D2/arrivals, /area/asteroid/cetus, /area/asteroid/cetus/d1, /area/asteroid/cetus/d1/jr, /area/asteroid/cetus/d2, /area/asteroid/cetus/d2/jr, /area/asteroid/cetus/d3, /area/asteroid/cetus/d3/jr)
 	unit_test_exempt_from_atmos = list(/area/tcomm/chamber, /area/maintenance/cetus/mainsupport, /area/maintenance/cetus/auxsupport)
 
-	planet_datums_to_make = list(/datum/planet/sif) //This must be added to load maps at round start otherwise they will have weather or sun.
+	planet_datums_to_make = list(/datum/planet/sif, /datum/planet/thor, /datum/planet/tyr) //This must be added to load maps at round start otherwise they will have weather or sun.
 
 	unit_test_z_levels = list(
 		Z_LEVEL_CETUS_STATION_ONE,
@@ -94,7 +93,8 @@
 		list(Z_NAME_CETUS_TRANSIT),
 		list(Z_NAME_VR_WORLD_CH),
 		list(Z_NAME_FUELDEPOT_CH),
-		list(Z_NAME_CETUS_CASINO)
+		list(Z_NAME_PLANET_THOR_CH),
+		list(Z_NAME_PLANET_TYR_CH),
 		)
 
 	lateload_gateway = list(
@@ -155,7 +155,6 @@
 /datum/map_z_level/cetus_lateload/New(datum/map/map, mapZ)
 	z = mapZ
 	return ..(map)
-
 
 
 // For making the 4-in-1 holomap, we calculate some offsets
@@ -262,7 +261,7 @@
 	name = Z_NAME_CETUS_TRANSIT
 	mappath = "modular_chomp/maps/cetus/cetus-8.dmm"
 	associated_map_datum = /datum/map_z_level/cetus_lateload/transit
-/*
+
 //Thor Z-Level
 /datum/map_z_level/cetus_lateload/thor
 	name = Z_NAME_PLANET_THOR_CH
@@ -280,8 +279,8 @@
 
 /datum/map_template/common_lateload/tyr
 	associated_map_datum = /datum/map_z_level/cetus_lateload/valley
-*/
 
+/* // Event Casino
 /datum/map_z_level/cetus_lateload/casino
 	name = Z_NAME_CETUS_CASINO
 	flags = MAP_LEVEL_CONTACT|MAP_LEVEL_PLAYER|MAP_LEVEL_SEALED|MAP_LEVEL_CONSOLES
@@ -291,3 +290,4 @@
 	name = Z_NAME_CETUS_CASINO
 	mappath = "modular_chomp/maps/event_maps/casinotest.dmm" //REPLACE WITH CASINO BEFORE MERGE
 	associated_map_datum = /datum/map_z_level/cetus_lateload/casino
+*/

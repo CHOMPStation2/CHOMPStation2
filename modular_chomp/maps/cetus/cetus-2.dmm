@@ -2183,28 +2183,6 @@
 	},
 /turf/simulated/floor/plating,
 /area/maintenance/cetus/twocargo)
-"adV" = (
-/obj/structure/railing,
-/obj/structure/railing{
-	dir = 4
-	},
-/turf/simulated/open,
-/area/crew_quarters/cetus/atrium/primary)
-"adW" = (
-/obj/effect/floor_decal/spline/fancy/wood{
-	dir = 10
-	},
-/turf/unsimulated/floor/fakesnow{
-	block_tele = 1;
-	blocks_nonghost_incorporeal = 1
-	},
-/area/crew_quarters/cetus/atrium/primary)
-"adX" = (
-/turf/unsimulated/wall{
-	block_tele = 1;
-	blocks_nonghost_incorporeal = 1
-	},
-/area/crew_quarters/cetus/atrium/primary)
 "adY" = (
 /obj/structure/undies_wardrobe{
 	anchored = 1
@@ -2214,169 +2192,35 @@
 	},
 /turf/simulated/floor/wood,
 /area/crew_quarters/sleep/cetus/jrdorm1)
-"adZ" = (
-/obj/machinery/door/blast/multi_tile/three_tile_hor{
-	id = "casinodoor"
+"aet" = (
+/obj/structure/micro_tunnel/random{
+	dir = 1
 	},
-/turf/unsimulated/floor/techfloor_grid{
-	block_tele = 1;
-	blocks_nonghost_incorporeal = 1
-	},
+/turf/simulated/floor/outdoors/rocks/cetus,
 /area/crew_quarters/cetus/atrium/primary)
-"aea" = (
-/turf/unsimulated/floor/techfloor_grid{
-	block_tele = 1;
-	blocks_nonghost_incorporeal = 1
-	},
-/area/crew_quarters/cetus/atrium/primary)
-"aeb" = (
-/obj/structure/railing{
-	dir = 4
-	},
-/obj/structure/railing,
-/turf/simulated/open,
-/area/crew_quarters/cetus/atrium/primary)
-"aec" = (
-/obj/machinery/door/blast/multi_tile/three_tile_ver{
-	id = "casinodoor"
-	},
-/turf/unsimulated/wall/fakeglass{
-	block_tele = 1;
-	blocks_nonghost_incorporeal = 1
-	},
-/area/crew_quarters/cetus/atrium/primary)
-"aed" = (
-/obj/machinery/gateway{
-	density = 0;
-	dir = 10
-	},
-/turf/unsimulated/floor/carpet/turcarpet{
-	block_tele = 1;
-	blocks_nonghost_incorporeal = 1
-	},
-/area/crew_quarters/cetus/atrium/primary)
-"aee" = (
-/obj/machinery/gateway,
-/turf/unsimulated/floor/carpet/turcarpet{
-	block_tele = 1;
-	blocks_nonghost_incorporeal = 1
-	},
-/area/crew_quarters/cetus/atrium/primary)
-"aef" = (
-/obj/machinery/gateway{
-	density = 0;
-	dir = 6
-	},
-/turf/unsimulated/floor/carpet/turcarpet{
-	block_tele = 1;
-	blocks_nonghost_incorporeal = 1
-	},
-/area/crew_quarters/cetus/atrium/primary)
-"aeg" = (
-/obj/structure/railing{
+"aeu" = (
+/obj/machinery/light/spot{
 	dir = 4
 	},
 /turf/simulated/open,
 /area/crew_quarters/cetus/atrium/primary)
-"aeh" = (
-/turf/unsimulated/wall/fakeglass2{
-	block_tele = 1;
-	blocks_nonghost_incorporeal = 1
+"aev" = (
+/obj/structure/railing/overhang/grey{
+	dir = 1
 	},
+/turf/simulated/floor/outdoors/rocks/cetus,
 /area/crew_quarters/cetus/atrium/primary)
-"aei" = (
-/obj/effect/simple_portal/coords/gateway_on{
-	dir = 8
+"aew" = (
+/obj/structure/railing/overhang/grey{
+	dir = 1
 	},
-/turf/unsimulated/floor/carpet/turcarpet{
-	block_tele = 1;
-	blocks_nonghost_incorporeal = 1
-	},
-/area/crew_quarters/cetus/atrium/primary)
-"aej" = (
-/obj/effect/simple_portal/linked/gateway{
-	portal_id = "casino"
-	},
-/obj/effect/map_effect/perma_light/gateway,
-/obj/effect/simple_portal/coords/old_sprite,
-/turf/unsimulated/floor/carpet/turcarpet{
-	block_tele = 1;
-	blocks_nonghost_incorporeal = 1
-	},
-/area/crew_quarters/cetus/atrium/primary)
-"aek" = (
-/obj/effect/simple_portal/coords/gateway_on{
+/obj/structure/railing/overhang/grey{
 	dir = 4
 	},
-/turf/unsimulated/floor/carpet/turcarpet{
-	block_tele = 1;
-	blocks_nonghost_incorporeal = 1
+/obj/structure/railing/overhang/grey{
+	dir = 4
 	},
-/area/crew_quarters/cetus/atrium/primary)
-"ael" = (
-/obj/structure/loot_pile/christmas_tree,
-/turf/unsimulated/floor/fakesnow{
-	block_tele = 1;
-	blocks_nonghost_incorporeal = 1
-	},
-/area/crew_quarters/cetus/atrium/primary)
-"aem" = (
-/turf/unsimulated/wall/fakeglass{
-	dir = 1;
-	block_tele = 1;
-	blocks_nonghost_incorporeal = 1
-	},
-/area/crew_quarters/cetus/atrium/primary)
-"aen" = (
-/obj/machinery/gateway{
-	dir = 9
-	},
-/turf/unsimulated/floor/carpet/turcarpet{
-	block_tele = 1;
-	blocks_nonghost_incorporeal = 1
-	},
-/area/crew_quarters/cetus/atrium/primary)
-"aeo" = (
-/obj/effect/simple_portal/coords/gateway_on{
-	dir = 1
-	},
-/turf/unsimulated/floor/carpet/turcarpet{
-	block_tele = 1;
-	blocks_nonghost_incorporeal = 1
-	},
-/area/crew_quarters/cetus/atrium/primary)
-"aep" = (
-/obj/machinery/gateway{
-	dir = 5
-	},
-/turf/unsimulated/floor/carpet/turcarpet{
-	block_tele = 1;
-	blocks_nonghost_incorporeal = 1
-	},
-/area/crew_quarters/cetus/atrium/primary)
-"aeq" = (
-/obj/machinery/door/blast/multi_tile/three_tile_hor{
-	id = "casinodoor"
-	},
-/turf/unsimulated/wall/fakeglass{
-	dir = 8;
-	block_tele = 1;
-	blocks_nonghost_incorporeal = 1
-	},
-/area/crew_quarters/cetus/atrium/primary)
-"aer" = (
-/turf/unsimulated/wall/fakeglass2{
-	block_tele = 1;
-	blocks_nonghost_incorporeal = 1;
-	dir = 1
-	},
-/area/crew_quarters/cetus/atrium/primary)
-"aes" = (
-/turf/unsimulated/wall/fakeglass{
-	dir = 4;
-	blocks_nonghost_incorporeal = 1;
-	block_tele = 1
-	},
+/turf/simulated/floor/outdoors/rocks/cetus,
 /area/crew_quarters/cetus/atrium/primary)
 "aeH" = (
 /obj/machinery/hologram/holopad,
@@ -21374,13 +21218,10 @@
 /turf/simulated/floor/tiled/milspec/raised,
 /area/expoutpost/stationshuttle)
 "gys" = (
-/obj/effect/floor_decal/spline/fancy/wood{
+/obj/structure/railing/overhang/grey{
 	dir = 4
 	},
-/turf/unsimulated/floor/fakesnow{
-	block_tele = 1;
-	blocks_nonghost_incorporeal = 1
-	},
+/turf/simulated/floor/outdoors/rocks/cetus,
 /area/crew_quarters/cetus/atrium/primary)
 "gyw" = (
 /obj/effect/floor_decal/carpet,
@@ -40398,6 +40239,7 @@
 /obj/structure/toilet/item{
 	dir = 8
 	},
+/obj/item/bikehorn/rubberducky/red,
 /obj/machinery/light/small{
 	dir = 4
 	},
@@ -53598,6 +53440,7 @@
 /obj/structure/toilet/item{
 	dir = 1
 	},
+/obj/item/bikehorn/rubberducky/pink,
 /obj/machinery/light/small,
 /obj/structure/disposalpipe/trunk{
 	dir = 1
@@ -58341,15 +58184,13 @@
 /turf/simulated/floor/plating,
 /area/hallway/secondary/entry/D2)
 "tdd" = (
-/turf/unsimulated/floor/fakesnow{
-	block_tele = 1;
-	blocks_nonghost_incorporeal = 1
-	},
+/turf/simulated/floor/outdoors/rocks/cetus,
 /area/crew_quarters/cetus/atrium/primary)
 "tdo" = (
 /obj/structure/toilet/item{
 	dir = 1
 	},
+/obj/item/bikehorn/rubberducky/white,
 /obj/machinery/light/small/fluorescent,
 /obj/structure/disposalpipe/trunk{
 	dir = 1
@@ -64755,11 +64596,8 @@
 /turf/simulated/floor/wood,
 /area/crew_quarters/cetus/cafeteriaf2)
 "vmM" = (
-/obj/effect/floor_decal/spline/fancy/wood,
-/turf/unsimulated/floor/fakesnow{
-	block_tele = 1;
-	blocks_nonghost_incorporeal = 1
-	},
+/obj/structure/railing/overhang/grey,
+/turf/simulated/floor/outdoors/rocks/cetus,
 /area/crew_quarters/cetus/atrium/primary)
 "vmP" = (
 /obj/structure/catwalk,
@@ -108637,7 +108475,7 @@ qWu
 qWu
 qWu
 qWu
-adV
+xDc
 cvK
 agq
 lZu
@@ -108890,12 +108728,12 @@ qWu
 qWu
 qWu
 qWu
-adX
-aem
-aeh
-aec
-adX
-jcK
+qWu
+qWu
+qWu
+qWu
+qWu
+xDc
 cvK
 agq
 hbU
@@ -109148,12 +108986,12 @@ qWu
 qWu
 qWu
 qWu
-aeq
-aen
-aei
-aed
-adZ
-jcK
+qWu
+qWu
+qWu
+qWu
+qWu
+xDc
 cvK
 nXa
 lkU
@@ -109406,12 +109244,12 @@ qWu
 qWu
 qWu
 qWu
-aer
-aeo
-aej
-aee
-aea
-jcK
+qWu
+qWu
+qWu
+qWu
+qWu
+xDc
 cvK
 bZU
 rOg
@@ -109664,12 +109502,12 @@ iVK
 qWu
 qWu
 qWu
-aes
-aep
-aek
-aef
-aea
-jcK
+qWu
+qWu
+qWu
+qWu
+qWu
+xDc
 cZd
 qwi
 wxW
@@ -109922,12 +109760,12 @@ tlY
 qWu
 qWu
 qWu
-adX
-aem
-aeh
-aec
-adX
-jcK
+qWu
+qWu
+qWu
+qWu
+qWu
+xDc
 wKK
 agq
 jvg
@@ -110183,9 +110021,9 @@ qWu
 qWu
 qWu
 qWu
-aeg
-aeb
-adW
+qWu
+qWu
+iVK
 wKK
 agq
 lZu
@@ -110439,9 +110277,9 @@ nCs
 qWu
 qWu
 qWu
-aeg
-aeb
-tdd
+qWu
+qWu
+qWu
 tdd
 vmM
 wKK
@@ -110696,9 +110534,9 @@ siH
 loe
 qWu
 qWu
-aeb
-tdd
-tdd
+qWu
+qWu
+aeu
 tdd
 tdd
 vmM
@@ -110953,11 +110791,11 @@ sdN
 sdN
 jwZ
 nvC
-adV
-tdd
-tdd
-tdd
-tdd
+qWu
+qWu
+qWu
+iVK
+iVK
 tdd
 vmM
 wKK
@@ -111211,13 +111049,13 @@ wZn
 lvX
 mKC
 snK
+aev
+iVK
+iVK
+iVK
+aet
 tdd
-tdd
-tdd
-ael
-tdd
-tdd
-vmM
+iVK
 wKK
 agq
 lZu
@@ -111469,12 +111307,12 @@ dAB
 aKg
 oHE
 fra
+aev
 tdd
 tdd
+iVK
 tdd
-tdd
-tdd
-tdd
+iVK
 ikE
 fhQ
 agq
@@ -111727,7 +111565,7 @@ fKg
 nUb
 mTR
 nvC
-gys
+aew
 gys
 gys
 gys
