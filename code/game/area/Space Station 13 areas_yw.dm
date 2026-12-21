@@ -1,3 +1,5 @@
+// This file should NOT contain any overrides, ONLY new areas!
+
 //Outdoors Area
 
 /area/borealis2
@@ -548,10 +550,6 @@
 	name = "\improper South Central Storage Hallway"
 	icon_state = "hallC1"
 
-/area/vacant/vacant_office
-	name = "\improper Abandoned Office"
-	icon_state = "vacant_site"
-
 /area/civilian/atrium
 	name = "\improper Atrium"
 	icon = 'icons/turf/areas.dmi'
@@ -567,11 +565,6 @@
 /area/civilian/atrium/upper
 	name = "\improper Upper Atrium"
 	icon_state = "atrium_upper"
-
-
-//area/vacant/vacant_office
-//	name = "\improper Abandoned Office"
-//	icon_state = "vacant_site"
 
 /area/crew_quarters/medmeeting
 	name = "\improper Medical Meeting Room"
@@ -595,7 +588,6 @@
 /area/quartermaster/disposals
 	name = "\improper Cargo - Disposals"
 	icon_state = "quart"
-
 
 /area/security/perma
 	name = "\improper Prison"

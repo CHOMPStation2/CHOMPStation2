@@ -23,8 +23,6 @@
 /area/shuttle/excursion
 	base_turf = /turf/space
 
-/area/shuttle/security
-	base_turf = /turf/space
 
 // Changes are name
 
