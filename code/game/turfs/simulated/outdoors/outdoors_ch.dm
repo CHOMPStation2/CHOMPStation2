@@ -107,3 +107,6 @@
 
 /obj/effect/step_trigger/teleporter/planetary_fall/sif/find_planet()
 	planet = GLOB.planet_sif
+
+/obj/effect/step_trigger/teleporter/planetary_fall/borealis2/find_planet()
+	planet = GLOB.planet_borealis2

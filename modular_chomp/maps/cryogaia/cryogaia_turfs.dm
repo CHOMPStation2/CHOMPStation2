@@ -164,52 +164,6 @@ CRYOGAIA_TURF_CREATE(/turf/simulated/mineral/floor)
 	update_icon()
 
 
-//Unsimulated
-/turf/unsimulated/mineral/cryogaia
-	blocks_air = TRUE
-
-
-//Sky stuff!
-// A simple turf to fake the appearance of flying.
-/turf/simulated/sky/borealis2
-	color = "#E0FFFF"
-
-/turf/simulated/sky/borealis2/Initialize()
-	. = ..()
-	set_light(2, 2, "#E0FFFF")
-
-/turf/simulated/sky/borealis2/north
-	dir = NORTH
-/turf/simulated/sky/borealis2/south
-	dir = SOUTH
-/turf/simulated/sky/borealis2/east
-	dir = EAST
-/turf/simulated/sky/borealis2/west
-	dir = WEST
-
-
-/turf/simulated/sky/borealis2/moving
-	icon_state = "sky_fast"
-/turf/simulated/sky/borealis2/moving/north
-	dir = NORTH
-/turf/simulated/sky/borealis2/moving/south
-	dir = SOUTH
-/turf/simulated/sky/borealis2/moving/east
-	dir = EAST
-/turf/simulated/sky/borealis2/moving/west
-	dir = WEST
-
-
-/turf/simulated/sky/snowscroll
-	name = "snow transit"
-	icon = 'icons/turf/transit_vr.dmi'
-	icon_state = "snow_ns"
-
-/turf/simulated/sky/snowscroll/Initialize()
-	. = ..()
-	set_light(2, 2, "#E0FFFF")
-
-
 // Misc
 /area/mine/explored/cryogaia_wilds
 	name = "\improper cryogaia Wilderness Outer Perimeter"

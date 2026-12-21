@@ -98,6 +98,10 @@
 	icon_state = "smartfridge"
 	name = "Advanced storage"
 
+
+/obj/effect/landmark/map_data/borealis2
+    height = 3 //Height marker. Provides the map with knowledge of how many z levels connecting below.
+
 /obj/cryogaia_away_spawner
 	name = "RENAME ME, JERK"
 	desc = "Spawns the mobs!"
