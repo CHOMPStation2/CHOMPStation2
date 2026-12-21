@@ -337,7 +337,9 @@
 
 /area/mine/unexplored/lower_rock
 	name = "Unexplored Underground rock"
-	icon_state = "explored"
+
+/area/mine/explored/lower_rock
+	name = "Underground rock"
 
 //Medical stuff
 /area/medical/medbaylower
@@ -497,8 +499,16 @@
 	name = "Blue Sergal"
 	icon_state = "amaint"
 
+/area/rnd/outpost/hallway
+	name = "\improper Toxins Hallway"
+	icon_state = "toxmix"
+
 /area/rnd/outpost/toxinsworkshop
 	name = "\improper Research Outpost Toxins Workshop"
+	icon_state = "toxtest"
+
+/area/rnd/outpost/launch
+	name = "\improper Research Toxins Launch Room"
 	icon_state = "toxtest"
 
 /area/rnd/phoronics

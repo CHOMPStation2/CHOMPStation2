@@ -12236,7 +12236,7 @@
 	dir = 1
 	},
 /turf/simulated/floor,
-/area/maintenance/substation/atmospheric)
+/area/maintenance/substation/atmospherics)
 "deP" = (
 /obj/structure/cable/green{
 	icon_state = "4-8"
@@ -13812,7 +13812,7 @@
 	RCon_tag = "Atmospherics Substation Bypass"
 	},
 /turf/simulated/floor,
-/area/maintenance/substation/atmospheric)
+/area/maintenance/substation/atmospherics)
 "ejj" = (
 /obj/structure/cable/green{
 	icon_state = "4-8"
@@ -14598,7 +14598,7 @@
 	icon_state = "1-2"
 	},
 /turf/simulated/floor,
-/area/maintenance/substation/atmospheric)
+/area/maintenance/substation/atmospherics)
 "eJn" = (
 /turf/simulated/wall/r_wall,
 /area/maintenance/dorm)
@@ -14957,7 +14957,7 @@
 	icon_state = "1-4"
 	},
 /turf/simulated/floor,
-/area/maintenance/substation/atmospheric)
+/area/maintenance/substation/atmospherics)
 "eVX" = (
 /obj/machinery/door/firedoor/glass,
 /obj/machinery/door/airlock/glass{
@@ -16035,7 +16035,7 @@
 	icon_state = "6-10"
 	},
 /turf/simulated/floor,
-/area/maintenance/substation/atmospheric)
+/area/maintenance/substation/atmospherics)
 "fPe" = (
 /obj/machinery/atmospherics/unary/outlet_injector{
 	dir = 1;
@@ -17853,7 +17853,7 @@
 	icon_state = "1-2"
 	},
 /turf/simulated/floor,
-/area/maintenance/substation/atmospheric)
+/area/maintenance/substation/atmospherics)
 "gZE" = (
 /obj/effect/decal/cleanable/dirt,
 /obj/random/junk,
@@ -18059,7 +18059,7 @@
 	icon_state = "2-8"
 	},
 /turf/simulated/floor,
-/area/maintenance/substation/atmospheric)
+/area/maintenance/substation/atmospherics)
 "heT" = (
 /obj/structure/cable/green{
 	icon_state = "4-8"
@@ -21385,7 +21385,7 @@
 	icon_state = "1-2"
 	},
 /turf/simulated/floor,
-/area/maintenance/substation/atmospheric)
+/area/maintenance/substation/atmospherics)
 "jii" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 4
@@ -21799,7 +21799,7 @@
 	RCon_tag = "Substation - Atmospherics"
 	},
 /turf/simulated/floor,
-/area/maintenance/substation/atmospheric)
+/area/maintenance/substation/atmospherics)
 "jxN" = (
 /obj/machinery/light/small{
 	dir = 1
@@ -29551,7 +29551,7 @@
 	icon_state = "4-9"
 	},
 /turf/simulated/floor,
-/area/maintenance/substation/atmospheric)
+/area/maintenance/substation/atmospherics)
 "ouP" = (
 /obj/effect/floor_decal/techfloor{
 	dir = 4
@@ -32528,7 +32528,7 @@
 /area/maintenance/medical_lower)
 "qhG" = (
 /turf/simulated/wall/r_wall,
-/area/maintenance/substation/atmospheric)
+/area/maintenance/substation/atmospherics)
 "qhT" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
@@ -32969,7 +32969,7 @@
 /area/chapel/main)
 "qxR" = (
 /turf/simulated/wall,
-/area/maintenance/substation/atmospheric)
+/area/maintenance/substation/atmospherics)
 "qzn" = (
 /obj/machinery/atmospherics/pipe/simple/visible/yellow{
 	dir = 9
@@ -43732,7 +43732,7 @@
 	icon_state = "1-2"
 	},
 /turf/simulated/floor,
-/area/maintenance/substation/atmospheric)
+/area/maintenance/substation/atmospherics)
 "xzT" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 4

@@ -23,13 +23,9 @@
 /area/shuttle/excursion
 	base_turf = /turf/space
 
-
-// Changes are name
+// Changes area names
 
 /area/mine/unexplored/underdark
-	name = "Underground rock"
-
-/area/mine/explored/lower_rock
 	name = "Underground rock"
 
 /area/rnd/storage
