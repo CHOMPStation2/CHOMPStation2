@@ -536,7 +536,7 @@
 	},
 /area/survivalpod)
 "aiW" = (
-/obj/item/card/id/casino/both,
+/obj/item/card/id/casino/b0oth,
 /turf/simulated/fitness{
 	icon_state = "vault"
 	},

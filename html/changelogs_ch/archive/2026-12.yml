@@ -132,3 +132,18 @@
   Will, Kash:
   - refactor: Complete tgui rebuild of library computers
   - code_imp: SSpersistence support for books if no DB is enabled
+2026-12-20:
+  Cerami:
+  - rscadd: AR Icon for telecomms specialist
+  Guti:
+  - bugfix: Fixes blood being donated through the medical stand not counting towards
+      the round goal
+2026-12-21:
+  CHOMPStation2StaffMirrorBot:
+  - server: Improve Lighting underlay handling.
+  - rscadd: Add a lighting test map.
+  - bugfix: ammo UI duplicating on hand swap
+  - balance: absorbed peeps don't get announced on the radio when departing
+  Poojawa:
+  - admin: add BugHunter rank which is only given +DEBUG flag and nothing else, for
+      provisional non-staff to be able to assist in runtime resolutions.

@@ -8,9 +8,9 @@
 
 	access = list(160)
 
-/obj/item/card/id/casino/both
+/obj/item/card/id/casino/booth
 	name = "casino both id"
-	desc = "An ID card for an employee of the golden goose casino with extra access to prize both."
+	desc = "An ID card for an employee of the golden goose casino with extra access to prize booth."
 	access = list(160, 200)
 
 /obj/item/card/id/casino/medical
