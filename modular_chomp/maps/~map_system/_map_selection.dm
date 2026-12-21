@@ -6,7 +6,7 @@
 /*********************/
 
 #define USE_MAP_SOUTHERN_CROSS
-//#define USE_MAP_CETUS
+// #define USE_MAP_CETUS
 // #define USE_MAP_SOLUNA_NEXUS
 // #define USE_MAP_RELIC_BASE
 
