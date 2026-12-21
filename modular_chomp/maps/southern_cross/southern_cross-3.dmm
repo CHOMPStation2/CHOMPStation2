@@ -1795,6 +1795,17 @@
 /obj/structure/disposalpipe/segment,
 /turf/simulated/floor/tiled/monotile,
 /area/hallway/primary/seconddeck/apcenter)
+"adq" = (
+/obj/machinery/door/firedoor/border_only,
+/obj/machinery/door/airlock/glass_security{
+	id_tag = "BrigFoyer";
+	layer = 2.8;
+	name = "Security Wing";
+	req_access = list(63);
+	req_one_access = null
+	},
+/turf/simulated/floor/plating,
+/area/security/security_hallway)
 "adr" = (
 /obj/machinery/door/airlock/glass{
 	name = "Central Access"
@@ -9918,9 +9929,11 @@
 /obj/machinery/door/firedoor/glass,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
-/obj/effect/wingrille_spawn/reinforced,
 /obj/structure/disposalpipe/segment,
-/turf/simulated/floor/plating,
+/obj/machinery/door/airlock/glass{
+	name = "Central Access"
+	},
+/turf/simulated/floor/tiled/steel_grid,
 /area/hallway/primary/seconddeck/fpcenter)
 "aAZ" = (
 /obj/effect/floor_decal/steeldecal/steel_decals4{
@@ -17053,7 +17066,6 @@
 /turf/simulated/floor/tiled,
 /area/hallway/primary/seconddeck/port)
 "aZk" = (
-/obj/effect/wingrille_spawn/reinforced,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 4
 	},
@@ -17064,7 +17076,10 @@
 	dir = 4
 	},
 /obj/machinery/door/firedoor/glass,
-/turf/simulated/floor/plating,
+/obj/machinery/door/airlock/glass{
+	name = "Central Access"
+	},
+/turf/simulated/floor/tiled/steel_grid,
 /area/hallway/primary/seconddeck/port)
 "aZm" = (
 /obj/structure/cable{
@@ -18343,9 +18358,11 @@
 /obj/machinery/door/firedoor/glass,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
-/obj/effect/wingrille_spawn/reinforced,
 /obj/structure/disposalpipe/segment,
-/turf/simulated/floor/plating,
+/obj/machinery/door/airlock/glass{
+	name = "Central Access"
+	},
+/turf/simulated/floor/tiled/steel_grid,
 /area/hallway/primary/seconddeck/ascenter)
 "bdq" = (
 /obj/machinery/atmospherics/unary/vent_scrubber/on{
@@ -21437,7 +21454,6 @@
 "bmP" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
-/obj/machinery/light,
 /obj/structure/disposalpipe/segment,
 /obj/structure/cable{
 	icon_state = "1-2"
@@ -22339,7 +22355,6 @@
 /turf/simulated/floor/tiled,
 /area/crew_quarters/bar)
 "bpE" = (
-/obj/effect/wingrille_spawn/reinforced,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
 /obj/machinery/door/firedoor/glass,
@@ -22347,7 +22362,10 @@
 /obj/structure/cable{
 	icon_state = "1-2"
 	},
-/turf/simulated/floor/plating,
+/obj/machinery/door/airlock/glass{
+	name = "Central Access"
+	},
+/turf/simulated/floor/tiled/steel_grid,
 /area/hallway/primary/seconddeck/aft)
 "bpF" = (
 /obj/structure/cable{
@@ -23246,11 +23264,13 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 4
 	},
-/obj/effect/wingrille_spawn/reinforced,
 /obj/structure/disposalpipe/segment{
 	dir = 4
 	},
-/turf/simulated/floor/plating,
+/obj/machinery/door/airlock/glass{
+	name = "Central Access"
+	},
+/turf/simulated/floor/tiled/steel_grid,
 /area/hallway/primary/seconddeck/apcenter)
 "bsP" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
@@ -25572,9 +25592,6 @@
 /obj/structure/cable/green{
 	icon_state = "4-8"
 	},
-/obj/structure/cable/green{
-	icon_state = "2-4"
-	},
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 4
 	},
@@ -27217,20 +27234,6 @@
 	},
 /obj/effect/floor_decal/steeldecal/steel_decals4{
 	dir = 5
-	},
-/obj/structure/disposalpipe/segment{
-	dir = 4
-	},
-/turf/simulated/floor/tiled,
-/area/security/security_hallway)
-"bEo" = (
-/obj/structure/cable/green{
-	icon_state = "1-2"
-	},
-/obj/effect/floor_decal/borderfloor/corner,
-/obj/effect/floor_decal/corner/red/bordercorner,
-/obj/machinery/atmospherics/unary/vent_scrubber/on{
-	dir = 1
 	},
 /obj/structure/disposalpipe/segment{
 	dir = 4
@@ -34104,9 +34107,12 @@
 /turf/simulated/floor/lino,
 /area/security/detectives_office)
 "cdq" = (
-/obj/effect/wingrille_spawn/reinforced,
 /obj/machinery/door/firedoor/glass,
 /obj/structure/disposalpipe/segment,
+/obj/machinery/door/airlock/glass_security{
+	name = "Security Lobby";
+	req_one_access = null
+	},
 /turf/simulated/floor/plating,
 /area/security/lobby)
 "cdr" = (
@@ -35532,11 +35538,13 @@
 /obj/machinery/door/firedoor/glass,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
-/obj/effect/wingrille_spawn/reinforced,
 /obj/structure/cable/green{
 	icon_state = "1-2"
 	},
-/turf/simulated/floor/plating,
+/obj/machinery/door/airlock/glass{
+	name = "Central Access"
+	},
+/turf/simulated/floor/tiled/steel_grid,
 /area/hallway/primary/seconddeck/aft)
 "chE" = (
 /obj/structure/noticeboard/airlock,
@@ -41435,11 +41443,13 @@
 /turf/simulated/floor/plating,
 /area/maintenance/engineering)
 "cCb" = (
-/obj/effect/wingrille_spawn/reinforced,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
 /obj/machinery/door/firedoor/glass,
 /obj/structure/disposalpipe/segment,
+/obj/machinery/door/airlock/glass{
+	name = "Central Access"
+	},
 /turf/simulated/floor/plating,
 /area/hallway/primary/seconddeck/fore)
 "cCe" = (
@@ -42023,9 +42033,11 @@
 /area/engineering/hallway/atmos_hallway)
 "cDw" = (
 /obj/machinery/door/firedoor/border_only,
-/obj/effect/wingrille_spawn/reinforced,
 /obj/structure/disposalpipe/segment,
-/turf/simulated/floor/plating,
+/obj/machinery/door/airlock/glass{
+	name = "Engineering Access"
+	},
+/turf/simulated/floor/tiled/steel_grid,
 /area/engineering/foyer)
 "cDz" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
@@ -50031,7 +50043,7 @@
 /area/medical/foyer)
 "gAK" = (
 /obj/structure/table/woodentable,
-/obj/machinery/librarycomp,
+/obj/machinery/librarycomp/checkin_out,
 /obj/machinery/light{
 	dir = 1
 	},
@@ -55781,11 +55793,13 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 4
 	},
-/obj/effect/wingrille_spawn/reinforced,
 /obj/structure/disposalpipe/segment{
 	dir = 4
 	},
-/turf/simulated/floor/plating,
+/obj/machinery/door/airlock/glass{
+	name = "Central Access"
+	},
+/turf/simulated/floor/tiled/steel_grid,
 /area/hallway/primary/seconddeck/fscenter)
 "jEf" = (
 /obj/machinery/alarm{
@@ -55935,11 +55949,13 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 4
 	},
-/obj/effect/wingrille_spawn/reinforced,
 /obj/structure/disposalpipe/segment{
 	dir = 4
 	},
-/turf/simulated/floor/plating,
+/obj/machinery/door/airlock/glass{
+	name = "Central Access"
+	},
+/turf/simulated/floor/tiled/steel_grid,
 /area/hallway/primary/seconddeck/fscenter)
 "jHH" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
@@ -65770,8 +65786,10 @@
 /area/medical/medbay)
 "puY" = (
 /obj/machinery/door/firedoor/border_only,
-/obj/effect/wingrille_spawn/reinforced,
 /obj/structure/disposalpipe/segment,
+/obj/machinery/door/airlock/glass{
+	name = "Research Access"
+	},
 /turf/simulated/floor/plating,
 /area/rnd/research_foyer)
 "pvD" = (
@@ -66461,11 +66479,13 @@
 /turf/simulated/floor/plating,
 /area/maintenance/research_medical)
 "pOp" = (
-/obj/effect/wingrille_spawn/reinforced,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /obj/machinery/door/firedoor/glass,
-/turf/simulated/floor/plating,
+/obj/machinery/door/airlock/glass{
+	name = "Central Access"
+	},
+/turf/simulated/floor/tiled/steel_grid,
 /area/hallway/primary/seconddeck/dockhallway)
 "pOA" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/red{
@@ -70117,11 +70137,13 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /obj/machinery/atmospherics/pipe/simple/hidden,
-/obj/effect/wingrille_spawn/reinforced,
 /obj/structure/cable{
 	icon_state = "1-2"
 	},
-/turf/simulated/floor/plating,
+/obj/machinery/door/airlock/glass{
+	name = "Dock"
+	},
+/turf/simulated/floor/tiled/steel_grid,
 /area/hallway/secondary/entry/D2)
 "sbL" = (
 /obj/structure/lattice,
@@ -70319,8 +70341,10 @@
 /obj/structure/cable{
 	icon_state = "1-2"
 	},
-/obj/effect/wingrille_spawn/reinforced,
-/turf/simulated/floor/plating,
+/obj/machinery/door/airlock/glass{
+	name = "Central Access"
+	},
+/turf/simulated/floor/tiled/steel_grid,
 /area/hallway/primary/seconddeck/fpcenter)
 "sfv" = (
 /obj/machinery/floodlight,
@@ -73050,7 +73074,6 @@
 /turf/simulated/floor/plating,
 /area/maintenance/cargo)
 "tYj" = (
-/obj/effect/wingrille_spawn/reinforced,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 4
 	},
@@ -73058,7 +73081,10 @@
 	dir = 4
 	},
 /obj/machinery/door/firedoor/glass,
-/turf/simulated/floor/plating,
+/obj/machinery/door/airlock/glass{
+	name = "Engineering Access"
+	},
+/turf/simulated/floor/tiled/steel_grid,
 /area/hallway/primary/seconddeck/port)
 "tYk" = (
 /turf/simulated/wall/r_wall,
@@ -73298,7 +73324,6 @@
 /turf/simulated/floor/tiled,
 /area/hallway/primary/seconddeck/ascenter)
 "ufg" = (
-/obj/effect/wingrille_spawn/reinforced,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 4
 	},
@@ -73312,6 +73337,9 @@
 /obj/structure/disposalpipe/segment{
 	dir = 4
 	},
+/obj/machinery/door/airlock/glass{
+	name = "Central Access"
+	},
 /turf/simulated/floor/plating,
 /area/hallway/primary/seconddeck/starboard)
 "ufk" = (
@@ -73323,9 +73351,6 @@
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 4
-	},
-/obj/machinery/light{
-	dir = 8
 	},
 /obj/structure/disposalpipe/segment{
 	dir = 4
@@ -73390,9 +73415,11 @@
 /obj/structure/cable{
 	icon_state = "4-8"
 	},
-/obj/effect/wingrille_spawn/reinforced,
 /obj/structure/disposalpipe/segment{
 	dir = 4
+	},
+/obj/machinery/door/airlock/glass{
+	name = "Central Access"
 	},
 /turf/simulated/floor/plating,
 /area/hallway/primary/seconddeck/starboard)
@@ -73543,7 +73570,6 @@
 /turf/simulated/floor/wood/alt/parquet,
 /area/library)
 "uiI" = (
-/obj/effect/wingrille_spawn/reinforced,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 4
 	},
@@ -73554,6 +73580,9 @@
 	icon_state = "4-8"
 	},
 /obj/machinery/door/firedoor/glass,
+/obj/machinery/door/airlock/glass{
+	name = "Central Access"
+	},
 /turf/simulated/floor/plating,
 /area/hallway/primary/seconddeck/starboard)
 "ujd" = (
@@ -113949,8 +113978,8 @@ bac
 bri
 buS
 byS
-bEo
-bJl
+bEf
+adq
 bPV
 bSK
 bVH

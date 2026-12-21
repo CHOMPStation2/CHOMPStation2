@@ -7326,7 +7326,7 @@
 /area/centcom/security)
 "ivf" = (
 /obj/structure/table/reinforced,
-/obj/machinery/librarycomp,
+/obj/machinery/librarycomp/checkin_out,
 /turf/simulated/shuttle/floor/red,
 /area/shuttle/administration/centcom)
 "ivA" = (
@@ -17037,7 +17037,7 @@
 /area/centcom/evac)
 "sPf" = (
 /obj/structure/table/woodentable,
-/obj/machinery/librarycomp{
+/obj/machinery/librarycomp/checkin_out{
 	pixel_y = 6
 	},
 /turf/unsimulated/floor{

@@ -11928,7 +11928,7 @@
 /turf/simulated/shuttle/plating/skipjack,
 /area/template_noop)
 "gSr" = (
-/obj/machinery/librarycomp,
+/obj/machinery/librarycomp/checkin_out,
 /obj/structure/table/wooden_reinforced,
 /turf/simulated/floor/wood,
 /area/template_noop)
@@ -31969,7 +31969,7 @@
 	},
 /area/survivalpod/superpose/ScienceShip)
 "ukX" = (
-/obj/machinery/librarycomp,
+/obj/machinery/librarycomp/checkin_out,
 /obj/item/flame/candle/candelabra/everburn{
 	anchored = 1;
 	pixel_y = 32

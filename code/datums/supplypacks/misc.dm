@@ -48,6 +48,7 @@
 			/obj/item/toy/plushie/mouse,
 			/obj/item/toy/plushie/kitten,
 			/obj/item/toy/plushie/lizard,
+			/obj/item/toy/plushie/awakened,
 			/obj/item/toy/plushie/spider,
 			/obj/item/toy/plushie/farwa,
 			/obj/item/toy/plushie/corgi,
@@ -77,7 +78,6 @@
 			/obj/item/toy/plushie/squid/orange,
 			/obj/item/toy/plushie/squid/yellow,
 			/obj/item/toy/plushie/squid/pink,
-			//VOREStation Add Start
 			/obj/item/toy/plushie/lizardplushie/kobold,
 			/obj/item/toy/plushie/slimeplushie,
 			/obj/item/toy/plushie/box,
