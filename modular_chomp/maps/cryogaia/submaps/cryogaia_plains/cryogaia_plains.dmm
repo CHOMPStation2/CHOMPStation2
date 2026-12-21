@@ -1,7 +1,7 @@
 //MAP CONVERTED BY dmm2tgm.py THIS HEADER COMMENT PREVENTS RECONVERSION, DO NOT REMOVE
 "b" = (
 /mob/living/simple_mob/animal/passive/gaslamp/snow,
-/turf/simulated/floor/outdoors/snow/snow/snow2/cryogaia,
+/turf/simulated/floor/outdoors/snow/turfpack/cryogaia,
 /area/cryogaia/outpost/exploration_plains)
 "d" = (
 /turf/unsimulated/mineral,
@@ -22,7 +22,7 @@
 /area/mine/unexplored/cryogaia_wilds)
 "n" = (
 /obj/structure/flora/tree/pine,
-/turf/simulated/floor/outdoors/snow/snow/snow2/cryogaia,
+/turf/simulated/floor/outdoors/snow/turfpack/cryogaia,
 /area/cryogaia/outpost/exploration_plains)
 "o" = (
 /obj/effect/floor_decal/rust,
@@ -50,14 +50,14 @@
 /turf/unsimulated/wall/planetary/borealis2,
 /area/mine/explored/cryogaia_wilds)
 "x" = (
-/turf/simulated/floor/outdoors/snow/snow/snow2/cryogaia,
+/turf/simulated/floor/outdoors/snow/turfpack/cryogaia,
 /area/cryogaia/outpost/exploration_plains)
 "z" = (
 /turf/simulated/floor/outdoors/snow/plating/cryogaia,
 /area/cryogaia/outpost/exploration_plains)
 "B" = (
 /obj/structure/flora/tree/winter1,
-/turf/simulated/floor/outdoors/snow/snow/snow2/cryogaia,
+/turf/simulated/floor/outdoors/snow/turfpack/cryogaia,
 /area/cryogaia/outpost/exploration_plains)
 "D" = (
 /turf/simulated/mineral/cryogaia,
@@ -111,7 +111,7 @@
 /area/mine/explored)
 "R" = (
 /obj/structure/flora/tree/winter,
-/turf/simulated/floor/outdoors/snow/snow/snow2/cryogaia,
+/turf/simulated/floor/outdoors/snow/turfpack/cryogaia,
 /area/cryogaia/outpost/exploration_plains)
 "U" = (
 /turf/simulated/mineral/cryogaia,
@@ -125,11 +125,11 @@
 /area/cryogaia/outpost/exploration_shed)
 "W" = (
 /mob/living/simple_mob/animal/space/goose/virgo3b,
-/turf/simulated/floor/outdoors/snow/snow/snow2/cryogaia,
+/turf/simulated/floor/outdoors/snow/turfpack/cryogaia,
 /area/cryogaia/outpost/exploration_plains)
 "Y" = (
 /obj/structure/flora/tree/dead,
-/turf/simulated/floor/outdoors/snow/snow/snow2/cryogaia,
+/turf/simulated/floor/outdoors/snow/turfpack/cryogaia,
 /area/cryogaia/outpost/exploration_plains)
 "Z" = (
 /turf/unsimulated/mineral,

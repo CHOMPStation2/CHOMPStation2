@@ -1,7 +1,5 @@
 //Simulated
 CRYOGAIA_TURF_CREATE(/turf/simulated/open)
-/turf/simulated/open/cryogaia
-	CRYOGAIA_SET_ATMOS
 
 CRYOGAIA_TURF_CREATE(/turf/simulated/floor)
 
@@ -47,6 +45,15 @@ CRYOGAIA_TURF_CREATE(/turf/simulated/floor/outdoors/dirt)
 	icon_state = "asteroid"
 
 CRYOGAIA_TURF_CREATE(/turf/simulated/floor/outdoors/grass/sif)
+
+// Use older snow icons for the snow
+/turf/simulated/floor/snow
+	name = "heavy snow"
+	icon_state = "snow_old"
+
+/turf/simulated/floor/snow/snow2
+	name = "snow"
+	icon_state = "snow"
 
 //a set of 'covered' outdoor tiles. can be used as shelter from storms and the inside of the caves.
 /turf/simulated/floor/outdoors/snow/snow/cryogaia/covered
