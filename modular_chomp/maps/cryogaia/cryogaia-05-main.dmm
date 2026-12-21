@@ -2102,7 +2102,7 @@
 	},
 /obj/machinery/atmospherics/unary/vent_pump/siphon/on/atmos/relief,
 /turf/simulated/floor/tiled/white,
-/area/medical/autoresleeving)
+/area/medical/Autoresleeving)
 "aOG" = (
 /obj/random/maintenance/cargo,
 /turf/simulated/floor/plating,
@@ -4676,7 +4676,7 @@
 /obj/machinery/disposal/deliveryChute,
 /obj/structure/plasticflaps,
 /turf/simulated/floor/tiled/white,
-/area/medical/autoresleeving)
+/area/medical/Autoresleeving)
 "bPr" = (
 /obj/effect/floor_decal/corner/blue{
 	dir = 6
@@ -8696,7 +8696,7 @@
 "drU" = (
 /obj/structure/disposalpipe/segment,
 /turf/simulated/wall,
-/area/medical/autoresleeving)
+/area/medical/Autoresleeving)
 "drV" = (
 /obj/structure/table/reinforced,
 /obj/item/clipboard,
@@ -12670,7 +12670,7 @@
 	dir = 8
 	},
 /turf/simulated/floor/tiled/white,
-/area/medical/autoresleeving)
+/area/medical/Autoresleeving)
 "fbU" = (
 /obj/structure/cable/green{
 	icon_state = "0-8"
@@ -13434,7 +13434,7 @@
 	dir = 6
 	},
 /turf/simulated/floor/tiled/white,
-/area/medical/autoresleeving)
+/area/medical/Autoresleeving)
 "fro" = (
 /obj/structure/cable/green{
 	icon_state = "1-2"
@@ -16600,7 +16600,7 @@
 /area/bridge)
 "gAO" = (
 /turf/simulated/wall,
-/area/medical/autoresleeving)
+/area/medical/Autoresleeving)
 "gBv" = (
 /obj/effect/floor_decal/corner/paleblue/full,
 /obj/structure/disposalpipe/segment{
@@ -18910,7 +18910,7 @@
 	dir = 9
 	},
 /turf/simulated/floor/tiled/white,
-/area/medical/autoresleeving)
+/area/medical/Autoresleeving)
 "hyT" = (
 /obj/machinery/body_scanconsole,
 /turf/simulated/floor/tiled/white,
@@ -19322,7 +19322,7 @@
 	},
 /obj/machinery/vending/loadout/uniform,
 /turf/simulated/floor/tiled/white,
-/area/medical/autoresleeving)
+/area/medical/Autoresleeving)
 "hHN" = (
 /obj/structure/table/glass,
 /obj/machinery/atmospherics/unary/vent_pump/on{
@@ -20008,7 +20008,7 @@
 	dir = 5
 	},
 /turf/simulated/floor/tiled/white,
-/area/medical/autoresleeving)
+/area/medical/Autoresleeving)
 "hVF" = (
 /obj/structure/disposalpipe/segment{
 	dir = 4
@@ -29021,7 +29021,7 @@
 	dir = 4
 	},
 /turf/simulated/floor/tiled/white,
-/area/medical/autoresleeving)
+/area/medical/Autoresleeving)
 "lJK" = (
 /obj/machinery/camera/network/command{
 	c_tag = "Colony Director's office North"
@@ -30863,7 +30863,7 @@
 	dir = 1
 	},
 /turf/simulated/floor/tiled/white,
-/area/medical/autoresleeving)
+/area/medical/Autoresleeving)
 "mtF" = (
 /obj/structure/cable{
 	icon_state = "4-8"
@@ -33353,7 +33353,7 @@
 /area/civilian/atrium/central)
 "nkt" = (
 /turf/simulated/floor/tiled/white,
-/area/medical/autoresleeving)
+/area/medical/Autoresleeving)
 "nkD" = (
 /obj/effect/decal/cleanable/blood/oil,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
@@ -34666,7 +34666,7 @@
 	dir = 8
 	},
 /turf/simulated/floor/tiled/white,
-/area/medical/autoresleeving)
+/area/medical/Autoresleeving)
 "nLW" = (
 /obj/structure/closet/secure_closet/freezer/fridge,
 /obj/item/radio/intercom{
@@ -40223,7 +40223,7 @@
 "pXu" = (
 /obj/machinery/stationboiler_radiator,
 /turf/simulated/floor/tiled/white,
-/area/medical/autoresleeving)
+/area/medical/Autoresleeving)
 "pXB" = (
 /obj/machinery/atmospherics/binary/passive_gate/on{
 	dir = 4
@@ -40438,7 +40438,7 @@
 	req_one_access = list(5)
 	},
 /turf/simulated/floor/tiled,
-/area/medical/autoresleeving)
+/area/medical/Autoresleeving)
 "qdm" = (
 /obj/effect/floor_decal/corner/grey/diagonal,
 /obj/structure/disposalpipe/segment{
@@ -46675,7 +46675,7 @@
 	},
 /obj/machinery/light,
 /turf/simulated/floor/tiled/white,
-/area/medical/autoresleeving)
+/area/medical/Autoresleeving)
 "sDh" = (
 /obj/item/stool/padded,
 /obj/machinery/vending/wallmed1{
@@ -49947,7 +49947,7 @@
 	pixel_x = -24
 	},
 /turf/simulated/floor/tiled/white,
-/area/medical/autoresleeving)
+/area/medical/Autoresleeving)
 "tVe" = (
 /obj/machinery/atmospherics/unary/vent_pump/siphon/on/atmos/relief{
 	dir = 4
@@ -54242,7 +54242,7 @@
 	},
 /obj/machinery/transhuman/autoresleever,
 /turf/simulated/floor/tiled/white,
-/area/medical/autoresleeving)
+/area/medical/Autoresleeving)
 "vTM" = (
 /obj/structure/railing{
 	dir = 8
