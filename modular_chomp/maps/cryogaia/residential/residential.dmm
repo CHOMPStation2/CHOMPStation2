@@ -7698,7 +7698,7 @@
 /obj/machinery/door/airlock/silver{
 	name = "Kitchen"
 	},
-/turf/simulated/floor/wood/cryogaia,
+/turf/simulated/floor/wood/turfpack/cryogaia,
 /area/residential/room13)
 "Yn" = (
 /obj/machinery/power/apc{

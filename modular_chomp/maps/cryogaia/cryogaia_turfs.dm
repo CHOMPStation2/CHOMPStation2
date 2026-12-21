@@ -1,50 +1,7 @@
-//Simulated
-CRYOGAIA_TURF_CREATE(/turf/simulated/open)
-
-CRYOGAIA_TURF_CREATE(/turf/simulated/floor)
-
-/turf/simulated/floor/cryogaia_indoors
-	CRYOGAIA_SET_ATMOS
-/turf/simulated/floor/cryogaia_indoors/update_graphic(list/graphic_add = null, list/graphic_remove = null)
-	return 0
-
-CRYOGAIA_TURF_CREATE(/turf/simulated/floor/outdoors/snow/snow)
-CRYOGAIA_TURF_CREATE(/turf/simulated/floor/outdoors/snow/snow/snow2)
-CRYOGAIA_TURF_CREATE(/turf/simulated/floor/outdoors/snow/gravsnow)
-
-CRYOGAIA_TURF_CREATE(/turf/simulated/floor/outdoors/snow/plating)
-CRYOGAIA_TURF_CREATE(/turf/simulated/floor/outdoors/snow/plating/drift)
-CRYOGAIA_TURF_CREATE(/turf/simulated/floor/outdoors/rocks)
-CRYOGAIA_TURF_CREATE(/turf/simulated/floor/plating/snow/plating)
-CRYOGAIA_TURF_CREATE(/turf/simulated/floor/tiled/cryogaia)
-CRYOGAIA_TURF_CREATE(/turf/simulated/floor/tiled/old_tile/gray)
-
-CRYOGAIA_TURF_CREATE(/turf/simulated/floor/outdoors/rocks)
-CRYOGAIA_TURF_CREATE(/turf/simulated/floor/outdoors/mud)
-CRYOGAIA_TURF_CREATE(/turf/simulated/floor/outdoors/snow)
-CRYOGAIA_TURF_CREATE(/turf/simulated/floor/water)
-CRYOGAIA_TURF_CREATE(/turf/simulated/floor/water/contaminated)
-CRYOGAIA_TURF_CREATE(/turf/simulated/floor/water/deep)
-CRYOGAIA_TURF_CREATE(/turf/simulated/floor/wood)
-CRYOGAIA_TURF_CREATE(/turf/simulated/floor/plating/external)
-CRYOGAIA_TURF_CREATE(/turf/simulated/floor/tiled/external)
-CRYOGAIA_TURF_CREATE(/turf/simulated/shuttle/floor)
-CRYOGAIA_TURF_CREATE(/turf/simulated/floor/outdoors/grass/sif/forest)
-CRYOGAIA_TURF_CREATE(/turf/simulated/floor/tiled/white)
-CRYOGAIA_TURF_CREATE(/turf/simulated/floor/carpet/sblucarpet)
-CRYOGAIA_TURF_CREATE(/turf/simulated/floor/tiled/old_tile/green)
-CRYOGAIA_TURF_CREATE(/turf/simulated/floor/tiled/old_tile/white)
-CRYOGAIA_TURF_CREATE(/turf/simulated/floor/tiled)
-CRYOGAIA_TURF_CREATE(/turf/simulated/floor/carpet/turcarpet)
-CRYOGAIA_TURF_CREATE(/turf/simulated/floor/greengrid)
-CRYOGAIA_TURF_CREATE(/turf/simulated/floor/outdoors/dirt)
-
-CRYOGAIA_TURF_CREATE(/turf/simulated/floor/outdoors/dirt)
+//Use more barebones dirt
 /turf/simulated/floor/outdoors/dirt
 	icon = 'icons/turf/flooring/asteroid.dmi'
 	icon_state = "asteroid"
-
-CRYOGAIA_TURF_CREATE(/turf/simulated/floor/outdoors/grass/sif)
 
 // Use older snow icons for the snow
 /turf/simulated/floor/snow
@@ -55,33 +12,8 @@ CRYOGAIA_TURF_CREATE(/turf/simulated/floor/outdoors/grass/sif)
 	name = "snow"
 	icon_state = "snow"
 
-//a set of 'covered' outdoor tiles. can be used as shelter from storms and the inside of the caves.
-/turf/simulated/floor/outdoors/snow/snow/cryogaia/covered
-	outdoors = 0
-
-/turf/simulated/floor/outdoors/snow/snow/snow2/cryogaia/covered
-	outdoors = 0
-
-/turf/simulated/floor/outdoors/snow/gravsnow/cryogaia/covered
-	outdoors = 0
-
-/turf/simulated/floor/reinforced/cryogaia
-	name = "hangar hatch"
-	desc = "A heavily reinforced hangar access point. It doesn't look like it'll open easily."
-	outdoors = 1
-	CRYOGAIA_SET_ATMOS
-
-/turf/simulated/floor/tiled/old_tile/gray/cryogaia
-	CRYOGAIA_SET_ATMOS
-
-/turf/simulated/floor/shuttle/black
-	icon = 'icons/turf/shuttle_white.dmi'
-	icon_state = "floor_black"
-
-CRYOGAIA_TURF_CREATE(/turf/simulated/mineral)
-CRYOGAIA_TURF_CREATE(/turf/simulated/mineral/floor)
-	//This proc is responsible for ore generation on surface turfs
-/turf/simulated/mineral/cryogaia/make_ore(rare_ore)
+//This proc is responsible for ore generation on surface turfs
+/turf/simulated/mineral/turfpack/cryogaia/make_ore(rare_ore)
 	if(mineral || ignore_mapgen)
 		return
 	var/mineral_name
@@ -114,7 +46,7 @@ CRYOGAIA_TURF_CREATE(/turf/simulated/mineral/floor)
 		UpdateMineral()
 	update_icon()
 
-/turf/simulated/mineral/cryogaia/rich/make_ore(rare_ore)
+/turf/simulated/mineral/turfpack/cryogaia/rich/make_ore(rare_ore)
 	if(mineral || ignore_mapgen)
 		return
 	var/mineral_name

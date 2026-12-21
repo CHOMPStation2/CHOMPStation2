@@ -39,7 +39,7 @@
 /area/mine/unexplored/underdark)
 "ak" = (
 /obj/machinery/door/airlock/maintenance/cargo,
-/turf/simulated/floor/cryogaia,
+/turf/simulated/floor/turfpack/cryogaia,
 /area/mine/unexplored/underdark)
 "al" = (
 /obj/machinery/light/small{

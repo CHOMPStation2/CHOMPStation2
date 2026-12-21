@@ -1,7 +1,7 @@
 //MAP CONVERTED BY dmm2tgm.py THIS HEADER COMMENT PREVENTS RECONVERSION, DO NOT REMOVE
 "a" = (
 /obj/effect/floor_decal/rust,
-/turf/simulated/floor/cryogaia,
+/turf/simulated/floor/turfpack/cryogaia,
 /area/mine/explored/underdark)
 "b" = (
 /turf/simulated/wall/iron,
@@ -16,13 +16,13 @@
 /obj/effect/floor_decal/rust,
 /obj/structure/closet/crate/mimic/cointoss,
 /obj/random/underdark,
-/turf/simulated/floor/cryogaia,
+/turf/simulated/floor/turfpack/cryogaia,
 /area/mine/explored/underdark)
 "f" = (
 /obj/effect/floor_decal/rust,
 /obj/structure/closet/crate/mimic/safe,
 /obj/random/underdark/uncertain,
-/turf/simulated/floor/cryogaia,
+/turf/simulated/floor/turfpack/cryogaia,
 /area/mine/explored/underdark)
 
 (1,1,1) = {"

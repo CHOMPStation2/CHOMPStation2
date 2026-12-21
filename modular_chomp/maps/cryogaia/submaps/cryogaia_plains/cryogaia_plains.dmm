@@ -7,7 +7,7 @@
 /turf/unsimulated/mineral,
 /area/mine/explored)
 "f" = (
-/turf/simulated/mineral/cryogaia,
+/turf/simulated/mineral/turfpack/cryogaia,
 /area/mine/explored)
 "g" = (
 /obj/effect/floor_decal/rust,
@@ -15,7 +15,7 @@
 /turf/simulated/floor/plating/snow/plating,
 /area/cryogaia/outpost/exploration_shed)
 "h" = (
-/turf/simulated/mineral/cryogaia,
+/turf/simulated/mineral/turfpack/cryogaia,
 /area/mine/unexplored)
 "k" = (
 /turf/unsimulated/wall/planetary/borealis2,
@@ -44,7 +44,7 @@
 	pixel_x = -25;
 	pixel_y = 1
 	},
-/turf/simulated/floor/outdoors/snow/plating/cryogaia,
+/turf/simulated/floor/outdoors/snow/plating/turfpack/cryogaia,
 /area/cryogaia/outpost/exploration_plains)
 "w" = (
 /turf/unsimulated/wall/planetary/borealis2,
@@ -53,14 +53,14 @@
 /turf/simulated/floor/outdoors/snow/turfpack/cryogaia,
 /area/cryogaia/outpost/exploration_plains)
 "z" = (
-/turf/simulated/floor/outdoors/snow/plating/cryogaia,
+/turf/simulated/floor/outdoors/snow/plating/turfpack/cryogaia,
 /area/cryogaia/outpost/exploration_plains)
 "B" = (
 /obj/structure/flora/tree/winter1,
 /turf/simulated/floor/outdoors/snow/turfpack/cryogaia,
 /area/cryogaia/outpost/exploration_plains)
 "D" = (
-/turf/simulated/mineral/cryogaia,
+/turf/simulated/mineral/turfpack/cryogaia,
 /area/mine/unexplored/cryogaia_wilds)
 "E" = (
 /obj/effect/floor_decal/rust,
@@ -107,14 +107,14 @@
 /turf/unsimulated/wall/planetary/borealis2,
 /area/mine/explored)
 "O" = (
-/turf/simulated/mineral/cryogaia/rich,
+/turf/simulated/mineral/turfpack/cryogaia/rich,
 /area/mine/explored)
 "R" = (
 /obj/structure/flora/tree/winter,
 /turf/simulated/floor/outdoors/snow/turfpack/cryogaia,
 /area/cryogaia/outpost/exploration_plains)
 "U" = (
-/turf/simulated/mineral/cryogaia,
+/turf/simulated/mineral/turfpack/cryogaia,
 /area/mine/explored/cryogaia_wilds)
 "V" = (
 /obj/effect/floor_decal/rust,
