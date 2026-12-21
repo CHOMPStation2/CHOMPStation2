@@ -679,7 +679,7 @@
 
 /area/shuttle/residential
 	name = "\improper Residential Shuttle"
-	base_turf = /turf/simulated/floor/outdoors/snow/plating/cryogaia
+	base_turf = /turf/simulated/floor/outdoors/snow/plating/turfpack/cryogaia
 
 /area/residential/room1
 	name = "\improper Residential - Room 1"

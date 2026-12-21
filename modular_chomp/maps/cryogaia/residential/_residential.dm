@@ -36,7 +36,7 @@
 	name = "NSB Cryogaia"
 	landmark_tag = "residential_station"
 	docking_controller = "residential_shuttle_station"
-	base_turf = /turf/simulated/floor/outdoors/snow/plating/cryogaia
+	base_turf = /turf/simulated/floor/outdoors/snow/plating/turfpack/cryogaia
 	base_area = /area/borealis2/outdoors/grounds
 	special_dock_targets = list("Residential Shuttle" = "residential_shuttle_docking_left")
 
