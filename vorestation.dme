@@ -2383,11 +2383,8 @@
 #include "code\modules\admin\spawn_panel\spawn_handling.dm"
 #include "code\modules\admin\spawn_panel\spawn_panel.dm"
 #include "code\modules\admin\verb_datums\_admin_verb_datum.dm"
-<<<<<<< HEAD
 #include "code\modules\admin\verbs\admin_ch.dm"
-=======
 #include "code\modules\admin\verbs\admin_verb_panel.dm"
->>>>>>> 636b24e7f2 (Updates ADMIN_VERB, adds GAME_VERB and adds admin verb panel (#19950))
 #include "code\modules\admin\verbs\adminfun.dm"
 #include "code\modules\admin\verbs\admingame.dm"
 #include "code\modules\admin\verbs\adminjump.dm"
