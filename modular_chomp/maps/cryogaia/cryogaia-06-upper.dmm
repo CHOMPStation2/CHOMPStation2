@@ -2887,9 +2887,15 @@
 /obj/machinery/stationboiler_radiator{
 	dir = 8
 	},
-/obj/effect/mapping_helpers/airlock/access/any/service/pilot,
-/obj/effect/mapping_helpers/airlock/access/any/away/command,
-/obj/effect/mapping_helpers/airlock/access/any/away/general,
+/obj/effect/mapping_helpers/airlock/access/any/service/pilot{
+	apply_to_windoors = 1
+	},
+/obj/effect/mapping_helpers/airlock/access/any/away/command{
+	apply_to_windoors = 1
+	},
+/obj/effect/mapping_helpers/airlock/access/any/away/general{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/steel_grid,
 /area/cryogaia/station/explorer_prep)
 "gL" = (
@@ -2908,9 +2914,15 @@
 /obj/machinery/stationboiler_radiator{
 	dir = 8
 	},
-/obj/effect/mapping_helpers/airlock/access/any/service/pilot,
-/obj/effect/mapping_helpers/airlock/access/any/away/command,
-/obj/effect/mapping_helpers/airlock/access/any/away/general,
+/obj/effect/mapping_helpers/airlock/access/any/service/pilot{
+	apply_to_windoors = 1
+	},
+/obj/effect/mapping_helpers/airlock/access/any/away/command{
+	apply_to_windoors = 1
+	},
+/obj/effect/mapping_helpers/airlock/access/any/away/general{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/steel_grid,
 /area/cryogaia/station/explorer_prep)
 "gN" = (
@@ -2950,7 +2962,9 @@
 	dir = 2;
 	req_access = null
 	},
-/obj/effect/mapping_helpers/airlock/access/any/service/pilot,
+/obj/effect/mapping_helpers/airlock/access/any/service/pilot{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/steel_grid,
 /area/cryogaia/station/explorer_prep)
 "gR" = (

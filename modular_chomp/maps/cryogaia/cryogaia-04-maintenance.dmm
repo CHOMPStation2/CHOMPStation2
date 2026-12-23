@@ -35199,7 +35199,9 @@
 	name = "Cafe Shutters"
 	},
 /obj/effect/mapping_helpers/airlock/access/any/service/kitchen,
-/obj/effect/mapping_helpers/airlock/access/any/service/bar,
+/obj/effect/mapping_helpers/airlock/access/any/service/bar{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/white,
 /area/crew_quarters/coffee_shop)
 "rXU" = (
@@ -35240,7 +35242,9 @@
 /obj/machinery/door/firedoor/glass,
 /obj/machinery/door/window/westright,
 /obj/effect/mapping_helpers/airlock/access/any/service/hydroponics,
-/obj/effect/mapping_helpers/airlock/access/any/service/kitchen,
+/obj/effect/mapping_helpers/airlock/access/any/service/kitchen{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled,
 /area/hydroponics)
 "rZl" = (

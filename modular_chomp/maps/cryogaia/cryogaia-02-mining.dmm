@@ -213,7 +213,9 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/yellow{
 	dir = 6
 	},
-/obj/effect/mapping_helpers/airlock/access/any/science/xenoarch,
+/obj/effect/mapping_helpers/airlock/access/any/science/xenoarch{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/white,
 /area/outpost/research/analysis)
 "at" = (
@@ -3025,7 +3027,9 @@
 	name = "Containment Pen";
 	req_access = null
 	},
-/obj/effect/mapping_helpers/airlock/access/any/science/research,
+/obj/effect/mapping_helpers/airlock/access/any/science/research{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/reinforced,
 /area/rnd/xenobiology/secure)
 "gG" = (
@@ -3162,7 +3166,9 @@
 	name = "Containment Pen";
 	req_access = null
 	},
-/obj/effect/mapping_helpers/airlock/access/any/science/research,
+/obj/effect/mapping_helpers/airlock/access/any/science/research{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/reinforced,
 /area/rnd/xenobiology/secure)
 "gU" = (
@@ -4079,7 +4085,9 @@
 /obj/machinery/stationboiler_radiator{
 	dir = 1
 	},
-/obj/effect/mapping_helpers/airlock/access/any/science/xenobio,
+/obj/effect/mapping_helpers/airlock/access/any/science/xenobio{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled,
 /area/rnd/xenobiology)
 "jj" = (
@@ -4575,7 +4583,9 @@
 	name = "Containment Pen";
 	req_access = null
 	},
-/obj/effect/mapping_helpers/airlock/access/any/science/xenobio,
+/obj/effect/mapping_helpers/airlock/access/any/science/xenobio{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/reinforced,
 /area/rnd/xenobiology)
 "kN" = (
@@ -7838,7 +7848,9 @@
 	id = "xbio4";
 	name = "Containment Pen 4 Blast Door"
 	},
-/obj/effect/mapping_helpers/airlock/access/any/science/research,
+/obj/effect/mapping_helpers/airlock/access/any/science/research{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/reinforced,
 /area/rnd/xenobiology/secure)
 "sU" = (
@@ -8167,7 +8179,9 @@
 	id = "xbio2";
 	name = "Containment Pen 2 Blast Door"
 	},
-/obj/effect/mapping_helpers/airlock/access/any/science/research,
+/obj/effect/mapping_helpers/airlock/access/any/science/research{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/reinforced,
 /area/rnd/xenobiology/secure)
 "tW" = (
@@ -9879,7 +9893,9 @@
 	name = "Containment Pen";
 	req_access = null
 	},
-/obj/effect/mapping_helpers/airlock/access/any/science/research,
+/obj/effect/mapping_helpers/airlock/access/any/science/research{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/reinforced,
 /area/rnd/xenobiology/secure)
 "yp" = (
@@ -12710,7 +12726,9 @@
 	name = "Containment Pen";
 	req_access = null
 	},
-/obj/effect/mapping_helpers/airlock/access/any/science/xenobio,
+/obj/effect/mapping_helpers/airlock/access/any/science/xenobio{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/reinforced,
 /area/rnd/xenobiology)
 "EU" = (
@@ -13523,7 +13541,9 @@
 /obj/machinery/stationboiler_radiator{
 	dir = 1
 	},
-/obj/effect/mapping_helpers/airlock/access/any/science/xenobio,
+/obj/effect/mapping_helpers/airlock/access/any/science/xenobio{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled,
 /area/rnd/xenobiology)
 "Hc" = (
@@ -15833,7 +15853,9 @@
 	id = "xbio3";
 	name = "Containment Pen 3 Blast Door"
 	},
-/obj/effect/mapping_helpers/airlock/access/any/science/research,
+/obj/effect/mapping_helpers/airlock/access/any/science/research{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/reinforced,
 /area/rnd/xenobiology/secure)
 "MB" = (
@@ -18367,7 +18389,9 @@
 	name = "Containment Pen";
 	req_access = null
 	},
-/obj/effect/mapping_helpers/airlock/access/any/science/xenobio,
+/obj/effect/mapping_helpers/airlock/access/any/science/xenobio{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/reinforced,
 /area/rnd/xenobiology)
 "SP" = (
@@ -19104,7 +19128,9 @@
 /obj/machinery/door/firedoor/border_only{
 	dir = 2
 	},
-/obj/effect/mapping_helpers/airlock/access/any/science/toxins,
+/obj/effect/mapping_helpers/airlock/access/any/science/toxins{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/plating,
 /area/rnd/outpost/launch)
 "UB" = (
@@ -19532,7 +19558,9 @@
 /obj/machinery/stationboiler_radiator{
 	dir = 1
 	},
-/obj/effect/mapping_helpers/airlock/access/any/science/xenobio,
+/obj/effect/mapping_helpers/airlock/access/any/science/xenobio{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled,
 /area/rnd/xenobiology)
 "VN" = (
@@ -20222,7 +20250,9 @@
 /obj/machinery/door/blast/regular{
 	id = "xbio1"
 	},
-/obj/effect/mapping_helpers/airlock/access/any/science/research,
+/obj/effect/mapping_helpers/airlock/access/any/science/research{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/reinforced,
 /area/rnd/xenobiology/secure)
 "Xo" = (
@@ -21179,7 +21209,9 @@
 	name = "Containment Pen";
 	req_access = null
 	},
-/obj/effect/mapping_helpers/airlock/access/any/science/xenobio,
+/obj/effect/mapping_helpers/airlock/access/any/science/xenobio{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/reinforced,
 /area/rnd/xenobiology)
 "ZH" = (

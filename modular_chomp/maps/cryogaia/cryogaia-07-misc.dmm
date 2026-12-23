@@ -2245,7 +2245,9 @@
 /obj/machinery/door/window/westleft{
 	name = "Storefront"
 	},
-/obj/effect/mapping_helpers/airlock/access/any/event/trader,
+/obj/effect/mapping_helpers/airlock/access/any/event/trader{
+	apply_to_windoors = 1
+	},
 /turf/simulated/shuttle/floor/black,
 /area/shuttle/trade/centcom)
 "if" = (
@@ -2516,7 +2518,9 @@
 	subspace_transmission = 1;
 	syndie = 1
 	},
-/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general{
+	apply_to_windoors = 1
+	},
 /turf/simulated/shuttle/floor/darkred,
 /area/shuttle/mercenary)
 "jt" = (
@@ -2557,7 +2561,9 @@
 	icon_state = "right";
 	name = "Preparation"
 	},
-/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general{
+	apply_to_windoors = 1
+	},
 /turf/simulated/shuttle/floor/darkred,
 /area/shuttle/mercenary)
 "jO" = (
@@ -3416,7 +3422,9 @@
 /obj/machinery/door/window/westright{
 	name = "Tool Storage"
 	},
-/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general{
+	apply_to_windoors = 1
+	},
 /turf/simulated/shuttle/floor/darkred,
 /area/shuttle/mercenary)
 "pF" = (
@@ -4440,7 +4448,9 @@
 	opacity = 0
 	},
 /obj/structure/table/marble,
-/obj/effect/mapping_helpers/airlock/access/any/event/trader,
+/obj/effect/mapping_helpers/airlock/access/any/event/trader{
+	apply_to_windoors = 1
+	},
 /turf/simulated/shuttle/floor/darkred,
 /area/shuttle/trade/centcom)
 "uV" = (
@@ -4998,7 +5008,9 @@
 	dir = 8;
 	name = "Preparation"
 	},
-/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general{
+	apply_to_windoors = 1
+	},
 /turf/simulated/shuttle/floor/darkred,
 /area/shuttle/mercenary)
 "xM" = (
@@ -5099,7 +5111,9 @@
 /obj/machinery/door/window/northright{
 	name = "Telecoms Mainframe"
 	},
-/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general{
+	apply_to_windoors = 1
+	},
 /turf/simulated/shuttle/floor/darkred,
 /area/shuttle/mercenary)
 "yx" = (
@@ -5244,7 +5258,9 @@
 /obj/machinery/door/window/northright{
 	name = "Flight Deck"
 	},
-/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general{
+	apply_to_windoors = 1
+	},
 /turf/simulated/shuttle/floor/darkred,
 /area/shuttle/mercenary)
 "zA" = (
@@ -5683,7 +5699,9 @@
 /obj/machinery/door/window/northright{
 	name = "Cargo Hold"
 	},
-/obj/effect/mapping_helpers/airlock/access/any/event/trader,
+/obj/effect/mapping_helpers/airlock/access/any/event/trader{
+	apply_to_windoors = 1
+	},
 /turf/simulated/shuttle/floor/black,
 /area/shuttle/trade/centcom)
 "BV" = (
@@ -5751,7 +5769,9 @@
 	icon_state = "right";
 	name = "Infirmary"
 	},
-/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general{
+	apply_to_windoors = 1
+	},
 /turf/simulated/shuttle/floor/white,
 /area/shuttle/mercenary)
 "Ct" = (
@@ -5856,7 +5876,9 @@
 /obj/machinery/door/window{
 	name = "Brig"
 	},
-/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general{
+	apply_to_windoors = 1
+	},
 /turf/simulated/shuttle/floor/darkred,
 /area/shuttle/mercenary)
 "CP" = (
@@ -5983,7 +6005,9 @@
 /obj/machinery/door/window{
 	name = "Infirmary"
 	},
-/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general{
+	apply_to_windoors = 1
+	},
 /turf/simulated/shuttle/floor/white,
 /area/shuttle/mercenary)
 "DB" = (
@@ -6043,7 +6067,9 @@
 	dir = 1;
 	name = "Surgery"
 	},
-/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general{
+	apply_to_windoors = 1
+	},
 /turf/simulated/shuttle/floor/white,
 /area/shuttle/mercenary)
 "DL" = (
@@ -6201,7 +6227,9 @@
 /obj/machinery/door/window/northleft{
 	name = "Cargo Hold"
 	},
-/obj/effect/mapping_helpers/airlock/access/any/event/trader,
+/obj/effect/mapping_helpers/airlock/access/any/event/trader{
+	apply_to_windoors = 1
+	},
 /turf/simulated/shuttle/floor/black,
 /area/shuttle/trade/centcom)
 "EF" = (
@@ -6284,7 +6312,9 @@
 	icon_state = "right";
 	name = "Seating"
 	},
-/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general{
+	apply_to_windoors = 1
+	},
 /turf/simulated/shuttle/floor/darkred,
 /area/shuttle/mercenary)
 "Ff" = (
@@ -6323,7 +6353,9 @@
 	icon_state = "right";
 	name = "Brig"
 	},
-/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general{
+	apply_to_windoors = 1
+	},
 /turf/simulated/shuttle/floor/darkred,
 /area/shuttle/mercenary)
 "Fp" = (
@@ -6478,7 +6510,9 @@
 	dir = 8;
 	name = "Tool Storage"
 	},
-/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general{
+	apply_to_windoors = 1
+	},
 /turf/simulated/shuttle/floor/darkred,
 /area/shuttle/mercenary)
 "Gs" = (
@@ -7629,7 +7663,9 @@
 /obj/machinery/door/window/southleft{
 	name = "Cargo Hold"
 	},
-/obj/effect/mapping_helpers/airlock/access/any/event/trader,
+/obj/effect/mapping_helpers/airlock/access/any/event/trader{
+	apply_to_windoors = 1
+	},
 /turf/simulated/shuttle/floor/black,
 /area/shuttle/trade/centcom)
 "Mo" = (
@@ -8036,7 +8072,9 @@
 	dir = 2;
 	name = "Seating"
 	},
-/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general{
+	apply_to_windoors = 1
+	},
 /turf/simulated/shuttle/floor/darkred,
 /area/shuttle/mercenary)
 "Oo" = (
@@ -8525,7 +8563,9 @@
 	dir = 1;
 	name = "Secure Storage"
 	},
-/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general{
+	apply_to_windoors = 1
+	},
 /turf/simulated/shuttle/floor/darkred,
 /area/shuttle/mercenary)
 "Rf" = (
@@ -9681,7 +9721,9 @@
 	name = "Shop Shutters";
 	opacity = 0
 	},
-/obj/effect/mapping_helpers/airlock/access/any/event/trader,
+/obj/effect/mapping_helpers/airlock/access/any/event/trader{
+	apply_to_windoors = 1
+	},
 /turf/simulated/shuttle/floor/darkred,
 /area/shuttle/trade/centcom)
 "YC" = (
@@ -9941,7 +9983,9 @@
 /obj/machinery/door/window/southright{
 	name = "Cargo Hold"
 	},
-/obj/effect/mapping_helpers/airlock/access/any/event/trader,
+/obj/effect/mapping_helpers/airlock/access/any/event/trader{
+	apply_to_windoors = 1
+	},
 /turf/simulated/shuttle/floor/black,
 /area/shuttle/trade/centcom)
 "ZY" = (

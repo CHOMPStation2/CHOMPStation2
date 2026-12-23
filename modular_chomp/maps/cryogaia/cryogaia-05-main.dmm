@@ -204,7 +204,9 @@
 /obj/machinery/camera/network/security{
 	c_tag = "Security Lobby"
 	},
-/obj/effect/mapping_helpers/airlock/access/any/security/general,
+/obj/effect/mapping_helpers/airlock/access/any/security/general{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/dark,
 /area/security/lobby)
 "aaX" = (
@@ -333,7 +335,9 @@
 	pixel_x = -4
 	},
 /obj/effect/mapping_helpers/airlock/access/any/security/general,
-/obj/effect/mapping_helpers/airlock/access/any/security/general,
+/obj/effect/mapping_helpers/airlock/access/any/security/general{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/red,
 /area/security/armoury)
 "aef" = (
@@ -1211,7 +1215,9 @@
 /obj/item/clothing/suit/space/void/security,
 /obj/item/clothing/head/helmet/space/void/security,
 /obj/item/gps/security,
-/obj/effect/mapping_helpers/airlock/access/any/security/general,
+/obj/effect/mapping_helpers/airlock/access/any/security/general{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/dark,
 /area/security/airlock)
 "avs" = (
@@ -1848,7 +1854,9 @@
 	name = "Holding Cell";
 	req_access = null
 	},
-/obj/effect/mapping_helpers/airlock/access/any/security/general,
+/obj/effect/mapping_helpers/airlock/access/any/security/general{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/techfloor,
 /area/shuttle/security)
 "aIG" = (
@@ -2308,7 +2316,9 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 4
 	},
-/obj/effect/mapping_helpers/airlock/access/any/supply/general,
+/obj/effect/mapping_helpers/airlock/access/any/supply/general{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled,
 /area/quartermaster/delivery)
 "aRO" = (
@@ -2468,7 +2478,9 @@
 	health = 1e+006;
 	pixel_x = -4
 	},
-/obj/effect/mapping_helpers/airlock/access/any/security/general,
+/obj/effect/mapping_helpers/airlock/access/any/security/general{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/red,
 /area/security/armoury)
 "aUO" = (
@@ -4142,7 +4154,9 @@
 	pixel_y = 7
 	},
 /obj/item/pen,
-/obj/effect/mapping_helpers/airlock/access/any/security/general,
+/obj/effect/mapping_helpers/airlock/access/any/security/general{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/dark,
 /area/security/lobby)
 "bHH" = (
@@ -4570,7 +4584,9 @@
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
-/obj/effect/mapping_helpers/airlock/access/any/engineering/engine_equipment,
+/obj/effect/mapping_helpers/airlock/access/any/engineering/engine_equipment{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled,
 /area/engineering/engine_eva)
 "bNu" = (
@@ -4881,7 +4897,9 @@
 	dir = 1;
 	pixel_y = 4
 	},
-/obj/effect/mapping_helpers/airlock/access/any/security/general,
+/obj/effect/mapping_helpers/airlock/access/any/security/general{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/red,
 /area/security/security_equiptment_storage)
 "bTn" = (
@@ -5325,7 +5343,9 @@
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
-/obj/effect/mapping_helpers/airlock/access/any/security/general,
+/obj/effect/mapping_helpers/airlock/access/any/security/general{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled,
 /area/security/checkpoint)
 "cco" = (
@@ -6452,7 +6472,9 @@
 	dir = 1;
 	pixel_y = 4
 	},
-/obj/effect/mapping_helpers/airlock/access/any/security/general,
+/obj/effect/mapping_helpers/airlock/access/any/security/general{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/red,
 /area/security/armoury)
 "cxE" = (
@@ -7347,8 +7369,12 @@
 	layer = 3;
 	req_access = null
 	},
-/obj/effect/mapping_helpers/airlock/access/any/security/general,
-/obj/effect/mapping_helpers/airlock/access/any/medical/general,
+/obj/effect/mapping_helpers/airlock/access/any/security/general{
+	apply_to_windoors = 1
+	},
+/obj/effect/mapping_helpers/airlock/access/any/medical/general{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/techfloor,
 /area/shuttle/security)
 "cOH" = (
@@ -9180,7 +9206,9 @@
 /obj/structure/window/reinforced{
 	dir = 1
 	},
-/obj/effect/mapping_helpers/airlock/access/any/security/general,
+/obj/effect/mapping_helpers/airlock/access/any/security/general{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/red,
 /area/security/armoury)
 "dEc" = (
@@ -11366,7 +11394,9 @@
 	dir = 1;
 	pixel_y = 4
 	},
-/obj/effect/mapping_helpers/airlock/access/any/security/general,
+/obj/effect/mapping_helpers/airlock/access/any/security/general{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/red,
 /area/security/armoury)
 "evM" = (
@@ -13214,7 +13244,9 @@
 	req_access = null
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
-/obj/effect/mapping_helpers/airlock/access/any/security/general,
+/obj/effect/mapping_helpers/airlock/access/any/security/general{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled,
 /area/security/checkpoint)
 "flG" = (
@@ -13725,7 +13757,9 @@
 	health = 1e+006;
 	pixel_x = -4
 	},
-/obj/effect/mapping_helpers/airlock/access/any/security/general,
+/obj/effect/mapping_helpers/airlock/access/any/security/general{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/dark,
 /area/security/airlock)
 "fuo" = (
@@ -14711,8 +14745,12 @@
 	layer = 3;
 	req_access = null
 	},
-/obj/effect/mapping_helpers/airlock/access/any/security/general,
-/obj/effect/mapping_helpers/airlock/access/any/medical/general,
+/obj/effect/mapping_helpers/airlock/access/any/security/general{
+	apply_to_windoors = 1
+	},
+/obj/effect/mapping_helpers/airlock/access/any/medical/general{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/techfloor,
 /area/shuttle/security)
 "fPM" = (
@@ -15484,7 +15522,9 @@
 /obj/item/gun/energy/ionrifle/pistol,
 /obj/structure/table/rack,
 /obj/effect/floor_decal/industrial/outline/yellow,
-/obj/effect/mapping_helpers/airlock/access/any/security/general,
+/obj/effect/mapping_helpers/airlock/access/any/security/general{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/red,
 /area/security/security_equiptment_storage)
 "gdK" = (
@@ -15950,7 +15990,9 @@
 	req_access = null
 	},
 /obj/structure/table/rack/shelf,
-/obj/effect/mapping_helpers/airlock/access/any/security/general,
+/obj/effect/mapping_helpers/airlock/access/any/security/general{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/red,
 /area/security/armoury)
 "glY" = (
@@ -16521,7 +16563,9 @@
 /obj/effect/floor_decal/industrial/outline/yellow,
 /obj/item/ammo_magazine/m9mmt/rubber,
 /obj/structure/table/rack/shelf,
-/obj/effect/mapping_helpers/airlock/access/any/security/general,
+/obj/effect/mapping_helpers/airlock/access/any/security/general{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/red,
 /area/security/armoury)
 "gwS" = (
@@ -16547,7 +16591,9 @@
 	health = 1e+006;
 	pixel_x = -4
 	},
-/obj/effect/mapping_helpers/airlock/access/any/security/general,
+/obj/effect/mapping_helpers/airlock/access/any/security/general{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/red,
 /area/security/armoury)
 "gxr" = (
@@ -17753,7 +17799,9 @@
 	dir = 8;
 	health = 1e+006
 	},
-/obj/effect/mapping_helpers/airlock/access/any/engineering/atmos,
+/obj/effect/mapping_helpers/airlock/access/any/engineering/atmos{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled,
 /area/engineering/engine_eva)
 "gYj" = (
@@ -18470,7 +18518,9 @@
 	name = "Engine Waste"
 	},
 /obj/effect/mapping_helpers/airlock/access/any/engineering/atmos,
-/obj/effect/mapping_helpers/airlock/access/any/engineering/engine_equipment,
+/obj/effect/mapping_helpers/airlock/access/any/engineering/engine_equipment{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor,
 /area/engineering/engine_waste)
 "hmA" = (
@@ -19021,7 +19071,9 @@
 	req_access = null
 	},
 /obj/effect/floor_decal/industrial/outline/yellow,
-/obj/effect/mapping_helpers/airlock/access/any/security/general,
+/obj/effect/mapping_helpers/airlock/access/any/security/general{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/red,
 /area/security/armoury)
 "hyB" = (
@@ -19511,7 +19563,9 @@
 /obj/structure/cable/green{
 	icon_state = "4-8"
 	},
-/obj/effect/mapping_helpers/airlock/access/any/security/armory,
+/obj/effect/mapping_helpers/airlock/access/any/security/armory{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/dark,
 /area/security/warden)
 "hIs" = (
@@ -20377,7 +20431,9 @@
 	name = "Research and Development Desk"
 	},
 /obj/machinery/door/firedoor/border_only,
-/obj/effect/mapping_helpers/airlock/access/any/science/toxins,
+/obj/effect/mapping_helpers/airlock/access/any/science/toxins{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled,
 /area/rnd/lab)
 "iab" = (
@@ -23879,8 +23935,12 @@
 	layer = 3;
 	req_access = null
 	},
-/obj/effect/mapping_helpers/airlock/access/any/security/general,
-/obj/effect/mapping_helpers/airlock/access/any/medical/general,
+/obj/effect/mapping_helpers/airlock/access/any/security/general{
+	apply_to_windoors = 1
+	},
+/obj/effect/mapping_helpers/airlock/access/any/medical/general{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/techfloor,
 /area/shuttle/security)
 "jzv" = (
@@ -24620,7 +24680,9 @@
 /obj/item/clothing/suit/space/void/security/alt,
 /obj/item/clothing/head/helmet/space/void/security/alt,
 /obj/item/gps/security,
-/obj/effect/mapping_helpers/airlock/access/any/security/general,
+/obj/effect/mapping_helpers/airlock/access/any/security/general{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/steel,
 /area/security/pilotroom)
 "jPp" = (
@@ -26222,7 +26284,9 @@
 /obj/item/clothing/suit/space/void/security,
 /obj/item/clothing/head/helmet/space/void/security,
 /obj/item/gps/security,
-/obj/effect/mapping_helpers/airlock/access/any/security/general,
+/obj/effect/mapping_helpers/airlock/access/any/security/general{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/dark,
 /area/security/airlock)
 "kvM" = (
@@ -26841,7 +26905,9 @@
 	},
 /obj/item/gun/energy/ionrifle,
 /obj/structure/table/rack/gun_rack,
-/obj/effect/mapping_helpers/airlock/access/any/security/general,
+/obj/effect/mapping_helpers/airlock/access/any/security/general{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/red,
 /area/security/armoury)
 "kKa" = (
@@ -26978,7 +27044,9 @@
 /obj/item/clothing/mask/breath,
 /obj/item/clothing/suit/space/void/security/prototype,
 /obj/item/clothing/head/helmet/space/void/security/prototype,
-/obj/effect/mapping_helpers/airlock/access/any/security/hos,
+/obj/effect/mapping_helpers/airlock/access/any/security/hos{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/dark,
 /area/crew_quarters/heads/hos)
 "kMP" = (
@@ -27279,8 +27347,12 @@
 /obj/structure/window/reinforced{
 	dir = 4
 	},
-/obj/effect/mapping_helpers/airlock/access/any/engineering/atmos,
-/obj/effect/mapping_helpers/airlock/access/any/engineering/engine_equipment,
+/obj/effect/mapping_helpers/airlock/access/any/engineering/atmos{
+	apply_to_windoors = 1
+	},
+/obj/effect/mapping_helpers/airlock/access/any/engineering/engine_equipment{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled,
 /area/engineering/engine_eva)
 "kTa" = (
@@ -28721,7 +28793,9 @@
 	health = 1e+006;
 	pixel_x = -4
 	},
-/obj/effect/mapping_helpers/airlock/access/any/security/general,
+/obj/effect/mapping_helpers/airlock/access/any/security/general{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/red,
 /area/security/armoury)
 "lxK" = (
@@ -29164,7 +29238,9 @@
 	name = "Holding Cell";
 	req_access = null
 	},
-/obj/effect/mapping_helpers/airlock/access/any/security/general,
+/obj/effect/mapping_helpers/airlock/access/any/security/general{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/techfloor,
 /area/shuttle/security)
 "lJd" = (
@@ -30941,7 +31017,9 @@
 	dir = 1;
 	pixel_y = 4
 	},
-/obj/effect/mapping_helpers/airlock/access/any/security/general,
+/obj/effect/mapping_helpers/airlock/access/any/security/general{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/red,
 /area/security/security_equiptment_storage)
 "mrP" = (
@@ -31324,7 +31402,9 @@
 	dir = 2;
 	name = "Mailing Room"
 	},
-/obj/effect/mapping_helpers/airlock/access/any/supply/general,
+/obj/effect/mapping_helpers/airlock/access/any/supply/general{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled,
 /area/quartermaster/office)
 "mzk" = (
@@ -31408,7 +31488,9 @@
 /obj/machinery/atmospherics/pipe/manifold/hidden/scrubbers{
 	dir = 1
 	},
-/obj/effect/mapping_helpers/airlock/access/any/security/general,
+/obj/effect/mapping_helpers/airlock/access/any/security/general{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled,
 /area/security/checkpoint)
 "mAt" = (
@@ -31710,7 +31792,9 @@
 /obj/structure/cable/green{
 	icon_state = "2-4"
 	},
-/obj/effect/mapping_helpers/airlock/access/any/security/brig,
+/obj/effect/mapping_helpers/airlock/access/any/security/brig{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled,
 /area/security/brig)
 "mES" = (
@@ -31719,7 +31803,9 @@
 	},
 /obj/machinery/stationboiler_radiator,
 /obj/effect/mapping_helpers/airlock/access/any/engineering/atmos,
-/obj/effect/mapping_helpers/airlock/access/any/engineering/engine_equipment,
+/obj/effect/mapping_helpers/airlock/access/any/engineering/engine_equipment{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor,
 /area/engineering/engine_waste)
 "mFb" = (
@@ -35671,7 +35757,9 @@
 	health = 1e+006;
 	pixel_x = -4
 	},
-/obj/effect/mapping_helpers/airlock/access/any/security/general,
+/obj/effect/mapping_helpers/airlock/access/any/security/general{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/red,
 /area/security/armoury)
 "obi" = (
@@ -36922,7 +37010,9 @@
 /obj/random/handgun/sec,
 /obj/random/handgun/sec,
 /obj/random/handgun/sec,
-/obj/effect/mapping_helpers/airlock/access/any/security/general,
+/obj/effect/mapping_helpers/airlock/access/any/security/general{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/red,
 /area/security/security_equiptment_storage)
 "oCl" = (
@@ -37549,7 +37639,9 @@
 /obj/item/clothing/mask/breath,
 /obj/item/clothing/suit/space/void/atmos,
 /obj/item/clothing/head/helmet/space/void/atmos,
-/obj/effect/mapping_helpers/airlock/access/any/engineering/atmos,
+/obj/effect/mapping_helpers/airlock/access/any/engineering/atmos{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled,
 /area/engineering/engine_eva)
 "oPl" = (
@@ -38694,7 +38786,9 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 4
 	},
-/obj/effect/mapping_helpers/airlock/access/any/security/armory,
+/obj/effect/mapping_helpers/airlock/access/any/security/armory{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/dark,
 /area/security/warden)
 "pls" = (
@@ -39246,7 +39340,9 @@
 	},
 /obj/item/clothing/suit/space/void/engineering/construction,
 /obj/item/clothing/head/helmet/space/void/engineering/construction,
-/obj/effect/mapping_helpers/airlock/access/any/engineering/engine_equipment,
+/obj/effect/mapping_helpers/airlock/access/any/engineering/engine_equipment{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled,
 /area/engineering/engine_eva)
 "pvD" = (
@@ -39615,7 +39711,9 @@
 	name = "Bridge Blast Doors";
 	opacity = 0
 	},
-/obj/effect/mapping_helpers/airlock/access/any/command/hop,
+/obj/effect/mapping_helpers/airlock/access/any/command/hop{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled,
 /area/crew_quarters/heads/hop)
 "pCA" = (
@@ -40426,7 +40524,9 @@
 	layer = 3;
 	req_access = null
 	},
-/obj/effect/mapping_helpers/airlock/access/any/security/general,
+/obj/effect/mapping_helpers/airlock/access/any/security/general{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/steel,
 /area/security/pilotroom)
 "pWj" = (
@@ -41502,7 +41602,9 @@
 	health = 1e+006;
 	pixel_x = -4
 	},
-/obj/effect/mapping_helpers/airlock/access/any/security/general,
+/obj/effect/mapping_helpers/airlock/access/any/security/general{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/red,
 /area/security/armoury)
 "qsu" = (
@@ -43658,7 +43760,9 @@
 	icon_state = "4-8"
 	},
 /obj/structure/table/rack/gun_rack,
-/obj/effect/mapping_helpers/airlock/access/any/security/general,
+/obj/effect/mapping_helpers/airlock/access/any/security/general{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/red,
 /area/security/armoury)
 "rmq" = (
@@ -44183,7 +44287,9 @@
 /obj/machinery/atmospherics/pipe/manifold/hidden/scrubbers{
 	dir = 4
 	},
-/obj/effect/mapping_helpers/airlock/access/any/security/general,
+/obj/effect/mapping_helpers/airlock/access/any/security/general{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled,
 /area/security/checkpoint)
 "rxy" = (
@@ -44566,7 +44672,9 @@
 	health = 1e+006;
 	pixel_x = -4
 	},
-/obj/effect/mapping_helpers/airlock/access/any/security/general,
+/obj/effect/mapping_helpers/airlock/access/any/security/general{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/dark,
 /area/security/airlock)
 "rEI" = (
@@ -46217,7 +46325,9 @@
 /obj/effect/floor_decal/corner/yellow/full,
 /obj/item/clothing/suit/space/void/engineering/hazmat,
 /obj/item/clothing/head/helmet/space/void/engineering/hazmat,
-/obj/effect/mapping_helpers/airlock/access/any/engineering/engine_equipment,
+/obj/effect/mapping_helpers/airlock/access/any/engineering/engine_equipment{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled,
 /area/engineering/engine_eva)
 "son" = (
@@ -48428,7 +48538,9 @@
 	dir = 1;
 	pixel_y = 4
 	},
-/obj/effect/mapping_helpers/airlock/access/any/security/general,
+/obj/effect/mapping_helpers/airlock/access/any/security/general{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/red,
 /area/security/armoury)
 "tka" = (
@@ -49219,8 +49331,12 @@
 /obj/effect/floor_decal/corner/yellow/full{
 	dir = 8
 	},
-/obj/effect/mapping_helpers/airlock/access/any/engineering/atmos,
-/obj/effect/mapping_helpers/airlock/access/any/engineering/engine_equipment,
+/obj/effect/mapping_helpers/airlock/access/any/engineering/atmos{
+	apply_to_windoors = 1
+	},
+/obj/effect/mapping_helpers/airlock/access/any/engineering/engine_equipment{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled,
 /area/engineering/engine_eva)
 "tBT" = (
@@ -49680,7 +49796,9 @@
 /obj/structure/cable/green{
 	icon_state = "2-4"
 	},
-/obj/effect/mapping_helpers/airlock/access/any/security/brig,
+/obj/effect/mapping_helpers/airlock/access/any/security/brig{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled,
 /area/security/brig)
 "tIw" = (
@@ -50104,7 +50222,9 @@
 /obj/effect/floor_decal/corner_techfloor_gray{
 	dir = 8
 	},
-/obj/effect/mapping_helpers/airlock/access/any/command/captain,
+/obj/effect/mapping_helpers/airlock/access/any/command/captain{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/dark,
 /area/crew_quarters/captain)
 "tSD" = (
@@ -50857,7 +50977,9 @@
 	health = 1e+006;
 	pixel_x = -4
 	},
-/obj/effect/mapping_helpers/airlock/access/any/security/general,
+/obj/effect/mapping_helpers/airlock/access/any/security/general{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/steel,
 /area/security/pilotroom)
 "ukZ" = (
@@ -53644,7 +53766,9 @@
 /obj/effect/floor_decal/corner/yellow{
 	dir = 10
 	},
-/obj/effect/mapping_helpers/airlock/access/any/engineering/engine_equipment,
+/obj/effect/mapping_helpers/airlock/access/any/engineering/engine_equipment{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled,
 /area/engineering/engine_eva)
 "vAj" = (
@@ -55314,7 +55438,9 @@
 /obj/machinery/atmospherics/unary/vent_pump/on{
 	dir = 1
 	},
-/obj/effect/mapping_helpers/airlock/access/any/security/general,
+/obj/effect/mapping_helpers/airlock/access/any/security/general{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/dark,
 /area/security/lobby)
 "wiQ" = (
@@ -57053,8 +57179,12 @@
 	layer = 3;
 	req_access = null
 	},
-/obj/effect/mapping_helpers/airlock/access/any/security/general,
-/obj/effect/mapping_helpers/airlock/access/any/medical/general,
+/obj/effect/mapping_helpers/airlock/access/any/security/general{
+	apply_to_windoors = 1
+	},
+/obj/effect/mapping_helpers/airlock/access/any/medical/general{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/techfloor,
 /area/shuttle/security)
 "wNU" = (
@@ -60266,7 +60396,9 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 4
 	},
-/obj/effect/mapping_helpers/airlock/access/any/security/general,
+/obj/effect/mapping_helpers/airlock/access/any/security/general{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/dark,
 /area/security/lobby)
 "yfL" = (
