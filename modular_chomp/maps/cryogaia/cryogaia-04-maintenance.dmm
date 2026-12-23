@@ -12225,7 +12225,9 @@
 	name = "Backup Pressure Suit";
 	req_access = null
 	},
-/obj/effect/mapping_helpers/airlock/access/any/engineering/atmos,
+/obj/effect/mapping_helpers/airlock/access/any/engineering/atmos{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled,
 /area/engineering/hallway_lower)
 "deE" = (
@@ -16812,7 +16814,9 @@
 	dir = 4;
 	name = "Chemistry Desk"
 	},
-/obj/effect/mapping_helpers/airlock/access/any/medical/chemistry,
+/obj/effect/mapping_helpers/airlock/access/any/medical/chemistry{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/white,
 /area/medical/chemistry)
 "grE" = (
@@ -30589,7 +30593,9 @@
 	},
 /obj/structure/barricade,
 /obj/effect/mapping_helpers/airlock/access/any/science/toxins,
-/obj/effect/mapping_helpers/airlock/access/any/science/robotics,
+/obj/effect/mapping_helpers/airlock/access/any/science/robotics{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/white,
 /area/rnd/lab)
 "oZW" = (
@@ -30837,7 +30843,9 @@
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
-/obj/effect/mapping_helpers/airlock/access/any/medical/virology,
+/obj/effect/mapping_helpers/airlock/access/any/medical/virology{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/white,
 /area/medical/virology)
 "pgM" = (
@@ -32165,7 +32173,9 @@
 	},
 /obj/structure/barricade,
 /obj/effect/mapping_helpers/airlock/access/any/science/toxins,
-/obj/effect/mapping_helpers/airlock/access/any/science/robotics,
+/obj/effect/mapping_helpers/airlock/access/any/science/robotics{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/white,
 /area/rnd/lab)
 "pUr" = (
@@ -33651,7 +33661,9 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 4
 	},
-/obj/effect/mapping_helpers/airlock/access/any/medical/virology,
+/obj/effect/mapping_helpers/airlock/access/any/medical/virology{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/white,
 /area/medical/virology)
 "qYK" = (
@@ -34948,7 +34960,9 @@
 /obj/machinery/door/window/northright{
 	name = "Visitation"
 	},
-/obj/effect/mapping_helpers/airlock/access/any/security/brig,
+/obj/effect/mapping_helpers/airlock/access/any/security/brig{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled,
 /area/security/brig/visitation)
 "rQd" = (
@@ -40191,7 +40205,9 @@
 /obj/machinery/door/window/northright{
 	name = "Visitation"
 	},
-/obj/effect/mapping_helpers/airlock/access/any/security/brig,
+/obj/effect/mapping_helpers/airlock/access/any/security/brig{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/white,
 /area/medical/pyschwarde)
 "vfP" = (
@@ -40886,7 +40902,9 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 4
 	},
-/obj/effect/mapping_helpers/airlock/access/any/medical/virology,
+/obj/effect/mapping_helpers/airlock/access/any/medical/virology{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/white,
 /area/medical/virology)
 "vCU" = (
@@ -41559,7 +41577,9 @@
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
-/obj/effect/mapping_helpers/airlock/access/any/medical/virology,
+/obj/effect/mapping_helpers/airlock/access/any/medical/virology{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/white,
 /area/medical/virology)
 "vXc" = (
@@ -43449,7 +43469,9 @@
 	name = "Pharmacy Counter Shutters";
 	opacity = 0
 	},
-/obj/effect/mapping_helpers/airlock/access/any/medical/chemistry,
+/obj/effect/mapping_helpers/airlock/access/any/medical/chemistry{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/white,
 /area/medical/chemistry)
 "xpk" = (
