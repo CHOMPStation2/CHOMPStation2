@@ -799,7 +799,8 @@
 	dir = 8
 	},
 /obj/machinery/door/window/brigdoor{
-	name = "Weapons locker"
+	name = "Weapons locker";
+	req_access = null
 	},
 /obj/structure/table/rack,
 /obj/item/clothing/suit/armor/riot,
@@ -810,6 +811,7 @@
 /obj/effect/floor_decal/corner/red{
 	dir = 9
 	},
+/obj/effect/mapping_helpers/airlock/access/any/security/general,
 /turf/unsimulated/floor{
 	dir = 5;
 	icon_state = "vault"
@@ -827,9 +829,9 @@
 "bO" = (
 /obj/machinery/door/window{
 	dir = 2;
-	name = "AI Core Door";
-	req_access = list(109)
+	name = "AI Core Door"
 	},
+/obj/effect/mapping_helpers/airlock/access/any/admin/captain,
 /turf/unsimulated/floor{
 	icon_state = "steel"
 	},
@@ -980,6 +982,18 @@
 	icon_state = "steel"
 	},
 /area/centcom/tram)
+"ch" = (
+/obj/structure/flora/ausbushes/fernybush,
+/obj/machinery/door/window/brigdoor{
+	name = "Weapons locker";
+	req_access = null
+	},
+/obj/effect/mapping_helpers/airlock/access/any/security/general,
+/turf/unsimulated/floor{
+	icon_state = "grass0";
+	name = "grass"
+	},
+/area/centcom/main_hall)
 "ci" = (
 /obj/structure/window/reinforced{
 	dir = 1
@@ -1261,7 +1275,8 @@
 	dir = 8
 	},
 /obj/machinery/door/window/brigdoor{
-	name = "Weapons locker"
+	name = "Weapons locker";
+	req_access = null
 	},
 /obj/structure/table/rack,
 /obj/item/clothing/suit/armor/riot,
@@ -1274,6 +1289,7 @@
 /obj/effect/floor_decal/corner/red{
 	dir = 9
 	},
+/obj/effect/mapping_helpers/airlock/access/any/security/general,
 /turf/unsimulated/floor{
 	dir = 5;
 	icon_state = "vault"
@@ -1934,12 +1950,12 @@
 	},
 /obj/item/pen,
 /obj/machinery/door/window/southright{
-	name = "Arrivals Processing";
-	req_access = list(101)
+	name = "Arrivals Processing"
 	},
 /obj/structure/window/reinforced{
 	dir = 4
 	},
+/obj/effect/mapping_helpers/airlock/access/any/admin/general,
 /turf/unsimulated/floor{
 	icon_state = "steel"
 	},
@@ -4189,6 +4205,11 @@
 /obj/effect/floor_decal/corner/red/full{
 	dir = 4
 	},
+/obj/machinery/door/window/brigdoor{
+	name = "Weapons locker";
+	req_access = null
+	},
+/obj/effect/mapping_helpers/airlock/access/any/security/general,
 /turf/unsimulated/floor{
 	dir = 5;
 	icon_state = "vault"
@@ -5719,7 +5740,8 @@
 	dir = 8
 	},
 /obj/machinery/door/window/brigdoor{
-	name = "Weapons locker"
+	name = "Weapons locker";
+	req_access = null
 	},
 /obj/structure/table/rack,
 /obj/item/clothing/suit/armor/riot,
@@ -5728,6 +5750,7 @@
 /obj/item/clothing/head/helmet/riot,
 /obj/structure/window/reinforced,
 /obj/effect/floor_decal/corner/red/full,
+/obj/effect/mapping_helpers/airlock/access/any/security/general,
 /turf/unsimulated/floor{
 	dir = 5;
 	icon_state = "vault"
@@ -11048,8 +11071,7 @@
 	},
 /obj/item/pen,
 /obj/machinery/door/window/southright{
-	name = "Arrivals Processing";
-	req_access = list(101)
+	name = "Arrivals Processing"
 	},
 /obj/structure/window/reinforced{
 	dir = 4
@@ -11057,6 +11079,7 @@
 /obj/effect/floor_decal/corner/red/full{
 	dir = 4
 	},
+/obj/effect/mapping_helpers/airlock/access/any/admin/general,
 /turf/unsimulated/floor{
 	dir = 5;
 	icon_state = "vault"
@@ -11346,7 +11369,8 @@
 	dir = 1
 	},
 /obj/machinery/door/window/brigdoor{
-	name = "Weapons locker"
+	name = "Weapons locker";
+	req_access = null
 	},
 /obj/structure/table/rack,
 /obj/item/clothing/suit/armor/riot,
@@ -11356,6 +11380,7 @@
 /obj/effect/floor_decal/corner/red{
 	dir = 9
 	},
+/obj/effect/mapping_helpers/airlock/access/any/security/general,
 /turf/unsimulated/floor{
 	dir = 5;
 	icon_state = "vault"
@@ -23187,7 +23212,7 @@ ip
 ND
 Ym
 RM
-gl
+ch
 Yt
 vx
 KJ

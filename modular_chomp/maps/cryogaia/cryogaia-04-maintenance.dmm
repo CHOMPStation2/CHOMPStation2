@@ -12223,8 +12223,9 @@
 /obj/item/clothing/head/helmet/space/void/atmos,
 /obj/machinery/door/window/brigdoor/eastleft{
 	name = "Backup Pressure Suit";
-	req_one_access = list(24,52)
+	req_access = null
 	},
+/obj/effect/mapping_helpers/airlock/access/any/engineering/atmos,
 /turf/simulated/floor/tiled,
 /area/engineering/hallway_lower)
 "deE" = (
@@ -16804,14 +16805,14 @@
 /obj/structure/table/reinforced,
 /obj/machinery/door/window/southright{
 	dir = 8;
-	name = "Chemistry Desk";
-	req_access = list(33)
+	name = "Chemistry Desk"
 	},
 /obj/machinery/door/firedoor/border_only,
 /obj/machinery/door/window/northright{
 	dir = 4;
 	name = "Chemistry Desk"
 	},
+/obj/effect/mapping_helpers/airlock/access/any/medical/chemistry,
 /turf/simulated/floor/tiled/white,
 /area/medical/chemistry)
 "grE" = (
@@ -27187,8 +27188,7 @@
 	health = 1e+006
 	},
 /obj/machinery/door/window/northleft{
-	name = "Shower";
-	req_access = list()
+	name = "Shower"
 	},
 /obj/structure/curtain/open/shower/engineering,
 /obj/machinery/atmospherics/unary/vent_pump/siphon/on/atmos/relief{
@@ -30579,17 +30579,17 @@
 	},
 /obj/machinery/door/window/southright{
 	dir = 1;
-	name = "Test Chamber";
-	req_one_access = list(7,29)
+	name = "Test Chamber"
 	},
 /obj/machinery/door/window/southright{
-	name = "Test Chamber";
-	req_one_access = list(7,29)
+	name = "Test Chamber"
 	},
 /obj/effect/floor_decal/industrial/warning/cee{
 	dir = 4
 	},
 /obj/structure/barricade,
+/obj/effect/mapping_helpers/airlock/access/any/science/toxins,
+/obj/effect/mapping_helpers/airlock/access/any/science/robotics,
 /turf/simulated/floor/tiled/white,
 /area/rnd/lab)
 "oZW" = (
@@ -30829,8 +30829,7 @@
 "pgE" = (
 /obj/machinery/door/window/southright{
 	dir = 1;
-	name = "Virology Isolation Room Four";
-	req_access = list(39)
+	name = "Virology Isolation Room Four"
 	},
 /obj/machinery/door/firedoor/glass,
 /obj/effect/floor_decal/corner/lime{
@@ -30838,6 +30837,7 @@
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
+/obj/effect/mapping_helpers/airlock/access/any/medical/virology,
 /turf/simulated/floor/tiled/white,
 /area/medical/virology)
 "pgM" = (
@@ -32155,17 +32155,17 @@
 	},
 /obj/machinery/door/window/southleft{
 	dir = 1;
-	name = "Test Chamber";
-	req_one_access = list(7,29)
+	name = "Test Chamber"
 	},
 /obj/machinery/door/window/southleft{
-	name = "Test Chamber";
-	req_one_access = list(7,29)
+	name = "Test Chamber"
 	},
 /obj/effect/floor_decal/industrial/warning/cee{
 	dir = 8
 	},
 /obj/structure/barricade,
+/obj/effect/mapping_helpers/airlock/access/any/science/toxins,
+/obj/effect/mapping_helpers/airlock/access/any/science/robotics,
 /turf/simulated/floor/tiled/white,
 /area/rnd/lab)
 "pUr" = (
@@ -33639,8 +33639,7 @@
 /area/ai_upload)
 "qYd" = (
 /obj/machinery/door/window/westright{
-	name = "Virology Isolation Room Two";
-	req_access = list(39)
+	name = "Virology Isolation Room Two"
 	},
 /obj/machinery/door/firedoor/glass,
 /obj/effect/floor_decal/corner/lime{
@@ -33652,6 +33651,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 4
 	},
+/obj/effect/mapping_helpers/airlock/access/any/medical/virology,
 /turf/simulated/floor/tiled/white,
 /area/medical/virology)
 "qYK" = (
@@ -34946,9 +34946,9 @@
 /obj/structure/table/steel_reinforced,
 /obj/machinery/door/firedoor/border_only,
 /obj/machinery/door/window/northright{
-	name = "Visitation";
-	req_access = list(2)
+	name = "Visitation"
 	},
+/obj/effect/mapping_helpers/airlock/access/any/security/brig,
 /turf/simulated/floor/tiled,
 /area/security/brig/visitation)
 "rQd" = (
@@ -35176,8 +35176,7 @@
 /area/medical/medbaylower)
 "rXN" = (
 /obj/machinery/door/window/southright{
-	name = "Coffee Shop";
-	req_one_access = list(25,28)
+	name = "Coffee Shop"
 	},
 /obj/machinery/door/blast/shutters{
 	dir = 2;
@@ -35185,6 +35184,8 @@
 	layer = 3.1;
 	name = "Cafe Shutters"
 	},
+/obj/effect/mapping_helpers/airlock/access/any/service/kitchen,
+/obj/effect/mapping_helpers/airlock/access/any/service/bar,
 /turf/simulated/floor/tiled/white,
 /area/crew_quarters/coffee_shop)
 "rXU" = (
@@ -35223,9 +35224,9 @@
 "rYK" = (
 /obj/structure/table/standard,
 /obj/machinery/door/firedoor/glass,
-/obj/machinery/door/window/westright{
-	req_one_access = list(35,28)
-	},
+/obj/machinery/door/window/westright,
+/obj/effect/mapping_helpers/airlock/access/any/service/hydroponics,
+/obj/effect/mapping_helpers/airlock/access/any/service/kitchen,
 /turf/simulated/floor/tiled,
 /area/hydroponics)
 "rZl" = (
@@ -35906,8 +35907,7 @@
 "sBz" = (
 /obj/machinery/door/window/northright{
 	dir = 8;
-	name = "Library Desk Door";
-	req_access = list(37)
+	name = "Library Desk Door"
 	},
 /obj/structure/disposalpipe/segment{
 	dir = 4
@@ -35918,6 +35918,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 8
 	},
+/obj/effect/mapping_helpers/airlock/access/any/service/library,
 /turf/simulated/floor/wood,
 /area/library)
 "sBM" = (
@@ -40188,9 +40189,9 @@
 /obj/structure/table/steel_reinforced,
 /obj/machinery/door/firedoor/border_only,
 /obj/machinery/door/window/northright{
-	name = "Visitation";
-	req_access = list(2)
+	name = "Visitation"
 	},
+/obj/effect/mapping_helpers/airlock/access/any/security/brig,
 /turf/simulated/floor/tiled/white,
 /area/medical/pyschwarde)
 "vfP" = (
@@ -40873,8 +40874,7 @@
 /area/hallway/lower/dorms)
 "vCq" = (
 /obj/machinery/door/window/westright{
-	name = "Virology Isolation Room One";
-	req_access = list(39)
+	name = "Virology Isolation Room One"
 	},
 /obj/machinery/door/firedoor/glass,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
@@ -40886,6 +40886,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 4
 	},
+/obj/effect/mapping_helpers/airlock/access/any/medical/virology,
 /turf/simulated/floor/tiled/white,
 /area/medical/virology)
 "vCU" = (
@@ -41550,8 +41551,7 @@
 "vWW" = (
 /obj/machinery/door/window/southright{
 	dir = 1;
-	name = "Virology Isolation Room Three";
-	req_access = list(39)
+	name = "Virology Isolation Room Three"
 	},
 /obj/machinery/door/firedoor/glass,
 /obj/effect/floor_decal/corner/lime{
@@ -41559,6 +41559,7 @@
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
+/obj/effect/mapping_helpers/airlock/access/any/medical/virology,
 /turf/simulated/floor/tiled/white,
 /area/medical/virology)
 "vXc" = (
@@ -42960,8 +42961,7 @@
 /area/library_conference_room)
 "xbG" = (
 /obj/machinery/door/window/westright{
-	name = "Virology Isolation Room Two";
-	req_access = list(39)
+	name = "Virology Isolation Room Two"
 	},
 /obj/machinery/door/firedoor/glass,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
@@ -42973,6 +42973,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 4
 	},
+/obj/effect/mapping_helpers/airlock/access/any/medical/virology,
 /turf/simulated/floor/tiled/white,
 /area/medical/virology)
 "xbP" = (
@@ -43156,8 +43157,7 @@
 	dir = 4
 	},
 /obj/machinery/door/window/northleft{
-	name = "Shower";
-	req_access = list()
+	name = "Shower"
 	},
 /obj/structure/curtain/open/shower/engineering,
 /obj/machinery/atmospherics/unary/vent_pump/siphon/on/atmos/relief{
@@ -43434,8 +43434,7 @@
 /obj/structure/table/reinforced,
 /obj/machinery/door/window/southright{
 	dir = 8;
-	name = "Chemistry Desk";
-	req_access = list(33)
+	name = "Chemistry Desk"
 	},
 /obj/machinery/door/firedoor/border_only,
 /obj/machinery/door/window/northright{
@@ -43450,6 +43449,7 @@
 	name = "Pharmacy Counter Shutters";
 	opacity = 0
 	},
+/obj/effect/mapping_helpers/airlock/access/any/medical/chemistry,
 /turf/simulated/floor/tiled/white,
 /area/medical/chemistry)
 "xpk" = (

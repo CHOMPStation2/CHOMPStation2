@@ -3292,7 +3292,7 @@
 /obj/item/reagent_containers/food/condiment/carton/flour,
 /obj/item/reagent_containers/food/condiment/carton/flour,
 /turf/simulated/floor/tiled/old_cargo,
-/area/residential/room11)
+/area/residential/room12)
 "QI" = (
 /obj/machinery/atmospherics/unary/vent_pump/on{
 	dir = 1

@@ -2243,9 +2243,9 @@
 /area/shuttle/mercenary)
 "ie" = (
 /obj/machinery/door/window/westleft{
-	name = "Storefront";
-	req_access = list(160)
+	name = "Storefront"
 	},
+/obj/effect/mapping_helpers/airlock/access/any/event/trader,
 /turf/simulated/shuttle/floor/black,
 /area/shuttle/trade/centcom)
 "if" = (
@@ -2506,8 +2506,7 @@
 "jp" = (
 /obj/machinery/door/window{
 	dir = 1;
-	name = "Cell";
-	req_access = list(150)
+	name = "Cell"
 	},
 /obj/item/radio/intercom{
 	desc = "Talk through this. Evilly";
@@ -2517,6 +2516,7 @@
 	subspace_transmission = 1;
 	syndie = 1
 	},
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
 /turf/simulated/shuttle/floor/darkred,
 /area/shuttle/mercenary)
 "jt" = (
@@ -2555,9 +2555,9 @@
 	base_state = "right";
 	dir = 8;
 	icon_state = "right";
-	name = "Preparation";
-	req_access = list(150)
+	name = "Preparation"
 	},
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
 /turf/simulated/shuttle/floor/darkred,
 /area/shuttle/mercenary)
 "jO" = (
@@ -3414,9 +3414,9 @@
 /area/shuttle/mercenary)
 "pv" = (
 /obj/machinery/door/window/westright{
-	name = "Tool Storage";
-	req_access = list(150)
+	name = "Tool Storage"
 	},
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
 /turf/simulated/shuttle/floor/darkred,
 /area/shuttle/mercenary)
 "pF" = (
@@ -4428,8 +4428,7 @@
 /area/shuttle/trade/centcom)
 "uU" = (
 /obj/machinery/door/window/westleft{
-	name = "Storefront";
-	req_access = list(160)
+	name = "Storefront"
 	},
 /obj/structure/window/reinforced,
 /obj/machinery/door/blast/shutters{
@@ -4441,6 +4440,7 @@
 	opacity = 0
 	},
 /obj/structure/table/marble,
+/obj/effect/mapping_helpers/airlock/access/any/event/trader,
 /turf/simulated/shuttle/floor/darkred,
 /area/shuttle/trade/centcom)
 "uV" = (
@@ -4996,9 +4996,9 @@
 "xL" = (
 /obj/machinery/door/window{
 	dir = 8;
-	name = "Preparation";
-	req_access = list(150)
+	name = "Preparation"
 	},
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
 /turf/simulated/shuttle/floor/darkred,
 /area/shuttle/mercenary)
 "xM" = (
@@ -5097,9 +5097,9 @@
 	intercept = 1
 	},
 /obj/machinery/door/window/northright{
-	name = "Telecoms Mainframe";
-	req_access = list(150)
+	name = "Telecoms Mainframe"
 	},
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
 /turf/simulated/shuttle/floor/darkred,
 /area/shuttle/mercenary)
 "yx" = (
@@ -5242,9 +5242,9 @@
 /area/shuttle/trade/centcom)
 "zw" = (
 /obj/machinery/door/window/northright{
-	name = "Flight Deck";
-	req_access = list(150)
+	name = "Flight Deck"
 	},
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
 /turf/simulated/shuttle/floor/darkred,
 /area/shuttle/mercenary)
 "zA" = (
@@ -5681,9 +5681,9 @@
 /area/holodeck/source_theatre)
 "BU" = (
 /obj/machinery/door/window/northright{
-	name = "Cargo Hold";
-	req_access = list(160)
+	name = "Cargo Hold"
 	},
+/obj/effect/mapping_helpers/airlock/access/any/event/trader,
 /turf/simulated/shuttle/floor/black,
 /area/shuttle/trade/centcom)
 "BV" = (
@@ -5749,9 +5749,9 @@
 /obj/machinery/door/window{
 	base_state = "right";
 	icon_state = "right";
-	name = "Infirmary";
-	req_access = list(150)
+	name = "Infirmary"
 	},
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
 /turf/simulated/shuttle/floor/white,
 /area/shuttle/mercenary)
 "Ct" = (
@@ -5854,9 +5854,9 @@
 /area/shuttle/skipjack)
 "CO" = (
 /obj/machinery/door/window{
-	name = "Brig";
-	req_access = list(150)
+	name = "Brig"
 	},
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
 /turf/simulated/shuttle/floor/darkred,
 /area/shuttle/mercenary)
 "CP" = (
@@ -5981,9 +5981,9 @@
 /area/syndicate_mothership)
 "Dw" = (
 /obj/machinery/door/window{
-	name = "Infirmary";
-	req_access = list(150)
+	name = "Infirmary"
 	},
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
 /turf/simulated/shuttle/floor/white,
 /area/shuttle/mercenary)
 "DB" = (
@@ -6041,9 +6041,9 @@
 "DJ" = (
 /obj/machinery/door/window{
 	dir = 1;
-	name = "Surgery";
-	req_access = list(150)
+	name = "Surgery"
 	},
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
 /turf/simulated/shuttle/floor/white,
 /area/shuttle/mercenary)
 "DL" = (
@@ -6199,9 +6199,9 @@
 /area/holodeck/source_courtroom)
 "EE" = (
 /obj/machinery/door/window/northleft{
-	name = "Cargo Hold";
-	req_access = list(160)
+	name = "Cargo Hold"
 	},
+/obj/effect/mapping_helpers/airlock/access/any/event/trader,
 /turf/simulated/shuttle/floor/black,
 /area/shuttle/trade/centcom)
 "EF" = (
@@ -6282,9 +6282,9 @@
 /obj/machinery/door/window{
 	dir = 2;
 	icon_state = "right";
-	name = "Seating";
-	req_access = list(150)
+	name = "Seating"
 	},
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
 /turf/simulated/shuttle/floor/darkred,
 /area/shuttle/mercenary)
 "Ff" = (
@@ -6321,9 +6321,9 @@
 /obj/machinery/door/window{
 	base_state = "right";
 	icon_state = "right";
-	name = "Brig";
-	req_access = list(150)
+	name = "Brig"
 	},
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
 /turf/simulated/shuttle/floor/darkred,
 /area/shuttle/mercenary)
 "Fp" = (
@@ -6476,9 +6476,9 @@
 "Gr" = (
 /obj/machinery/door/window{
 	dir = 8;
-	name = "Tool Storage";
-	req_access = list(150)
+	name = "Tool Storage"
 	},
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
 /turf/simulated/shuttle/floor/darkred,
 /area/shuttle/mercenary)
 "Gs" = (
@@ -7627,9 +7627,9 @@
 /area/syndicate_mothership)
 "Mm" = (
 /obj/machinery/door/window/southleft{
-	name = "Cargo Hold";
-	req_access = list(160)
+	name = "Cargo Hold"
 	},
+/obj/effect/mapping_helpers/airlock/access/any/event/trader,
 /turf/simulated/shuttle/floor/black,
 /area/shuttle/trade/centcom)
 "Mo" = (
@@ -8034,9 +8034,9 @@
 "Om" = (
 /obj/machinery/door/window{
 	dir = 2;
-	name = "Seating";
-	req_access = list(150)
+	name = "Seating"
 	},
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
 /turf/simulated/shuttle/floor/darkred,
 /area/shuttle/mercenary)
 "Oo" = (
@@ -8523,9 +8523,9 @@
 "Rb" = (
 /obj/machinery/door/window{
 	dir = 1;
-	name = "Secure Storage";
-	req_access = list(150)
+	name = "Secure Storage"
 	},
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
 /turf/simulated/shuttle/floor/darkred,
 /area/shuttle/mercenary)
 "Rf" = (
@@ -9670,8 +9670,7 @@
 /area/syndicate_mothership)
 "YB" = (
 /obj/machinery/door/window/westright{
-	name = "Storefront";
-	req_access = list(160)
+	name = "Storefront"
 	},
 /obj/structure/table/marble,
 /obj/machinery/door/blast/shutters{
@@ -9682,6 +9681,7 @@
 	name = "Shop Shutters";
 	opacity = 0
 	},
+/obj/effect/mapping_helpers/airlock/access/any/event/trader,
 /turf/simulated/shuttle/floor/darkred,
 /area/shuttle/trade/centcom)
 "YC" = (
@@ -9939,9 +9939,9 @@
 /area/holodeck/holodorm/source_boxing)
 "ZU" = (
 /obj/machinery/door/window/southright{
-	name = "Cargo Hold";
-	req_access = list(160)
+	name = "Cargo Hold"
 	},
+/obj/effect/mapping_helpers/airlock/access/any/event/trader,
 /turf/simulated/shuttle/floor/black,
 /area/shuttle/trade/centcom)
 "ZY" = (

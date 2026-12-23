@@ -7589,8 +7589,7 @@
 	base_state = "right";
 	dir = 8;
 	icon_state = "right";
-	name = "Shower";
-	req_access = newlist()
+	name = "Shower"
 	},
 /obj/structure/window/basic{
 	dir = 1
@@ -20284,7 +20283,7 @@ ko
 ko
 ko
 ko
-DP
+ko
 Hh
 aZ
 aZ
