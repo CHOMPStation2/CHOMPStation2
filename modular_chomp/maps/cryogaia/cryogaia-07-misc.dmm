@@ -103,9 +103,8 @@
 /turf/simulated/shuttle/plating,
 /area/shuttle/skipjack)
 "ax" = (
-/obj/machinery/door/airlock/external{
-	req_access = list(150)
-	},
+/obj/machinery/door/airlock/external,
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
 /turf/unsimulated/floor{
 	icon_state = "dark"
 	},
@@ -139,9 +138,10 @@
 /obj/machinery/door/airlock/hatch{
 	frequency = 1331;
 	id_tag = "vox_southwest_lock";
-	req_access = list(150)
+	req_one_access = null
 	},
 /obj/machinery/atmospherics/pipe/simple/visible,
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
 /turf/simulated/shuttle/plating,
 /area/shuttle/skipjack)
 "aG" = (
@@ -231,7 +231,10 @@
 /turf/simulated/shuttle/floor/darkred,
 /area/shuttle/mercenary)
 "aV" = (
-/obj/machinery/door/airlock/alien/blue/public,
+/obj/machinery/door/airlock/alien/blue/public{
+	req_one_access = null
+	},
+/obj/effect/mapping_helpers/airlock/inaccessible,
 /turf/simulated/shuttle/floor/alienplating,
 /area/unknown/dorm4)
 "aX" = (
@@ -240,7 +243,10 @@
 /turf/simulated/floor/holofloor/beach/sand,
 /area/holodeck/source_beach)
 "aY" = (
-/obj/machinery/door/airlock/alien/blue/public,
+/obj/machinery/door/airlock/alien/blue/public{
+	req_one_access = null
+	},
+/obj/effect/mapping_helpers/airlock/inaccessible,
 /turf/simulated/shuttle/floor/alienplating,
 /area/unknown/dorm6)
 "aZ" = (
@@ -253,8 +259,9 @@
 /obj/machinery/door/airlock/hatch{
 	frequency = 1331;
 	id_tag = "vox_northwest_lock";
-	req_access = list(150)
+	req_one_access = null
 	},
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
 /turf/simulated/shuttle/plating,
 /area/shuttle/skipjack)
 "bb" = (
@@ -264,9 +271,9 @@
 "bc" = (
 /obj/machinery/door/airlock/centcom{
 	name = "Barracks";
-	req_access = list(150);
-	req_one_access = list()
+	req_one_access = null
 	},
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
 /turf/unsimulated/floor{
 	icon_state = "lino"
 	},
@@ -574,9 +581,9 @@
 "cc" = (
 /obj/machinery/door/airlock/centcom{
 	name = "Suit Storage";
-	req_access = list(150);
-	req_one_access = list()
+	req_one_access = null
 	},
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
 /turf/unsimulated/floor{
 	icon_state = "dark"
 	},
@@ -920,14 +927,6 @@
 /obj/structure/toilet,
 /turf/simulated/shuttle/floor/alienplating,
 /area/unknown/dorm6)
-"da" = (
-/obj/machinery/door/airlock/glass_medical{
-	name = "Medical Bay";
-	req_access = list(150);
-	req_one_access = list()
-	},
-/turf/simulated/shuttle/floor/black,
-/area/shuttle/trade/centcom)
 "db" = (
 /obj/machinery/shower{
 	pixel_y = 13
@@ -1214,7 +1213,10 @@
 /turf/simulated/shuttle/floor/alien,
 /area/unknown/dorm3)
 "ea" = (
-/obj/machinery/door/airlock/alien/public,
+/obj/machinery/door/airlock/alien/public{
+	req_one_access = null
+	},
+/obj/effect/mapping_helpers/airlock/inaccessible,
 /turf/simulated/shuttle/floor/alienplating,
 /area/unknown/dorm1)
 "eb" = (
@@ -1232,11 +1234,17 @@
 /turf/simulated/shuttle/floor/darkred,
 /area/shuttle/mercenary)
 "ee" = (
-/obj/machinery/door/airlock/alien/public,
+/obj/machinery/door/airlock/alien/public{
+	req_one_access = null
+	},
+/obj/effect/mapping_helpers/airlock/inaccessible,
 /turf/simulated/shuttle/floor/alienplating,
 /area/unknown/dorm2)
 "ef" = (
-/obj/machinery/door/airlock/alien/public,
+/obj/machinery/door/airlock/alien/public{
+	req_one_access = null
+	},
+/obj/effect/mapping_helpers/airlock/inaccessible,
 /turf/simulated/shuttle/floor/alienplating,
 /area/unknown/dorm3)
 "eg" = (
@@ -1964,8 +1972,9 @@
 "gz" = (
 /obj/machinery/door/airlock/centcom{
 	name = "Restroom";
-	req_access = list(150)
+	req_one_access = null
 	},
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
 /turf/unsimulated/floor{
 	icon_state = "bar"
 	},
@@ -2098,8 +2107,9 @@
 "ho" = (
 /obj/machinery/door/airlock/glass_medical{
 	name = "Medical Bay";
-	req_access = list(160)
+	req_one_access = null
 	},
+/obj/effect/mapping_helpers/airlock/access/any/event/trader,
 /turf/simulated/shuttle/floor/black,
 /area/shuttle/trade/centcom)
 "hp" = (
@@ -2300,9 +2310,9 @@
 	icon_state = "door_locked";
 	id_tag = "trade_shuttle_hatch";
 	locked = 1;
-	name = "Shuttle Hatch";
-	req_access = list(13)
+	name = "Shuttle Hatch"
 	},
+/obj/effect/mapping_helpers/airlock/access/any/engineering/external,
 /turf/simulated/shuttle/floor/black,
 /area/shuttle/trade/centcom)
 "ix" = (
@@ -2558,9 +2568,8 @@
 /turf/simulated/shuttle/plating,
 /area/shuttle/skipjack)
 "jZ" = (
-/obj/machinery/door/airlock/external{
-	req_access = list(150)
-	},
+/obj/machinery/door/airlock/external,
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
 /turf/unsimulated/floor{
 	icon_state = "dark"
 	},
@@ -3149,9 +3158,9 @@
 "nz" = (
 /obj/machinery/door/airlock/centcom{
 	name = "Kitchen";
-	req_access = list(150);
-	req_one_access = list()
+	req_one_access = null
 	},
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
 /turf/unsimulated/floor{
 	icon_state = "white"
 	},
@@ -3528,9 +3537,9 @@
 	icon_state = "door_locked";
 	id_tag = "trade2_shuttle_outer";
 	locked = 1;
-	name = "Ship Hatch";
-	req_access = list(13)
+	name = "Ship Hatch"
 	},
+/obj/effect/mapping_helpers/airlock/access/any/engineering/external,
 /turf/simulated/shuttle/floor/black,
 /area/shuttle/trade/centcom)
 "qn" = (
@@ -3825,8 +3834,9 @@
 /obj/machinery/door/airlock/hatch{
 	frequency = 1331;
 	id_tag = "vox_northeast_lock";
-	req_access = list(150)
+	req_one_access = null
 	},
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
 /turf/simulated/shuttle/plating,
 /area/shuttle/skipjack)
 "rE" = (
@@ -3841,9 +3851,9 @@
 "rH" = (
 /obj/machinery/door/airlock/command{
 	name = "Bridge";
-	req_access = list(150);
-	req_one_access = list()
+	req_one_access = null
 	},
+/obj/effect/mapping_helpers/airlock/access/any/event/trader,
 /turf/simulated/shuttle/floor/black,
 /area/shuttle/trade/centcom)
 "rJ" = (
@@ -4968,9 +4978,9 @@
 "xF" = (
 /obj/machinery/door/airlock/centcom{
 	name = "Bathroom";
-	req_access = list(150);
-	req_one_access = list()
+	req_one_access = null
 	},
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
 /turf/unsimulated/floor{
 	icon_state = "freezerfloor"
 	},
@@ -5310,7 +5320,10 @@
 /turf/simulated/shuttle/floor/darkred,
 /area/shuttle/mercenary)
 "zN" = (
-/obj/machinery/door/airlock/alien/blue/public,
+/obj/machinery/door/airlock/alien/blue/public{
+	req_one_access = null
+	},
+/obj/effect/mapping_helpers/airlock/inaccessible,
 /turf/simulated/shuttle/floor/alienplating,
 /area/unknown/dorm5)
 "zR" = (
@@ -5393,9 +5406,9 @@
 "Aq" = (
 /obj/machinery/door/airlock/command{
 	name = "Captain's Quarters";
-	req_access = list(150);
-	req_one_access = list()
+	req_one_access = null
 	},
+/obj/effect/mapping_helpers/airlock/access/any/event/trader,
 /turf/simulated/shuttle/floor/black,
 /area/shuttle/trade/centcom)
 "At" = (
@@ -5527,8 +5540,9 @@
 /area/syndicate_mothership)
 "Bj" = (
 /obj/machinery/door/airlock/hatch{
-	req_access = list(150)
+	req_one_access = null
 	},
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
 /turf/simulated/shuttle/floor/red,
 /area/shuttle/skipjack)
 "Bm" = (
@@ -5621,17 +5635,15 @@
 /turf/simulated/shuttle/floor/black,
 /area/shuttle/trade/centcom)
 "BM" = (
-/obj/machinery/door/airlock/multi_tile/glass{
-	req_access = list(160)
-	},
+/obj/machinery/door/airlock/multi_tile/glass,
+/obj/effect/mapping_helpers/airlock/access/any/event/trader,
 /turf/unsimulated/floor{
 	icon_state = "white"
 	},
 /area/syndicate_mothership/trader)
 "BN" = (
-/obj/machinery/door/airlock/external{
-	req_access = list(150)
-	},
+/obj/machinery/door/airlock/external,
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
 /turf/unsimulated/floor{
 	icon_state = "dark"
 	},
@@ -5868,8 +5880,10 @@
 /area/syndicate_mothership/trader)
 "CX" = (
 /obj/machinery/door/airlock/centcom{
-	name = "Barracks"
+	name = "Barracks";
+	req_one_access = null
 	},
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
 /turf/unsimulated/floor{
 	icon_state = "bar"
 	},
@@ -6720,10 +6734,10 @@
 	icon_state = "door_locked";
 	id_tag = "trade2_shuttle_inner";
 	locked = 1;
-	name = "Ship Hatch";
-	req_access = list(13)
+	name = "Ship Hatch"
 	},
 /obj/machinery/atmospherics/pipe/simple/visible,
+/obj/effect/mapping_helpers/airlock/access/any/engineering/external,
 /turf/simulated/shuttle/floor/black,
 /area/shuttle/trade/centcom)
 "Hv" = (
@@ -6755,8 +6769,9 @@
 "HE" = (
 /obj/machinery/door/airlock/centcom{
 	name = "Kitchen";
-	req_access = list(150)
+	req_one_access = null
 	},
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
 /turf/unsimulated/floor{
 	icon_state = "dark"
 	},
@@ -6983,9 +6998,9 @@
 	icon_state = "door_locked";
 	id_tag = "trade2_shuttle_inner";
 	locked = 1;
-	name = "Ship Hatch";
-	req_access = list(13)
+	name = "Ship Hatch"
 	},
+/obj/effect/mapping_helpers/airlock/access/any/engineering/external,
 /turf/simulated/shuttle/floor/black,
 /area/shuttle/trade/centcom)
 "IS" = (
@@ -7070,8 +7085,7 @@
 /area/syndicate_mothership/trader)
 "Jp" = (
 /obj/machinery/door/airlock/external{
-	name = "Shuttle Airlock";
-	req_access = list(150)
+	name = "Shuttle Airlock"
 	},
 /obj/machinery/door/blast/regular{
 	density = 0;
@@ -7080,6 +7094,7 @@
 	name = "Side Hull Door";
 	opacity = 0
 	},
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
 /turf/simulated/shuttle/floor{
 	icon_state = "floor4"
 	},
@@ -7271,9 +7286,10 @@
 /obj/machinery/door/airlock/hatch{
 	frequency = 1331;
 	id_tag = "vox_southeast_lock";
-	req_access = list(150)
+	req_one_access = null
 	},
 /obj/machinery/atmospherics/pipe/simple/visible,
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
 /turf/simulated/shuttle/plating,
 /area/shuttle/skipjack)
 "Kr" = (
@@ -7348,13 +7364,13 @@
 /area/wizard_station)
 "KR" = (
 /obj/machinery/door/airlock/external{
-	name = "Shuttle Airlock";
-	req_access = list(150)
+	name = "Shuttle Airlock"
 	},
 /obj/machinery/door/blast/regular{
 	id = "syndicate_elite";
 	name = "Front Hull Door"
 	},
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
 /turf/simulated/shuttle/plating,
 /area/shuttle/syndicate_elite/mothership)
 "KS" = (
@@ -7387,9 +7403,9 @@
 "Lc" = (
 /obj/machinery/door/airlock/glass_engineering{
 	name = "Engineering";
-	req_access = list(160);
-	req_one_access = list()
+	req_one_access = null
 	},
+/obj/effect/mapping_helpers/airlock/access/any/event/trader,
 /turf/simulated/shuttle/floor/black,
 /area/shuttle/trade/centcom)
 "Le" = (
@@ -7422,7 +7438,9 @@
 	},
 /area/syndicate_mothership)
 "Ll" = (
-/obj/machinery/door/airlock/maintenance_hatch,
+/obj/machinery/door/airlock/maintenance_hatch{
+	req_one_access = null
+	},
 /turf/unsimulated/floor{
 	icon_state = "plating";
 	name = "plating"
@@ -7738,9 +7756,9 @@
 "MT" = (
 /obj/machinery/door/airlock/vault{
 	name = "Armory";
-	req_access = list(150);
-	req_one_access = list()
+	req_one_access = null
 	},
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
 /turf/unsimulated/floor{
 	icon_state = "dark"
 	},
@@ -7900,8 +7918,9 @@
 /area/syndicate_mothership)
 "NO" = (
 /obj/machinery/door/airlock/hatch{
-	req_access = list(150)
+	req_one_access = null
 	},
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
 /turf/unsimulated/floor{
 	icon_state = "dark"
 	},
@@ -8141,7 +8160,9 @@
 	},
 /area/wizard_station)
 "OV" = (
-/obj/machinery/door/airlock/hatch,
+/obj/machinery/door/airlock/hatch{
+	req_one_access = null
+	},
 /turf/unsimulated/floor{
 	icon_state = "dark"
 	},
@@ -8236,9 +8257,9 @@
 "Pw" = (
 /obj/machinery/door/airlock/external{
 	frequency = 1331;
-	id_tag = "merc_base_hatch";
-	req_access = list(150)
+	id_tag = "merc_base_hatch"
 	},
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
 /turf/unsimulated/floor{
 	icon_state = "dark"
 	},
@@ -8294,7 +8315,9 @@
 /turf/space,
 /area/space)
 "PR" = (
-/obj/machinery/door/airlock/hatch,
+/obj/machinery/door/airlock/hatch{
+	req_one_access = null
+	},
 /turf/unsimulated/floor{
 	dir = 8;
 	icon_state = "wood"
@@ -8441,9 +8464,9 @@
 	icon_state = "door_locked";
 	id_tag = "trade2_shuttle_outer";
 	locked = 1;
-	name = "Ship Hatch";
-	req_access = list(13)
+	name = "Ship Hatch"
 	},
+/obj/effect/mapping_helpers/airlock/access/any/engineering/external,
 /turf/simulated/shuttle/floor/black,
 /area/shuttle/trade/centcom)
 "QK" = (
@@ -8602,12 +8625,13 @@
 "RE" = (
 /obj/machinery/door/airlock/glass_security{
 	name = "Airlock";
-	req_access = list(150)
+	req_one_access = null
 	},
 /obj/machinery/door/blast/regular{
 	id = "syndicate_elite_mech_room";
 	name = "Mech Room Door"
 	},
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
 /turf/unsimulated/floor{
 	icon_state = "dark"
 	},
@@ -9177,16 +9201,15 @@
 /turf/simulated/shuttle/floor/black,
 /area/shuttle/trade/centcom)
 "Vw" = (
-/obj/machinery/door/airlock/multi_tile/glass{
-	req_access = list(160)
-	},
+/obj/machinery/door/airlock/multi_tile/glass,
+/obj/effect/mapping_helpers/airlock/access/any/event/trader,
 /turf/simulated/shuttle/floor/black,
 /area/shuttle/trade/centcom)
 "Vy" = (
 /obj/machinery/door/airlock/multi_tile/glass{
-	dir = 2;
-	req_access = list(150)
+	dir = 2
 	},
+/obj/effect/mapping_helpers/airlock/access/any/event/trader,
 /turf/simulated/shuttle/floor/black,
 /area/shuttle/trade/centcom)
 "VD" = (
@@ -9238,7 +9261,10 @@
 	},
 /area/wizard_station)
 "VQ" = (
-/obj/machinery/door/airlock/hatch,
+/obj/machinery/door/airlock/hatch{
+	req_one_access = null
+	},
+/obj/effect/mapping_helpers/airlock/access/any/engineering/maintenance,
 /turf/unsimulated/floor{
 	icon_state = "dark"
 	},
@@ -9689,10 +9715,10 @@
 /obj/machinery/door/airlock/external{
 	frequency = 1331;
 	id_tag = "merc_shuttle_inner";
-	name = "Ship External Access";
-	req_access = list(0)
+	name = "Ship External Access"
 	},
 /obj/machinery/atmospherics/pipe/simple/visible,
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
 /turf/simulated/shuttle/floor/darkred,
 /area/shuttle/mercenary)
 "YY" = (
@@ -9831,8 +9857,7 @@
 /obj/machinery/door/airlock/external{
 	frequency = 1331;
 	id_tag = "merc_shuttle_outer";
-	name = "Ship External Access";
-	req_access = list(150)
+	name = "Ship External Access"
 	},
 /obj/machinery/door/blast/regular{
 	density = 0;
@@ -9841,6 +9866,7 @@
 	name = "Outer Airlock";
 	opacity = 0
 	},
+/obj/effect/mapping_helpers/airlock/access/any/syndicate/general,
 /turf/simulated/shuttle/plating,
 /area/shuttle/mercenary)
 "Zz" = (
@@ -34274,7 +34300,7 @@ zR
 yE
 yE
 yE
-da
+ho
 ho
 RS
 yE
