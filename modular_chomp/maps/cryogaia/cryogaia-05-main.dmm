@@ -6101,11 +6101,11 @@
 "cpW" = (
 /obj/machinery/door/window/southleft{
 	dir = 4;
-	name = "Bar"
+	name = "Bar";
+	apply_to_windoors = 1
 	},
 /obj/machinery/stationboiler_radiator{
-	dir = 8;
-	apply_to_windoors = 1
+	dir = 8
 	},
 /obj/effect/mapping_helpers/airlock/access/any/service/bar,
 /turf/simulated/floor/lino,
