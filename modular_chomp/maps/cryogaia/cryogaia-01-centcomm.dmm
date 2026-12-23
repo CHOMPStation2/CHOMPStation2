@@ -1955,7 +1955,9 @@
 /obj/structure/window/reinforced{
 	dir = 4
 	},
-/obj/effect/mapping_helpers/airlock/access/any/admin/general,
+/obj/effect/mapping_helpers/airlock/access/any/admin/general{
+	apply_to_windoors = 1
+	},
 /turf/unsimulated/floor{
 	icon_state = "steel"
 	},

@@ -6107,7 +6107,7 @@
 	dir = 8
 	},
 /obj/effect/mapping_helpers/airlock/access/any/service/bar{
-	apply_to_windoors = 1    
+	apply_to_windoors = 1
 	},
 /turf/simulated/floor/lino,
 /area/crew_quarters/bar)
@@ -27046,7 +27046,7 @@
 /obj/machinery/door/window/brigdoor/northright{
 	dir = 2;
 	name = "Prototype Voidsuit";
-	req_access = list(58)
+	req_access = null
 	},
 /obj/item/clothing/shoes/magboots,
 /obj/item/suit_cooling_unit,
@@ -45721,7 +45721,9 @@
 /obj/effect/floor_decal/corner/paleblue{
 	dir = 6
 	},
-/obj/effect/mapping_helpers/airlock/access/any/medical/general,
+/obj/effect/mapping_helpers/airlock/access/any/medical/general{
+	apply_to_windoors = 1
+	},
 /obj/effect/mapping_helpers/airlock/access/any/medical/surgery{
 	apply_to_windoors = 1
 	},
@@ -51937,7 +51939,9 @@
 /obj/effect/floor_decal/corner/paleblue{
 	dir = 5
 	},
-/obj/effect/mapping_helpers/airlock/access/any/medical/general,
+/obj/effect/mapping_helpers/airlock/access/any/medical/general{
+	apply_to_windoors = 1
+	},
 /obj/effect/mapping_helpers/airlock/access/any/medical/surgery{
 	apply_to_windoors = 1
 	},
@@ -60599,7 +60603,9 @@
 /obj/effect/floor_decal/corner/paleblue{
 	dir = 5
 	},
-/obj/effect/mapping_helpers/airlock/access/any/medical/general,
+/obj/effect/mapping_helpers/airlock/access/any/medical/general{
+	apply_to_windoors = 1
+	},
 /obj/effect/mapping_helpers/airlock/access/any/medical/surgery{
 	apply_to_windoors = 1
 	},
