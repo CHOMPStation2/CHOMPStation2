@@ -132,7 +132,9 @@
 "kp" = (
 /obj/effect/floor_decal/rust,
 /obj/effect/floor_decal/rust/color_rustedfull,
-/obj/machinery/door/airlock/glass_external/public,
+/obj/machinery/door/airlock/glass_external/public{
+	req_one_access = null
+	},
 /turf/simulated/floor/tiled/old_tile/gray/turfpack/cryogaia,
 /area/borealis2/outdoors/exterior/explore1/interior)
 "kA" = (
@@ -172,14 +174,16 @@
 /area/borealis2/outdoors/exterior/traderpad/interior)
 "ni" = (
 /obj/machinery/door/airlock/glass_external{
-	req_access = newlist()
+	req_one_access = null
 	},
 /obj/machinery/atmospheric_field_generator/perma/underdoors,
+/obj/effect/mapping_helpers/airlock/access/any/engineering/external,
 /turf/simulated/floor/plating/snow,
 /area/borealis2/outdoors/exterior/traderpad/interior)
 "os" = (
 /obj/machinery/door/airlock/glass_external/public{
-	welded = 1
+	welded = 1;
+	req_one_access = null
 	},
 /turf/simulated/floor/tiled/old_tile/gray/turfpack/cryogaia,
 /area/borealis2/outdoors/exterior/explore1/interior)
@@ -243,8 +247,9 @@
 	id_tag = "trade_shuttle_dock_inner";
 	locked = 1;
 	name = "Dock One Internal Access";
-	req_access = newlist()
+	req_one_access = null
 	},
+/obj/effect/mapping_helpers/airlock/access/any/engineering/external,
 /turf/simulated/floor/tiled/dark,
 /area/borealis2/outdoors/exterior/traderpad/interior)
 "sK" = (
@@ -257,7 +262,9 @@
 /area/borealis2/outdoors/exterior)
 "tc" = (
 /obj/effect/floor_decal/rust/color_rustedfull,
-/obj/machinery/door/airlock/glass_external/public,
+/obj/machinery/door/airlock/glass_external/public{
+	req_one_access = null
+	},
 /turf/simulated/floor/tiled/old_tile/gray/turfpack/cryogaia,
 /area/borealis2/outdoors/exterior/explore1/interior)
 "ue" = (
@@ -385,12 +392,11 @@
 	icon_state = "door_locked";
 	id_tag = "trade_shuttle_dock_outer";
 	locked = 1;
-	name = "Dock One External Access";
-	req_access = newlist();
-	req_one_access = list(13,52)
+	name = "Dock One External Access"
 	},
 /obj/effect/floor_decal/industrial/hatch/yellow,
 /obj/machinery/shield_diffuser,
+/obj/effect/mapping_helpers/airlock/access/any/engineering/external,
 /turf/simulated/floor/tiled/dark,
 /area/borealis2/outdoors/exterior/traderpad/interior)
 "Hg" = (
@@ -449,12 +455,11 @@
 	icon_state = "door_locked";
 	id_tag = "trade_shuttle_dock_outer";
 	locked = 1;
-	name = "Dock One External Access";
-	req_access = newlist();
-	req_one_access = list(13,52)
+	name = "Dock One External Access"
 	},
 /obj/effect/floor_decal/industrial/hatch/yellow,
 /obj/machinery/shield_diffuser,
+/obj/effect/mapping_helpers/airlock/access/any/engineering/external,
 /turf/simulated/floor/tiled/dark,
 /area/borealis2/outdoors/exterior/traderpad/interior)
 "KS" = (
@@ -632,7 +637,10 @@
 /area/borealis2/outdoors/exterior/traderpad/interior)
 "YJ" = (
 /obj/effect/floor_decal/rust/color_rustedfull,
-/obj/machinery/door/airlock/glass_external,
+/obj/machinery/door/airlock/glass_external{
+	req_one_access = null
+	},
+/obj/effect/mapping_helpers/airlock/access/any/engineering/external,
 /turf/simulated/floor/tiled/old_tile/gray/turfpack/cryogaia,
 /area/borealis2/outdoors/exterior/explore1/interior)
 "Zp" = (
