@@ -811,7 +811,9 @@
 /obj/effect/floor_decal/corner/red{
 	dir = 9
 	},
-/obj/effect/mapping_helpers/airlock/access/any/security/general,
+/obj/effect/mapping_helpers/airlock/access/any/security/general{
+	apply_to_windoors = 1
+	},
 /turf/unsimulated/floor{
 	dir = 5;
 	icon_state = "vault"
@@ -831,7 +833,9 @@
 	dir = 2;
 	name = "AI Core Door"
 	},
-/obj/effect/mapping_helpers/airlock/access/any/admin/captain,
+/obj/effect/mapping_helpers/airlock/access/any/admin/captain{
+	apply_to_windoors = 1
+	},
 /turf/unsimulated/floor{
 	icon_state = "steel"
 	},
@@ -967,14 +971,6 @@
 	icon_state = "floor_red"
 	},
 /area/shuttle/arrival/pre_game)
-"cf" = (
-/obj/machinery/door/airlock/centcom{
-	name = "General Access";
-	req_access = list(101)
-	},
-/obj/effect/mapping_helpers/airlock/access/any/admin/general,
-/turf/simulated/floor/plating,
-/area/shuttle/administration/centcom)
 "cg" = (
 /obj/machinery/door/airlock/external,
 /obj/effect/floor_decal/industrial/warning,
@@ -988,7 +984,9 @@
 	name = "Weapons locker";
 	req_access = null
 	},
-/obj/effect/mapping_helpers/airlock/access/any/security/general,
+/obj/effect/mapping_helpers/airlock/access/any/security/general{
+	apply_to_windoors = 1
+	},
 /turf/unsimulated/floor{
 	icon_state = "grass0";
 	name = "grass"
@@ -1289,7 +1287,9 @@
 /obj/effect/floor_decal/corner/red{
 	dir = 9
 	},
-/obj/effect/mapping_helpers/airlock/access/any/security/general,
+/obj/effect/mapping_helpers/airlock/access/any/security/general{
+	apply_to_windoors = 1
+	},
 /turf/unsimulated/floor{
 	dir = 5;
 	icon_state = "vault"
@@ -4209,7 +4209,9 @@
 	name = "Weapons locker";
 	req_access = null
 	},
-/obj/effect/mapping_helpers/airlock/access/any/security/general,
+/obj/effect/mapping_helpers/airlock/access/any/security/general{
+	apply_to_windoors = 1
+	},
 /turf/unsimulated/floor{
 	dir = 5;
 	icon_state = "vault"
@@ -5750,7 +5752,9 @@
 /obj/item/clothing/head/helmet/riot,
 /obj/structure/window/reinforced,
 /obj/effect/floor_decal/corner/red/full,
-/obj/effect/mapping_helpers/airlock/access/any/security/general,
+/obj/effect/mapping_helpers/airlock/access/any/security/general{
+	apply_to_windoors = 1
+	},
 /turf/unsimulated/floor{
 	dir = 5;
 	icon_state = "vault"
@@ -11079,7 +11083,9 @@
 /obj/effect/floor_decal/corner/red/full{
 	dir = 4
 	},
-/obj/effect/mapping_helpers/airlock/access/any/admin/general,
+/obj/effect/mapping_helpers/airlock/access/any/admin/general{
+	apply_to_windoors = 1
+	},
 /turf/unsimulated/floor{
 	dir = 5;
 	icon_state = "vault"
@@ -11380,7 +11386,9 @@
 /obj/effect/floor_decal/corner/red{
 	dir = 9
 	},
-/obj/effect/mapping_helpers/airlock/access/any/security/general,
+/obj/effect/mapping_helpers/airlock/access/any/security/general{
+	apply_to_windoors = 1
+	},
 /turf/unsimulated/floor{
 	dir = 5;
 	icon_state = "vault"
@@ -30468,7 +30476,7 @@ as
 as
 xG
 Id
-cf
+ai
 PY
 PY
 PY

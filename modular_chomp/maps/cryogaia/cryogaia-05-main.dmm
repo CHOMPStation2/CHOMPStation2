@@ -334,7 +334,6 @@
 	health = 1e+006;
 	pixel_x = -4
 	},
-/obj/effect/mapping_helpers/airlock/access/any/security/general,
 /obj/effect/mapping_helpers/airlock/access/any/security/general{
 	apply_to_windoors = 1
 	},
@@ -721,7 +720,6 @@
 "alE" = (
 /obj/machinery/door/airlock/command{
 	name = "Head of Personnel";
-	req_access = newlist();
 	req_one_access = null
 	},
 /obj/machinery/door/firedoor/border_only,
@@ -1023,7 +1021,9 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 4
 	},
-/obj/effect/mapping_helpers/airlock/access/any/security/brig,
+/obj/effect/mapping_helpers/airlock/access/any/security/brig{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/red,
 /area/security/outpost)
 "aqL" = (
@@ -5187,7 +5187,9 @@
 /obj/machinery/door/window/brigdoor/westright{
 	req_access = null
 	},
-/obj/effect/mapping_helpers/airlock/access/any/science/rd,
+/obj/effect/mapping_helpers/airlock/access/any/science/rd{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/white,
 /area/rnd/rdoffice)
 "bYr" = (
@@ -6102,7 +6104,8 @@
 	name = "Bar"
 	},
 /obj/machinery/stationboiler_radiator{
-	dir = 8
+	dir = 8;
+	apply_to_windoors = 1
 	},
 /obj/effect/mapping_helpers/airlock/access/any/service/bar,
 /turf/simulated/floor/lino,
@@ -11754,7 +11757,7 @@
 /obj/machinery/door/airlock/glass_security{
 	id_tag = "detdoor";
 	name = "Detective";
-	req_access = list(4)
+	req_one_access = null
 	},
 /obj/machinery/door/firedoor/glass,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
@@ -12547,7 +12550,9 @@
 	name = "Biohazard Shutter";
 	opacity = 0
 	},
-/obj/effect/mapping_helpers/airlock/access/any/science/robotics,
+/obj/effect/mapping_helpers/airlock/access/any/science/robotics{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled,
 /area/assembly/robotics)
 "eVw" = (
@@ -18517,7 +18522,9 @@
 /obj/machinery/door/window/northright{
 	name = "Engine Waste"
 	},
-/obj/effect/mapping_helpers/airlock/access/any/engineering/atmos,
+/obj/effect/mapping_helpers/airlock/access/any/engineering/atmos{
+	apply_to_windoors = 1
+	},
 /obj/effect/mapping_helpers/airlock/access/any/engineering/engine_equipment{
 	apply_to_windoors = 1
 	},
@@ -26557,7 +26564,9 @@
 /obj/item/tank/oxygen,
 /obj/item/clothing/suit/space/void/medical/emt,
 /obj/item/clothing/head/helmet/space/void/medical/emt,
-/obj/effect/mapping_helpers/airlock/access/any/medical/general,
+/obj/effect/mapping_helpers/airlock/access/any/medical/general{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/white,
 /area/medical/medbay_emt_bay)
 "kBu" = (
@@ -28114,7 +28123,9 @@
 	dir = 1
 	},
 /obj/item/clothing/shoes/boots/winter/medical,
-/obj/effect/mapping_helpers/airlock/access/any/medical/general,
+/obj/effect/mapping_helpers/airlock/access/any/medical/general{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/white,
 /area/medical/medbay_emt_bay)
 "lkX" = (
@@ -30000,7 +30011,9 @@
 /obj/machinery/atmospherics/pipe/manifold/hidden/scrubbers{
 	dir = 8
 	},
-/obj/effect/mapping_helpers/airlock/access/any/security/general,
+/obj/effect/mapping_helpers/airlock/access/any/security/general{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/red,
 /area/security/outpost)
 "lXq" = (
@@ -31802,7 +31815,9 @@
 	name = "Engine Waste"
 	},
 /obj/machinery/stationboiler_radiator,
-/obj/effect/mapping_helpers/airlock/access/any/engineering/atmos,
+/obj/effect/mapping_helpers/airlock/access/any/engineering/atmos{
+	apply_to_windoors = 1
+	},
 /obj/effect/mapping_helpers/airlock/access/any/engineering/engine_equipment{
 	apply_to_windoors = 1
 	},
@@ -39958,7 +39973,9 @@
 	name = "Security Checkpoint";
 	req_access = null
 	},
-/obj/effect/mapping_helpers/airlock/access/any/security/general,
+/obj/effect/mapping_helpers/airlock/access/any/security/general{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/plating/snow/turfpack/cryogaia,
 /area/borealis2/outdoors/grounds)
 "pJr" = (
@@ -43327,7 +43344,6 @@
 /obj/machinery/door/airlock/command{
 	id_tag = "HoSdoor";
 	name = "Head of Security";
-	req_access = newlist();
 	req_one_access = null
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
@@ -44967,7 +44983,9 @@
 /obj/structure/table/reinforced,
 /obj/machinery/door/window/westright,
 /obj/machinery/door/window/eastright,
-/obj/effect/mapping_helpers/airlock/access/any/science/toxins,
+/obj/effect/mapping_helpers/airlock/access/any/science/toxins{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled,
 /area/assembly/robotics)
 "rNf" = (
@@ -45703,7 +45721,9 @@
 	dir = 6
 	},
 /obj/effect/mapping_helpers/airlock/access/any/medical/general,
-/obj/effect/mapping_helpers/airlock/access/any/medical/surgery,
+/obj/effect/mapping_helpers/airlock/access/any/medical/surgery{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/white,
 /area/medical/reception)
 "sbs" = (
@@ -51917,7 +51937,9 @@
 	dir = 5
 	},
 /obj/effect/mapping_helpers/airlock/access/any/medical/general,
-/obj/effect/mapping_helpers/airlock/access/any/medical/surgery,
+/obj/effect/mapping_helpers/airlock/access/any/medical/surgery{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/white,
 /area/medical/reception)
 "uKd" = (
@@ -56708,7 +56730,9 @@
 /obj/structure/window/reinforced{
 	dir = 1
 	},
-/obj/effect/mapping_helpers/airlock/access/any/science/rd,
+/obj/effect/mapping_helpers/airlock/access/any/science/rd{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/techfloor/grid,
 /area/server)
 "wGu" = (
@@ -60208,7 +60232,9 @@
 	name = "Kitchen Shutters"
 	},
 /obj/machinery/door/window/westright,
-/obj/effect/mapping_helpers/airlock/access/any/service/kitchen,
+/obj/effect/mapping_helpers/airlock/access/any/service/kitchen{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/white,
 /area/crew_quarters/kitchen)
 "yby" = (
@@ -60573,7 +60599,9 @@
 	dir = 5
 	},
 /obj/effect/mapping_helpers/airlock/access/any/medical/general,
-/obj/effect/mapping_helpers/airlock/access/any/medical/surgery,
+/obj/effect/mapping_helpers/airlock/access/any/medical/surgery{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/white,
 /area/medical/reception)
 "yhY" = (
@@ -60603,9 +60631,7 @@
 /turf/simulated/floor/carpet/blue2,
 /area/crew_quarters/captain)
 "yiT" = (
-/obj/machinery/door/airlock/maintenance{
-	req_access = list(12)
-	},
+/obj/machinery/door/airlock/maintenance,
 /obj/machinery/door/firedoor/border_only,
 /obj/effect/mapping_helpers/airlock/access/any/engineering/maintenance,
 /turf/simulated/floor,

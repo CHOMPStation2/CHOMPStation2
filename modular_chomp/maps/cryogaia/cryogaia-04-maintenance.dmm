@@ -8043,8 +8043,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /obj/machinery/door/airlock/vault/bolted{
 	name = "AI core";
-	req_access = newlist();
-	req_one_access = list(16,53,52)
+	req_one_access = null
 	},
 /obj/machinery/door/blast/regular{
 	id = "AICore";
@@ -23388,7 +23387,6 @@
 /obj/machinery/door/firedoor/border_only,
 /obj/machinery/door/airlock/highsecurity{
 	name = "Core Integrity and Cyborg Access";
-	req_access = newlist();
 	req_one_access = null
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
@@ -30592,7 +30590,9 @@
 	dir = 4
 	},
 /obj/structure/barricade,
-/obj/effect/mapping_helpers/airlock/access/any/science/toxins,
+/obj/effect/mapping_helpers/airlock/access/any/science/toxins{
+	apply_to_windoors = 1
+	},
 /obj/effect/mapping_helpers/airlock/access/any/science/robotics{
 	apply_to_windoors = 1
 	},
@@ -32172,7 +32172,9 @@
 	dir = 8
 	},
 /obj/structure/barricade,
-/obj/effect/mapping_helpers/airlock/access/any/science/toxins,
+/obj/effect/mapping_helpers/airlock/access/any/science/toxins{
+	apply_to_windoors = 1
+	},
 /obj/effect/mapping_helpers/airlock/access/any/science/robotics{
 	apply_to_windoors = 1
 	},
@@ -33424,7 +33426,6 @@
 /obj/machinery/door/firedoor/border_only,
 /obj/machinery/door/airlock/highsecurity{
 	name = "Messaging Server";
-	req_access = newlist();
 	req_one_access = null
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
@@ -35198,7 +35199,9 @@
 	layer = 3.1;
 	name = "Cafe Shutters"
 	},
-/obj/effect/mapping_helpers/airlock/access/any/service/kitchen,
+/obj/effect/mapping_helpers/airlock/access/any/service/kitchen{
+	apply_to_windoors = 1
+	},
 /obj/effect/mapping_helpers/airlock/access/any/service/bar{
 	apply_to_windoors = 1
 	},
@@ -35241,7 +35244,9 @@
 /obj/structure/table/standard,
 /obj/machinery/door/firedoor/glass,
 /obj/machinery/door/window/westright,
-/obj/effect/mapping_helpers/airlock/access/any/service/hydroponics,
+/obj/effect/mapping_helpers/airlock/access/any/service/hydroponics{
+	apply_to_windoors = 1
+	},
 /obj/effect/mapping_helpers/airlock/access/any/service/kitchen{
 	apply_to_windoors = 1
 	},
@@ -35936,7 +35941,9 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 8
 	},
-/obj/effect/mapping_helpers/airlock/access/any/service/library,
+/obj/effect/mapping_helpers/airlock/access/any/service/library{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/wood,
 /area/library)
 "sBM" = (
@@ -42997,7 +43004,9 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 4
 	},
-/obj/effect/mapping_helpers/airlock/access/any/medical/virology,
+/obj/effect/mapping_helpers/airlock/access/any/medical/virology{
+	apply_to_windoors = 1
+	},
 /turf/simulated/floor/tiled/white,
 /area/medical/virology)
 "xbP" = (
