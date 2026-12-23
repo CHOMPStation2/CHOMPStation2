@@ -37,7 +37,7 @@
 /turf/simulated/floor/turfpack/cryogaia,
 /area/mine/explored/underdark)
 "k" = (
-/obj/mecha/working/ripley/abandoned,
+/obj/mecha/working/ripley/mining,
 /turf/simulated/mineral/floor/ignore_cavegen,
 /area/mine/explored/underdark)
 "l" = (

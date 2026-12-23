@@ -123,7 +123,7 @@
 /obj/random/multiple/underdark/ores/item_to_spawn()
 	return pick(
 				prob(9);list(
-							/obj/item/storage/bag/ore,
+							/obj/item/ore_bag,
 							/obj/item/shovel,
 							/obj/item/ore/glass,
 							/obj/item/ore/glass,
@@ -143,7 +143,7 @@
 							/obj/item/ore/hydrogen
 							),
 				prob(7);list(
-							/obj/item/storage/bag/ore,
+							/obj/item/ore_bag,
 							/obj/item/pickaxe,
 							/obj/item/ore/osmium,
 							/obj/item/ore/osmium,
@@ -267,24 +267,3 @@
 				prob(2);list(/obj/item/mecha_parts/mecha_equipment/weapon/energy/flamer/rigged),
 				prob(1);list(/obj/item/mecha_parts/mecha_equipment/tool/drill/diamonddrill),
 				)
-
-//POI STUFF
-CRYOGAIA_TURF_CREATE(/turf/simulated/mineral/ignore_oregen)
-CRYOGAIA_TURF_CREATE(/turf/simulated/mineral/floor/ignore_oregen)
-CRYOGAIA_TURF_CREATE(/turf/simulated/mineral/ignore_cavegen)
-CRYOGAIA_TURF_CREATE(/turf/simulated/mineral/floor/ignore_cavegen)
-
-//Vault2
-CRYOGAIA_TURF_CREATE(/turf/simulated/floor/tiled/freezer)
-
-//Abandonedshelter
-CRYOGAIA_TURF_CREATE(/turf/simulated/shuttle/floor/voidcraft)
-
-//Goldhall
-CRYOGAIA_TURF_CREATE(/turf/simulated/floor/tiled/kafel_full/yellow)
-
-//Mechbay
-/obj/mecha/working/ripley/abandoned/Initialize()
-	..()
-	for(var/obj/item/mecha_parts/mecha_tracking/B in src.contents)	//Deletes the beacon so it can't be found easily
-		qdel(B)
