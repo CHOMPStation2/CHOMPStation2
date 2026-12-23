@@ -202,8 +202,7 @@
 	},
 /obj/machinery/door/firedoor/glass,
 /obj/machinery/door/airlock{
-	name = "RS8";
-	req_access = list(8008)
+	name = "RS8"
 	},
 /turf/simulated/floor/plating,
 /area/residential/room8)
@@ -257,8 +256,7 @@
 	},
 /obj/machinery/door/firedoor/glass,
 /obj/machinery/door/airlock{
-	name = "RS10";
-	req_access = list(8010)
+	name = "RS10"
 	},
 /turf/simulated/floor/plating,
 /area/residential/room10)
@@ -699,8 +697,7 @@
 	},
 /obj/machinery/door/firedoor/glass,
 /obj/machinery/door/airlock{
-	name = "RS11";
-	req_access = list(8011)
+	name = "RS11"
 	},
 /turf/simulated/floor/plating,
 /area/residential/room11)
@@ -2298,8 +2295,7 @@
 	},
 /obj/machinery/door/firedoor/glass,
 /obj/machinery/door/airlock{
-	name = "RS12";
-	req_access = list(8012)
+	name = "RS12"
 	},
 /turf/simulated/floor/plating,
 /area/residential/room12)
@@ -2451,8 +2447,7 @@
 	},
 /obj/machinery/door/firedoor/glass,
 /obj/machinery/door/airlock{
-	name = "RS5";
-	req_access = list(8005)
+	name = "RS5"
 	},
 /turf/simulated/floor/plating,
 /area/residential/room5)
@@ -3048,8 +3043,7 @@
 	},
 /obj/machinery/door/firedoor/glass,
 /obj/machinery/door/airlock{
-	name = "RS9";
-	req_access = list(8009)
+	name = "RS9"
 	},
 /turf/simulated/floor/plating,
 /area/residential/room9)

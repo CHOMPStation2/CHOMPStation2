@@ -38,8 +38,11 @@
 /turf/simulated/floor/tiled/steel_dirty,
 /area/mine/unexplored/underdark)
 "ak" = (
-/obj/machinery/door/airlock/maintenance/cargo,
-/turf/simulated/floor/turfpack/cryogaia,
+/obj/machinery/door/airlock/maintenance/cargo{
+	req_one_access = null
+	},
+/obj/effect/mapping_helpers/airlock/access/any/supply/mining,
+/turf/simulated/floor/plating/turfpack/cryogaia,
 /area/mine/unexplored/underdark)
 "al" = (
 /obj/machinery/light/small{

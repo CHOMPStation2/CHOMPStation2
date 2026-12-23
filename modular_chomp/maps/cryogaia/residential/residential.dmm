@@ -17,8 +17,7 @@
 "ad" = (
 /obj/machinery/door/firedoor/glass,
 /obj/machinery/door/airlock{
-	name = "RM3";
-	req_access = list(8103)
+	name = "RM3"
 	},
 /turf/simulated/floor/plating,
 /area/residential/corridors)
@@ -163,8 +162,7 @@
 /area/residential/corridors)
 "aE" = (
 /obj/machinery/door/airlock{
-	name = "RM1";
-	req_access = list(8101)
+	name = "RM1"
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 4
@@ -176,6 +174,7 @@
 	icon_state = "4-8"
 	},
 /obj/machinery/door/firedoor/glass,
+/obj/effect/mapping_helpers/airlock/inaccessible,
 /turf/simulated/floor/plating,
 /area/space)
 "aH" = (
@@ -375,8 +374,7 @@
 /area/residential/room2)
 "bX" = (
 /obj/machinery/door/airlock{
-	name = "RS2";
-	req_access = list(8002)
+	name = "RS2"
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 4
@@ -535,16 +533,14 @@
 	},
 /obj/machinery/door/firedoor/glass,
 /obj/machinery/door/airlock{
-	name = "RM4";
-	req_access = list(8104)
+	name = "RM4"
 	},
 /turf/simulated/floor/tiled/eris/white,
 /area/residential/corridors)
 "cO" = (
 /obj/machinery/door/firedoor/glass,
 /obj/machinery/door/airlock{
-	name = "RM4";
-	req_access = list(8104)
+	name = "RM4"
 	},
 /turf/simulated/floor/tiled/eris/white,
 /area/residential/corridors)
@@ -714,8 +710,7 @@
 	},
 /obj/machinery/door/firedoor/glass,
 /obj/machinery/door/airlock{
-	name = "RS13";
-	req_access = list(8013)
+	name = "RS13"
 	},
 /obj/effect/decal/cleanable/dirt,
 /turf/simulated/floor/wood,
@@ -881,8 +876,7 @@
 	},
 /obj/machinery/door/firedoor/glass,
 /obj/machinery/door/airlock{
-	name = "RS13";
-	req_access = list(8013)
+	name = "RS13"
 	},
 /turf/simulated/floor/plating,
 /area/residential/corridors)
@@ -934,9 +928,9 @@
 /area/residential/lobby)
 "fq" = (
 /obj/machinery/door/airlock/external{
-	name = "S3";
-	req_access = list(8203)
+	name = "S3"
 	},
+/obj/effect/mapping_helpers/airlock/inaccessible,
 /turf/simulated/floor/reinforced,
 /area/residential/ship_bay)
 "fs" = (
@@ -1194,8 +1188,7 @@
 /area/residential/room7)
 "gz" = (
 /obj/machinery/door/airlock{
-	name = "RM1";
-	req_access = list(8101)
+	name = "RM1"
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 4
@@ -1366,8 +1359,7 @@
 /area/residential/mroom4)
 "hq" = (
 /obj/machinery/door/airlock{
-	name = "RS4";
-	req_access = list(8004)
+	name = "RS4"
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 4
@@ -1476,8 +1468,11 @@
 	id_tag = "residential_dock_north_mech";
 	pixel_y = -19
 	},
-/obj/machinery/door/airlock/glass_external,
+/obj/machinery/door/airlock/glass_external{
+	req_one_access = null
+	},
 /obj/effect/map_helper/airlock/door/ext_door,
+/obj/effect/mapping_helpers/airlock/access/any/engineering/external,
 /turf/simulated/floor/tiled/dark,
 /area/residential/docking_lobby)
 "ii" = (
@@ -2086,11 +2081,14 @@
 /turf/simulated/floor/lino,
 /area/residential/room13)
 "my" = (
-/obj/machinery/door/airlock/engineering,
+/obj/machinery/door/airlock/engineering{
+	req_one_access = null
+	},
 /obj/structure/cable{
 	icon_state = "1-2"
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
+/obj/effect/mapping_helpers/airlock/access/any/engineering/general,
 /turf/simulated/floor,
 /area/residential/corridors)
 "mz" = (
@@ -2170,8 +2168,7 @@
 /area/residential/mroom4)
 "mL" = (
 /obj/machinery/door/airlock/gold{
-	name = "Mansion";
-	req_access = list(8100)
+	name = "Mansion"
 	},
 /turf/simulated/floor/tiled,
 /area/residential/mansion)
@@ -2272,12 +2269,15 @@
 /area/residential/mroom4)
 "nr" = (
 /obj/effect/forcefield,
-/obj/machinery/door/airlock/engineering,
+/obj/machinery/door/airlock/engineering{
+	req_one_access = null
+	},
 /obj/machinery/door/blast/regular,
 /obj/structure/cable{
 	icon_state = "1-2"
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
+/obj/effect/mapping_helpers/airlock/access/any/engineering/general,
 /turf/simulated/floor/plating,
 /area/residential/powerroom)
 "ns" = (
@@ -2291,9 +2291,7 @@
 /turf/simulated/floor/reinforced,
 /area/residential/ship_bay)
 "nx" = (
-/obj/machinery/door/airlock/multi_tile/glass{
-	req_access = newlist()
-	},
+/obj/machinery/door/airlock/multi_tile/glass,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /obj/structure/cable{
@@ -2850,8 +2848,7 @@
 	},
 /obj/machinery/door/firedoor/glass,
 /obj/machinery/door/airlock{
-	name = "RS10";
-	req_access = list(8010)
+	name = "RS10"
 	},
 /turf/simulated/floor/plating,
 /area/residential/room10)
@@ -3023,8 +3020,7 @@
 "sB" = (
 /obj/machinery/door/firedoor/glass,
 /obj/machinery/door/airlock{
-	name = "RM5";
-	req_access = list(8105)
+	name = "RM5"
 	},
 /turf/simulated/floor/plating,
 /area/residential/corridors)
@@ -3115,8 +3111,7 @@
 /area/residential/mroom2)
 "sZ" = (
 /obj/machinery/door/airlock{
-	name = "RM2";
-	req_access = list(8102)
+	name = "RM2"
 	},
 /obj/structure/cable{
 	icon_state = "4-8"
@@ -3204,8 +3199,11 @@
 /turf/simulated/floor/plating,
 /area/residential/mroom4)
 "tR" = (
-/obj/machinery/door/airlock/engineering,
+/obj/machinery/door/airlock/engineering{
+	req_one_access = null
+	},
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/obj/effect/mapping_helpers/airlock/access/any/engineering/general,
 /turf/simulated/floor,
 /area/residential/corridors)
 "tS" = (
@@ -3272,9 +3270,7 @@
 /turf/simulated/floor/tiled/white,
 /area/residential/room6)
 "uu" = (
-/obj/machinery/door/airlock/multi_tile/glass{
-	req_access = newlist()
-	},
+/obj/machinery/door/airlock/multi_tile/glass,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /obj/structure/cable{
@@ -3668,8 +3664,7 @@
 	},
 /obj/machinery/door/firedoor/glass,
 /obj/machinery/door/airlock{
-	name = "RS11";
-	req_access = list(8011)
+	name = "RS11"
 	},
 /turf/simulated/floor/plating,
 /area/residential/room11)
@@ -3720,8 +3715,7 @@
 /area/residential/docking_lobby)
 "yb" = (
 /obj/machinery/door/airlock{
-	name = "RM3";
-	req_access = list(8103)
+	name = "RM3"
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 4
@@ -3773,8 +3767,7 @@
 /area/residential/mroom4)
 "yq" = (
 /obj/machinery/door/airlock/gold{
-	name = "Mansion";
-	req_access = list(8100)
+	name = "Mansion"
 	},
 /obj/structure/cable{
 	icon_state = "4-8"
@@ -3990,8 +3983,7 @@
 /area/residential/room6)
 "zW" = (
 /obj/machinery/door/airlock{
-	name = "RS5";
-	req_access = list(8005)
+	name = "RS5"
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 4
@@ -4245,8 +4237,7 @@
 /area/residential/mansion)
 "BJ" = (
 /obj/machinery/door/airlock{
-	name = "RS3";
-	req_access = list(8003)
+	name = "RS3"
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 4
@@ -4350,8 +4341,7 @@
 	},
 /obj/machinery/door/firedoor/glass,
 /obj/machinery/door/airlock{
-	name = "RS8";
-	req_access = list(8008)
+	name = "RS8"
 	},
 /turf/simulated/floor/plating,
 /area/residential/corridors)
@@ -4439,8 +4429,7 @@
 	},
 /obj/machinery/door/firedoor/glass,
 /obj/machinery/door/airlock{
-	name = "RS12";
-	req_access = list(8012)
+	name = "RS12"
 	},
 /turf/simulated/floor/plating,
 /area/residential/room12)
@@ -4737,8 +4726,7 @@
 /area/residential/mroom2)
 "El" = (
 /obj/machinery/door/airlock{
-	name = "RS1";
-	req_access = list(8001)
+	name = "RS1"
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 4
@@ -4874,8 +4862,7 @@
 /area/residential/room13)
 "ET" = (
 /obj/machinery/door/airlock{
-	name = "RM2";
-	req_access = list(8102)
+	name = "RM2"
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 4
@@ -5043,11 +5030,14 @@
 	id_tag = "residential_dock_north_mech";
 	pixel_y = -19
 	},
-/obj/machinery/door/airlock/glass_external,
+/obj/machinery/door/airlock/glass_external{
+	req_one_access = null
+	},
 /obj/effect/map_helper/airlock/door/int_door,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 4
 	},
+/obj/effect/mapping_helpers/airlock/access/any/engineering/external,
 /turf/simulated/floor/tiled/dark,
 /area/residential/docking_lobby)
 "FZ" = (
@@ -5154,9 +5144,7 @@
 /turf/simulated/floor/wood,
 /area/residential/mansion)
 "GT" = (
-/obj/machinery/door/airlock/multi_tile/glass{
-	req_access = newlist()
-	},
+/obj/machinery/door/airlock/multi_tile/glass,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /obj/structure/cable{
@@ -5332,8 +5320,7 @@
 	},
 /obj/machinery/door/firedoor/glass,
 /obj/machinery/door/airlock{
-	name = "RS12";
-	req_access = list(8012)
+	name = "RS12"
 	},
 /turf/simulated/floor/plating,
 /area/residential/corridors)
@@ -5611,8 +5598,7 @@
 /area/residential/powerroom)
 "JQ" = (
 /obj/machinery/door/airlock{
-	name = "RS6";
-	req_access = list(8006)
+	name = "RS6"
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 4
@@ -6068,8 +6054,7 @@
 	},
 /obj/machinery/door/firedoor/glass,
 /obj/machinery/door/airlock{
-	name = "RS9";
-	req_access = list(8009)
+	name = "RS9"
 	},
 /turf/simulated/floor/plating,
 /area/residential/corridors)
@@ -6249,8 +6234,7 @@
 	},
 /obj/machinery/door/firedoor/glass,
 /obj/machinery/door/airlock{
-	name = "RS7";
-	req_access = list(8007)
+	name = "RS7"
 	},
 /turf/simulated/floor/plating,
 /area/residential/corridors)
@@ -6282,10 +6266,10 @@
 /area/residential/room1)
 "Om" = (
 /obj/machinery/door/airlock{
-	name = "RM1";
-	req_access = list(8101)
+	name = "RM1"
 	},
 /obj/machinery/door/firedoor/glass,
+/obj/effect/mapping_helpers/airlock/inaccessible,
 /turf/simulated/floor/plating,
 /area/space)
 "On" = (
@@ -6344,9 +6328,12 @@
 /area/residential/medbay)
 "Ov" = (
 /obj/effect/forcefield,
-/obj/machinery/door/airlock/engineering,
+/obj/machinery/door/airlock/engineering{
+	req_one_access = null
+	},
 /obj/machinery/door/blast/regular,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/obj/effect/mapping_helpers/airlock/access/any/engineering/general,
 /turf/simulated/floor/plating,
 /area/residential/powerroom)
 "Ow" = (
@@ -6661,8 +6648,7 @@
 	},
 /obj/machinery/door/firedoor/glass,
 /obj/machinery/door/airlock{
-	name = "RS14";
-	req_access = list(8014)
+	name = "RS14"
 	},
 /turf/simulated/floor/plating,
 /area/residential/corridors)
@@ -6922,8 +6908,7 @@
 	},
 /obj/machinery/door/firedoor/glass,
 /obj/machinery/door/airlock{
-	name = "RS10";
-	req_access = list(8010)
+	name = "RS10"
 	},
 /turf/simulated/floor/plating,
 /area/residential/corridors)
@@ -7036,8 +7021,7 @@
 	},
 /obj/machinery/door/firedoor/glass,
 /obj/machinery/door/airlock{
-	name = "RM5";
-	req_access = list(8105)
+	name = "RM5"
 	},
 /turf/simulated/floor/plating,
 /area/residential/corridors)
@@ -7156,8 +7140,7 @@
 	},
 /obj/machinery/door/firedoor/glass,
 /obj/machinery/door/airlock{
-	name = "RS9";
-	req_access = list(8009)
+	name = "RS9"
 	},
 /turf/simulated/floor/plating,
 /area/residential/room9)
@@ -7179,8 +7162,7 @@
 	},
 /obj/machinery/door/firedoor/glass,
 /obj/machinery/door/airlock{
-	name = "RS14";
-	req_access = list(8014)
+	name = "RS14"
 	},
 /turf/simulated/floor/plating,
 /area/residential/room14)
@@ -7216,8 +7198,7 @@
 /area/residential/room7)
 "Ui" = (
 /obj/machinery/door/airlock{
-	name = "RM1";
-	req_access = list(8101)
+	name = "RM1"
 	},
 /obj/machinery/door/firedoor/glass,
 /turf/simulated/floor/plating,
@@ -7454,8 +7435,7 @@
 	},
 /obj/machinery/door/firedoor/glass,
 /obj/machinery/door/airlock{
-	name = "RS11";
-	req_access = list(8011)
+	name = "RS11"
 	},
 /turf/simulated/floor/plating,
 /area/residential/corridors)
@@ -7752,8 +7732,7 @@
 	},
 /obj/machinery/door/firedoor/glass,
 /obj/machinery/door/airlock{
-	name = "RM6";
-	req_access = list(8106)
+	name = "RM6"
 	},
 /turf/simulated/floor/plating,
 /area/residential/corridors)
@@ -7984,8 +7963,7 @@
 "ZS" = (
 /obj/machinery/door/firedoor/glass,
 /obj/machinery/door/airlock{
-	name = "RM6";
-	req_access = list(8106)
+	name = "RM6"
 	},
 /turf/simulated/floor/plating,
 /area/residential/corridors)

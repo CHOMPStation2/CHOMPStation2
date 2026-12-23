@@ -13,6 +13,7 @@
 	#include "residential/_residential.dm"
 	#include "residential/residential_keys.dm"
 	#include "yw_vrstuff/_vrmaps.dm"
+	#include "submaps/underdark_pois/underdark_things.dm"
 
 	#ifndef AWAY_MISSION_TEST //Don't include these for just testing away missions
 		#include "cryogaia-02-mining.dmm" //mining
