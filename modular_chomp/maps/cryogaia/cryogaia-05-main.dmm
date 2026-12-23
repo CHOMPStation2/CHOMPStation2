@@ -49543,7 +49543,10 @@
 /area/quartermaster/storage)
 "tHX" = (
 /obj/effect/floor_decal/industrial/hatch/yellow,
-/obj/machinery/door/airlock/glass_external,
+/obj/machinery/door/airlock/glass_external{
+	req_one_access = null
+	},
+/obj/effect/mapping_helpers/airlock/access/any/engineering/external,
 /turf/snow/drift{
 	dir = 4
 	},
@@ -64596,7 +64599,7 @@ kCt
 doR
 doR
 doR
-kCt
+doR
 iLK
 rTR
 wMy
@@ -65244,7 +65247,7 @@ kCt
 doR
 doR
 doR
-lbT
+doR
 cpw
 cpw
 cpw
