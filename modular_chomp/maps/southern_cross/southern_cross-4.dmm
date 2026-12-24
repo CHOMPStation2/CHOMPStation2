@@ -537,6 +537,26 @@
 	},
 /turf/simulated/floor/tiled/steel_grid,
 /area/hallway/primary/thirddeck/port)
+"abw" = (
+/obj/structure/toilet,
+/obj/machinery/light/small{
+	dir = 1
+	},
+/obj/effect/floor_decal/steeldecal/steel_decals4{
+	dir = 8
+	},
+/obj/effect/floor_decal/steeldecal/steel_decals4{
+	dir = 5
+	},
+/obj/structure/disposalpipe/trunk,
+/obj/machinery/button/remote/airlock{
+	id = "Dorms-Toilet-1-deck4";
+	name = "Bolt Control";
+	specialfunctions = 4;
+	pixel_y = 25
+	},
+/turf/simulated/floor/tiled/freezer,
+/area/crew_quarters/toilet)
 "abK" = (
 /obj/effect/floor_decal/industrial/warning,
 /turf/simulated/floor/tiled/techfloor,
@@ -5669,7 +5689,8 @@
 /area/maintenance/substation/command)
 "elR" = (
 /obj/machinery/door/airlock{
-	name = "Unit 2"
+	name = "Unit 2";
+	id_tag = "rstroom2-sc-deck4"
 	},
 /obj/structure/disposalpipe/segment{
 	dir = 4
@@ -8147,6 +8168,9 @@
 /obj/structure/disposalpipe/segment{
 	dir = 4
 	},
+/obj/structure/window/basic{
+	dir = 4
+	},
 /turf/simulated/floor/tiled/freezer,
 /area/crew_quarters/heads/sc/restroom)
 "fUI" = (
@@ -9576,6 +9600,12 @@
 /obj/machinery/light/small{
 	dir = 8
 	},
+/obj/machinery/button/remote/airlock{
+	id = "rstroom1s-sc-deck4";
+	name = "Bolt Control";
+	specialfunctions = 4;
+	pixel_y = 25
+	},
 /turf/simulated/floor/tiled/freezer,
 /area/crew_quarters/heads/sc/restroom)
 "hmh" = (
@@ -9584,7 +9614,8 @@
 /area/maintenance/thirddeck/forestarboard)
 "hmi" = (
 /obj/machinery/door/airlock{
-	name = "Unit 1"
+	name = "Unit 1";
+	id_tag = "rstroom1-sc-deck4"
 	},
 /turf/simulated/floor/tiled/freezer,
 /area/crew_quarters/heads/sc/restroom)
@@ -10563,6 +10594,12 @@
 	},
 /obj/structure/disposalpipe/trunk{
 	dir = 4
+	},
+/obj/machinery/button/remote/airlock{
+	id = "rstroom2-sc-deck4";
+	name = "Bolt Control";
+	specialfunctions = 4;
+	pixel_y = 25
 	},
 /turf/simulated/floor/tiled/freezer,
 /area/crew_quarters/heads/sc/restroom)
@@ -15742,6 +15779,10 @@
 /area/maintenance/thirddeck/dormsatmos)
 "mSu" = (
 /obj/structure/bed/chair/comfy/blue,
+/obj/machinery/door/airlock{
+	name = "Unit 2";
+	id_tag = "Dorms8"
+	},
 /turf/simulated/floor/carpet,
 /area/bridge/meeting_room)
 "mSM" = (
@@ -24293,6 +24334,12 @@
 /obj/effect/floor_decal/steeldecal/steel_decals4{
 	dir = 8
 	},
+/obj/machinery/button/remote/airlock{
+	id = "Dorms-Toilet-3-deck4";
+	name = "Bolt Control";
+	specialfunctions = 4;
+	pixel_y = 25
+	},
 /turf/simulated/floor/tiled/freezer,
 /area/crew_quarters/toilet)
 "tIU" = (
@@ -24855,7 +24902,8 @@
 /area/hallway/primary/thirddeck/aftdoorm)
 "ueI" = (
 /obj/machinery/door/airlock{
-	name = "Unit 3"
+	name = "Unit 3";
+	id_tag = "Dorms-Toilet-3-deck4"
 	},
 /turf/simulated/floor/tiled/freezer,
 /area/crew_quarters/toilet)
@@ -24915,7 +24963,8 @@
 /area/maintenance/thirddeck/dormsport)
 "uiC" = (
 /obj/machinery/door/airlock{
-	name = "Unit 2"
+	name = "Unit 2";
+	id_tag = "Dorms-Toilet-2-deck4"
 	},
 /obj/structure/disposalpipe/segment,
 /turf/simulated/floor/tiled/freezer,
@@ -24936,7 +24985,8 @@
 /area/bridge/meeting_room)
 "uju" = (
 /obj/machinery/door/airlock{
-	name = "Unit 1"
+	name = "Unit 1";
+	id_tag = "Dorms-Toilet-1-deck4"
 	},
 /obj/structure/disposalpipe/segment,
 /turf/simulated/floor/tiled/freezer,
@@ -28100,6 +28150,12 @@
 	dir = 5
 	},
 /obj/structure/disposalpipe/trunk,
+/obj/machinery/button/remote/airlock{
+	id = "Dorms-Toilet-2-deck4";
+	name = "Bolt Control";
+	specialfunctions = 4;
+	pixel_y = 25
+	},
 /turf/simulated/floor/tiled/freezer,
 /area/crew_quarters/toilet)
 "wwM" = (
@@ -68475,7 +68531,7 @@ tfk
 hCK
 hCK
 tpf
-wwo
+abw
 uju
 rQi
 tFI
