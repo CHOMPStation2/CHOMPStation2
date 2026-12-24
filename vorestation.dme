@@ -4322,7 +4322,6 @@
 #include "code\modules\multiz\portals_vr.dm"
 #include "code\modules\multiz\stairs.dm"
 #include "code\modules\multiz\turf.dm"
-#include "code\modules\multiz\turf_yw.dm"
 #include "code\modules\news\news_init.dm"
 #include "code\modules\news\newspaper.dm"
 #include "code\modules\news\newspaper_layout.dm"

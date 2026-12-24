@@ -13406,7 +13406,7 @@
 /turf/simulated/floor/plating/snow/turfpack/cryogaia,
 /area/borealis2/outdoors/grounds/upper)
 "Wj" = (
-/turf/simulated/shuttle/floor/white/cryogaia,
+/turf/simulated/shuttle/floor/white/turfpack/cryogaia,
 /area/borealis2/outdoors/grounds/upper)
 "Wk" = (
 /obj/machinery/stationboiler_radiator,

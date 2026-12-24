@@ -10,7 +10,7 @@
 	landmark_station = "escape_station"
 	landmark_transition = "escape_transit"
 	move_time = SHUTTLE_TRANSIT_DURATION_RETURN
-	ceiling_type = /turf/simulated/shuttle/floor/white/cryogaia
+	ceiling_type = /turf/simulated/shuttle/floor/white/turfpack/cryogaia
 
 /obj/effect/shuttle_landmark/southern_cross/escape/offsite
 	name = "NSC Serenity"
@@ -22,7 +22,7 @@
 //////////////////////////////////////////////////////////////
 // Supply shuttle
 /datum/shuttle/autodock/ferry/supply/cargo
-	ceiling_type = /turf/simulated/shuttle/floor/white/cryogaia
+	ceiling_type = /turf/simulated/shuttle/floor/white/turfpack/cryogaia
 
 //////////////////////////////////////////////////////////////
 // Trade Ship
@@ -34,7 +34,7 @@
 	landmark_offsite = "trade_away"
 	landmark_station = "trade_station"
 	docking_controller_tag = "trade_shuttle"
-	ceiling_type = /turf/simulated/shuttle/floor/black/cryogaia
+	ceiling_type = /turf/simulated/shuttle/floor/black/turfpack/cryogaia
 
 /obj/effect/shuttle_landmark/premade/trade/away
 	name = "Deep Space"
@@ -63,7 +63,7 @@
 	announcer = "Automated Traffic Control"
 	arrival_message = "Attention.  A vessel is approaching the colony."
 	departure_message = "Attention.  A vessel is now leaving from the colony."
-	ceiling_type = /turf/simulated/shuttle/floor/black/cryogaia
+	ceiling_type = /turf/simulated/shuttle/floor/black/turfpack/cryogaia
 
 	destination_tags = list(
 		"mercenary_base",
@@ -113,7 +113,7 @@
 	announcer = "Automated Traffic Control"
 	arrival_message = "Attention.  Unidentified object approaching the colony."
 	departure_message = "Attention.  Unidentified object exiting local space.  Unidentified object expected to escape Borealis gravity well with current velocity."
-	ceiling_type = /turf/simulated/shuttle/floor/black/cryogaia
+	ceiling_type = /turf/simulated/shuttle/floor/black/turfpack/cryogaia
 
 	destination_tags = list(
 		"skipjack_start"
@@ -133,7 +133,7 @@
 	landmark_station = "specops_base"
 	landmark_offsite = "specops_station"
 	docking_controller_tag = "specops_shuttle_port"
-	ceiling_type = /turf/simulated/shuttle/floor/black/cryogaia
+	ceiling_type = /turf/simulated/shuttle/floor/black/turfpack/cryogaia
 
 //////////////////////////////////////////////////////////////
 // RogueMiner "Belter: Shuttle
