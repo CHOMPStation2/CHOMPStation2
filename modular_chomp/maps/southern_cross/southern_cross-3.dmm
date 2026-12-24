@@ -1795,17 +1795,6 @@
 /obj/structure/disposalpipe/segment,
 /turf/simulated/floor/tiled/monotile,
 /area/hallway/primary/seconddeck/apcenter)
-"adq" = (
-/obj/machinery/door/firedoor/border_only,
-/obj/machinery/door/airlock/glass_security{
-	id_tag = "BrigFoyer";
-	layer = 2.8;
-	name = "Security Wing";
-	req_access = list(63);
-	req_one_access = null
-	},
-/turf/simulated/floor/plating,
-/area/security/security_hallway)
 "adr" = (
 /obj/machinery/door/airlock/glass{
 	name = "Central Access"
@@ -4114,6 +4103,10 @@
 	dir = 5
 	},
 /obj/structure/disposalpipe/segment,
+/obj/machinery/light{
+	dir = 8;
+	name = "1E-light fixture"
+	},
 /turf/simulated/floor/tiled,
 /area/hallway/primary/seconddeck/fore)
 "ahO" = (
@@ -4398,6 +4391,12 @@
 /obj/item/personal_shield_generator/belt/security/loaded,
 /turf/simulated/floor/tiled/dark,
 /area/security/tactical)
+"aiq" = (
+/obj/machinery/camera/network/second_deck{
+	c_tag = "Second Deck - Dock Hallway 3"
+	},
+/turf/simulated/floor/tiled/dark,
+/area/hallway/primary/seconddeck/dockhallway)
 "ait" = (
 /obj/structure/table/rack{
 	dir = 8;
@@ -8160,6 +8159,10 @@
 	dir = 10
 	},
 /obj/effect/floor_decal/steeldecal/steel_decals4,
+/obj/machinery/light{
+	dir = 1;
+	name = "1N-lighting fixture"
+	},
 /turf/simulated/floor/tiled,
 /area/hallway/primary/seconddeck/port)
 "avl" = (
@@ -8741,9 +8744,6 @@
 	},
 /obj/structure/cable{
 	icon_state = "4-8"
-	},
-/obj/machinery/light{
-	dir = 4
 	},
 /turf/simulated/floor/tiled,
 /area/hallway/primary/seconddeck/port)
@@ -33378,6 +33378,10 @@
 /obj/effect/floor_decal/corner/red/bordercorner{
 	dir = 8
 	},
+/obj/machinery/camera/network/security{
+	c_tag = "SEC - Lobby";
+	dir = 1
+	},
 /turf/simulated/floor/tiled,
 /area/security/lobby)
 "cbo" = (
@@ -33386,14 +33390,6 @@
 	},
 /obj/effect/floor_decal/steeldecal/steel_decals4{
 	dir = 5
-	},
-/obj/structure/disposalpipe/segment,
-/turf/simulated/floor/tiled,
-/area/security/lobby)
-"cbp" = (
-/obj/machinery/camera/network/security{
-	c_tag = "SEC - Lobby";
-	dir = 1
 	},
 /obj/structure/disposalpipe/segment,
 /turf/simulated/floor/tiled,
@@ -34113,7 +34109,7 @@
 	name = "Security Lobby";
 	req_one_access = null
 	},
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/steel_grid,
 /area/security/lobby)
 "cdr" = (
 /obj/machinery/firealarm{
@@ -41450,7 +41446,7 @@
 /obj/machinery/door/airlock/glass{
 	name = "Central Access"
 	},
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/steel_grid,
 /area/hallway/primary/seconddeck/fore)
 "cCe" = (
 /obj/machinery/door/airlock/glass{
@@ -42073,9 +42069,6 @@
 "cDC" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
-/obj/machinery/light{
-	dir = 1
-	},
 /obj/structure/disposalpipe/segment,
 /turf/simulated/floor/tiled,
 /area/hallway/primary/seconddeck/fscenter)
@@ -64567,6 +64560,10 @@
 /obj/effect/floor_decal/corner/purple/bordercorner2{
 	dir = 9
 	},
+/obj/machinery/camera/network/research{
+	c_tag = "SCI - R&D Lab Aft";
+	dir = 1
+	},
 /turf/simulated/floor/tiled/white,
 /area/rnd/research_foyer)
 "oKu" = (
@@ -64614,10 +64611,6 @@
 /turf/simulated/floor/tiled/white,
 /area/rnd/research_foyer)
 "oOB" = (
-/obj/machinery/camera/network/research{
-	c_tag = "SCI - Research Foyer";
-	dir = 1
-	},
 /obj/structure/disposalpipe/sortjunction{
 	dir = 1;
 	name = "Robotics";
@@ -65790,7 +65783,7 @@
 /obj/machinery/door/airlock/glass{
 	name = "Research Access"
 	},
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/steel_grid,
 /area/rnd/research_foyer)
 "pvD" = (
 /obj/effect/floor_decal/industrial/warning{
@@ -70631,6 +70624,10 @@
 	dir = 1
 	},
 /obj/machinery/atmospherics/unary/vent_scrubber/on,
+/obj/machinery/camera/network/second_deck{
+	c_tag = "Second Deck - Starboard Hallway 4";
+	dir = 4
+	},
 /turf/simulated/floor/tiled/dark,
 /area/hallway/primary/seconddeck/starboard)
 "spx" = (
@@ -73340,7 +73337,7 @@
 /obj/machinery/door/airlock/glass{
 	name = "Central Access"
 	},
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/steel_grid,
 /area/hallway/primary/seconddeck/starboard)
 "ufk" = (
 /obj/structure/cable{
@@ -73421,7 +73418,7 @@
 /obj/machinery/door/airlock/glass{
 	name = "Central Access"
 	},
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/steel_grid,
 /area/hallway/primary/seconddeck/starboard)
 "ugI" = (
 /obj/effect/floor_decal/corner/brown/diagonal,
@@ -73583,7 +73580,7 @@
 /obj/machinery/door/airlock/glass{
 	name = "Central Access"
 	},
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/steel_grid,
 /area/hallway/primary/seconddeck/starboard)
 "ujd" = (
 /obj/structure/bed/double,
@@ -73612,10 +73609,6 @@
 	},
 /obj/structure/cable{
 	icon_state = "4-8"
-	},
-/obj/machinery/camera/network/second_deck{
-	c_tag = "Second Deck - Starboard Hallway 4";
-	dir = 4
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 9
@@ -74270,14 +74263,6 @@
 /obj/structure/disposalpipe/segment,
 /turf/simulated/floor/plating,
 /area/storage/emergency_storage/seconddeck/as_emergency)
-"uKp" = (
-/obj/machinery/atmospherics/pipe/simple/hidden/supply,
-/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
-/obj/machinery/camera/network/second_deck{
-	c_tag = "Second Deck - Dock Hallway 3"
-	},
-/turf/simulated/floor/tiled,
-/area/hallway/primary/seconddeck/dockhallway)
 "uLk" = (
 /obj/effect/floor_decal/chapel{
 	dir = 4
@@ -112530,7 +112515,7 @@ unU
 lhV
 eyV
 hVT
-gKU
+aiq
 glE
 gVl
 qIz
@@ -112952,7 +112937,7 @@ bOK
 bSF
 bVB
 bZI
-cbp
+ahR
 cdq
 cfI
 adM
@@ -113046,7 +113031,7 @@ lHu
 oEU
 eBm
 pOp
-uKp
+eOG
 eOG
 wVu
 fyo
@@ -113979,7 +113964,7 @@ bri
 buS
 byS
 bEf
-adq
+bKT
 bPV
 bSK
 bVH
