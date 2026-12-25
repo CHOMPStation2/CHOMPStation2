@@ -192,3 +192,6 @@
 2026-12-24:
   CHOMPStation2StaffMirrorBot:
   - bugfix: two missing vr pref sets in the vorepanel
+2026-12-25:
+  CHOMPStation2StaffMirrorBot:
+  - bugfix: double encode for pda notes
