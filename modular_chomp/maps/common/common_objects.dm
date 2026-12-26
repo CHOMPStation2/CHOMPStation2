@@ -111,3 +111,11 @@
 					/obj/item/clothing/under/soviet,
 					/obj/item/reagent_containers/spray/pepper,
 					/obj/item/melee/classic_baton)
+
+/obj/structure/table/leadreinforcedwood
+	icon_state = "reinf_preview"
+
+/obj/structure/table/leadreinforcedwood/Initialize(mapload)
+	material = get_material_by_name(MAT_LEAD)
+	reinforced = get_material_by_name(MAT_WOOD)
+	. = ..()
