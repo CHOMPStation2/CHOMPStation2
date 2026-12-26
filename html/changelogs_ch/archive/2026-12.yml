@@ -189,3 +189,12 @@
   Will:
   - bugfix: Welding material shards back into sheets no longer places the sheet inside
       the mob's body if done in hand
+2026-12-24:
+  CHOMPStation2StaffMirrorBot:
+  - bugfix: two missing vr pref sets in the vorepanel
+2026-12-25:
+  CHOMPStation2StaffMirrorBot:
+  - bugfix: double encode for pda notes
+2026-12-26:
+  CHOMPStation2StaffMirrorBot:
+  - refactor: moves old byond UIs to tgui
