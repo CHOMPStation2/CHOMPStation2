@@ -49771,7 +49771,7 @@
 	req_one_access = null
 	},
 /obj/effect/mapping_helpers/airlock/access/any/engineering/external,
-/turf/snow/drift{
+/turf/simulated/floor/outdoors/snow/plating/drift/turfpack/cryogaia{
 	dir = 4
 	},
 /area/storage/auxillary)
