@@ -26,8 +26,6 @@
 
 	#define USING_MAP_DATUM /datum/map/cryogaia
 
-	// todo: map.dmm-s here
-
 #elif !defined(MAP_OVERRIDE)
 
 	#warn A map has already been included, ignoring Cryogaia
