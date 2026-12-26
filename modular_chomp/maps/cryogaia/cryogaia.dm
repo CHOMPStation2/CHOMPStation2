@@ -10,7 +10,6 @@
 	#include "cryogaia_shuttles.dm"
 	#include "cryogaia_telecomms.dm"
 	#include "cryogaia_overrides.dm"
-	#include "residential/_residential.dm"
 	#include "residential/residential_keys.dm"
 	#include "yw_vrstuff/_vrmaps.dm"
 	#include "submaps/underdark_pois/underdark_things.dm"

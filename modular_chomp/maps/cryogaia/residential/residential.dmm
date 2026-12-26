@@ -7002,7 +7002,9 @@
 /turf/simulated/floor/wood,
 /area/residential/mansion)
 "SX" = (
-/obj/effect/landmark/residential,
+/obj/effect/landmark{
+	    name = "JoinLateResidential"    
+	},
 /turf/simulated/floor/tiled,
 /area/residential/docking_lobby)
 "SY" = (

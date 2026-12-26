@@ -231,3 +231,15 @@
 	icon_state = "spiderhole"
 	density = FALSE
 	anchored = TRUE
+
+/obj/machinery/cryopod/robot/door/residential
+	name = "Residential Elevator"
+	desc = "Wait aren't you already there?"
+	spawnpoint_type = /datum/spawnpoint/residential
+	announce_channel = "Common"
+	on_store_message = "has left through the Residential area Elevator."
+	on_store_name = "Residential Elevator"
+	on_enter_visible_message = "makes their way into the"
+	on_enter_occupant_message = "You hear cheery music."
+	on_store_visible_message_1 = "hums as it moves"
+	on_store_visible_message_2 = "into the elevator."
