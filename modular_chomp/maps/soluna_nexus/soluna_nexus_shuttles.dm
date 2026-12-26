@@ -76,3 +76,5 @@ ESCAPE_POD(14)
 	defer_initialisation = TRUE
 /datum/shuttle/autodock/multi/mercenary
 	defer_initialisation = TRUE
+/datum/shuttle/autodock/ferry/residential
+	defer_initialisation = TRUE
