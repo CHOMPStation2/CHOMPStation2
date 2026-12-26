@@ -163,7 +163,6 @@
 #include "code\__defines\phobias.dm"
 #include "code\__defines\planets.dm"
 #include "code\__defines\planets_vr.dm"
-#include "code\__defines\planets_yw.dm"
 #include "code\__defines\plants.dm"
 #include "code\__defines\power.dm"
 #include "code\__defines\preferences.dm"
@@ -2356,10 +2355,6 @@
 #include "code\game\turfs\unsimulated\beach_vr.dm"
 #include "code\game\turfs\unsimulated\floor.dm"
 #include "code\game\turfs\unsimulated\planetary.dm"
-<<<<<<< HEAD
-#include "code\game\turfs\unsimulated\planetary_yw.dm"
-=======
->>>>>>> a8921d4aaf (Yawnwider Upports (#19994))
 #include "code\game\turfs\unsimulated\shuttle.dm"
 #include "code\game\turfs\unsimulated\sky_vr.dm"
 #include "code\game\turfs\unsimulated\walls.dm"
@@ -4341,7 +4336,6 @@
 #include "code\modules\multiz\portals_vr.dm"
 #include "code\modules\multiz\stairs.dm"
 #include "code\modules\multiz\turf.dm"
-#include "code\modules\multiz\turf_yw.dm"
 #include "code\modules\news\news_init.dm"
 #include "code\modules\news\newspaper.dm"
 #include "code\modules\news\newspaper_layout.dm"
