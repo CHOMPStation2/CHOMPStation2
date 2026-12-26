@@ -195,3 +195,6 @@
 2026-12-25:
   CHOMPStation2StaffMirrorBot:
   - bugfix: double encode for pda notes
+2026-12-26:
+  CHOMPStation2StaffMirrorBot:
+  - refactor: moves old byond UIs to tgui
