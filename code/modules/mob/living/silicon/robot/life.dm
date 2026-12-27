@@ -83,14 +83,9 @@
 	if(health < (-getMaxHealth()) && stat != DEAD) //die only once
 		death()
 
-<<<<<<< HEAD
-	if (stat != 2) //Alive.
+	if (stat != DEAD) //Alive.
 		/* CHOMPRemove Start
 		if (src.weakened > 0)	// Do not fullstun on weaken
-=======
-	if (stat != DEAD) //Alive.
-		if (weakened > 0)	// Do not fullstun on weaken
->>>>>>> 301efe29f5 (robot spam fix (#20001))
 			AdjustWeakened(-1)
 		*/// CHOMPRemove End
 		if (paralysis || stunned || weakened || !has_power) //Stunned etc. // CHOMPEdit all states
