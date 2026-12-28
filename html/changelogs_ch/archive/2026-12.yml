@@ -207,3 +207,12 @@
   - code_imp: More refs are being cleared on client destroy and check for persistent_client
   Will:
   - code_imp: Upported many yawnwider files to virgo
+2026-12-28:
+  CHOMPStation2StaffMirrorBot:
+  - bugfix: some gripper handling issues introduced with the simply casino handling
+      fix
+  - bugfix: vorepanel no longer updating after auto update false was fixed
+  - bugfix: robot message spam in bellies
+  - bugfix: healthbars relying to legacy health
+  Will:
+  - bugfix: snow covered plating, and snowdrift plating now actually counts as plating.
