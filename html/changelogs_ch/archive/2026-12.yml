@@ -216,3 +216,6 @@
   - bugfix: healthbars relying to legacy health
   Will:
   - bugfix: snow covered plating, and snowdrift plating now actually counts as plating.
+2026-12-30:
+  CHOMPStation2StaffMirrorBot:
+  - bugfix: missing copy in nightshift subsystem
