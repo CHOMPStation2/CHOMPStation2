@@ -43,7 +43,7 @@
 			)
 
 /mob/living/simple_mob/vr/alchemistbee
-	vore_active = 1
+	vore_active = TRUE
 	vore_capacity = 6
 	vore_max_size = RESIZE_HUGE
 	vore_min_size = RESIZE_SMALL
@@ -63,16 +63,9 @@
 	return
 
 /mob/living/simple_mob/vr/alchemistbee/load_default_bellies()
-	. = ..()
-	var/obj/belly/B = vore_selected
-	B.name = "stomach"
-	B.desc = "The fearsome predator gets a firm grip upon you, before dunking you into it's maw, then with a powerful swift gulp you're sent tumbling into it's stomach."
-
-	B.emote_lists[DM_HOLD] = list(
-		"Your surroundings are momentarily filled with your predator's pleased rumbling, its hands stroking over the taut swell you make in its belly.",)
-
-	B.emote_lists[DM_DIGEST] = list(
-		"Every clench of the predator's stomach grinds powerful digestive fluids into your body, forcibly churning away your strength!")
+	var/datum/belly_data/custom_data = new /datum/belly_data/basic/modular_chomp/alchemistbee(src)
+	var/obj/belly/default_belly = new /obj/belly(src, custom_data, DEFAULT_SIMPLEMOB_SWALLOWTIME, DEFAULT_SIMPLEMOB_SWALLOWTIME)
+	return default_belly
 
 /obj/item/projectile/energy/homing_bolt/wizard/boss
 	damage = 10

@@ -56,12 +56,9 @@
 	special_attack_min_range = 0
 	special_attack_max_range = 14
 
-	swallowTime = 3 SECONDS
-	vore_active = 1
+	vore_active = TRUE
 	vore_capacity = 1
 	vore_bump_chance = 10
-	vore_stomach_name = "Stomach"
-	vore_default_item_mode = IM_DIGEST
 	vore_pounce_chance = 50
 	vore_pounce_cooldown = 10
 	vore_pounce_successrate	= 75
@@ -114,6 +111,11 @@
 
 
 	var/expirmental
+
+/mob/living/simple_mob/humanoid/astral_collective/load_default_bellies()
+	var/datum/belly_data/custom_data = new /datum/belly_data/basic/modular_chomp/eclipse_boss(src)
+	var/obj/belly/default_belly = new /obj/belly(src, custom_data, 2 SECONDS, 2 SECONDS)
+	return default_belly
 
 /datum/category_item/catalogue/fauna/astralcollective
 	name = "Astral Collective"

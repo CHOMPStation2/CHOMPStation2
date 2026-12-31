@@ -21,8 +21,7 @@
 	special_attack_min_range = 1
 	special_attack_max_range = 20 //The special attacks are more meant to pin you down or provide a healing to this tank.
 	special_attack_cooldown = 8 SECONDS //1 fire ticks a second
-	swallowTime = 1.5 SECONDS
-	vore_active = 1
+	vore_active = TRUE
 	vore_capacity = 1
 	vore_bump_chance = 10
 	vore_pounce_chance = 50
@@ -55,15 +54,10 @@
 	adjustFireLoss(regenration_rate)
 
 /mob/living/simple_mob/vore/fossiltank/load_default_bellies()
-	. = ..()
-	var/obj/belly/B = vore_selected
-	B.name = "furnace"
-	B.desc = "Turns out the skull head opens, and you have been consumed into the beast's furnace! Sweltering heat rages around you as your metal confines rumble with the rurr of strange machinery. The chamber jostling you about as you may attempt to escape, or perhaps accept your fate."
-	B.digest_brute = 0
-	B.digest_burn = 3
-	B.digestchance = 0
-	B.absorbchance = 0
-	B.escapechance = 15
+	var/datum/belly_data/custom_data = new /datum/belly_data/basic/modular_chomp/fossiltank(src)
+	var/obj/belly/default_belly = new /obj/belly(src, custom_data,  1.5 SECONDS,  1.5 SECONDS)
+	return default_belly
+
 
 /datum/ai_holder/simple_mob/fossiltank
 	hostile = TRUE
@@ -123,8 +117,7 @@
 	ai_holder_type = /datum/ai_holder/simple_mob/melee/evasive/jellyfish
 
 
-	swallowTime = 1.5 SECONDS
-	vore_active = 1
+	vore_active = TRUE
 	vore_capacity = 1
 	vore_bump_chance = 10
 	vore_pounce_chance = 50
@@ -151,15 +144,10 @@
 	qdel(src)
 
 /mob/living/simple_mob/vore/boss_jellyfish/load_default_bellies()
-	. = ..()
-	var/obj/belly/B = vore_selected
-	B.name = "internal chamber"
-	B.desc = "It's smooth and translucent. You can see the world around you distort and wobble with the movement of the space jellyfish. It floats casually, while the delicate flesh seems to form to you. It's surprisingly cool, and flickers with its own light. You're on display for all to see, trapped within the confines of this strange space alien!"
-	B.digest_brute = 1
-	B.digest_burn = 1
-	B.digestchance = 0
-	B.absorbchance = 0
-	B.escapechance = 15
+	var/datum/belly_data/custom_data = new /datum/belly_data/basic/modular_chomp/boss_jellyfish(src)
+	var/obj/belly/default_belly = new /obj/belly(src, custom_data, 1.5 SECONDS, 1.5 SECONDS)
+	return default_belly
+
 
 
 /mob/living/simple_mob/vore/boss_jellyfish/apply_melee_effects(atom/A) //Not a real threat unless multiple hits. It acts a timer for special traits.

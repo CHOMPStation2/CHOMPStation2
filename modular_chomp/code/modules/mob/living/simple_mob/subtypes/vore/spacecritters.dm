@@ -287,42 +287,37 @@
 /mob/living/simple_mob/vore/spacecritter/solarray
 	vore_bump_chance = 80
 	vore_bump_emote = "devours"
-	vore_active = 1
+	vore_active = TRUE
 	vore_capacity = 1
 	vore_pounce_chance = 0
-	vore_default_mode = DM_DIGEST
 
 /mob/living/simple_mob/vore/spacecritter/livingice
 	vore_bump_chance = 0
 	vore_bump_emote = "devours"
-	vore_active = 1
+	vore_active = TRUE
 	vore_capacity = 1
 	vore_pounce_chance = 0
-	vore_default_mode = DM_DIGEST
 
 /mob/living/simple_mob/vore/spacecritter/radcrab
 	vore_bump_chance = 40
 	vore_bump_emote = "devours"
-	vore_active = 1
+	vore_active = TRUE
 	vore_capacity = 1
 	vore_pounce_chance = 0
-	vore_default_mode = DM_DIGEST
 
 /mob/living/simple_mob/vore/spacecritter/dreameel
 	vore_bump_chance = 40
 	vore_bump_emote = "devours"
-	vore_active = 1
+	vore_active = TRUE
 	vore_capacity = 1
 	vore_pounce_chance = 0
-	vore_default_mode = DM_DIGEST
 
 /mob/living/simple_mob/vore/spacecritter/gravityshell
 	vore_bump_chance = 40
 	vore_bump_emote = "devours"
-	vore_active = 1
+	vore_active = TRUE
 	vore_capacity = 1
 	vore_pounce_chance = 0
-	vore_default_mode = DM_DIGEST
 
 
 /mob/living/simple_mob/vore/spacecritter/solarray
