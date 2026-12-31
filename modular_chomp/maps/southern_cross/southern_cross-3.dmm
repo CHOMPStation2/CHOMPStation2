@@ -3651,16 +3651,6 @@
 	},
 /turf/simulated/floor/tiled,
 /area/security/prison)
-"agR" = (
-/obj/machinery/door/airlock/glass{
-	name = "Central Access"
-	},
-/obj/machinery/door/firedoor/border_only,
-/obj/structure/disposalpipe/segment{
-	dir = 4
-	},
-/turf/simulated/floor/tiled,
-/area/hallway/primary/seconddeck/starboard)
 "agS" = (
 /obj/machinery/flasher{
 	id = "permflash";
@@ -4398,6 +4388,19 @@
 /obj/item/personal_shield_generator/belt/security/loaded,
 /turf/simulated/floor/tiled/dark,
 /area/security/tactical)
+"aiq" = (
+/obj/machinery/camera/network/second_deck{
+	c_tag = "Second Deck - Dock Hallway 3"
+	},
+/turf/simulated/floor/tiled/dark,
+/area/hallway/primary/seconddeck/dockhallway)
+"air" = (
+/obj/structure/closet/emcloset,
+/obj/machinery/light{
+	dir = 1
+	},
+/turf/simulated/floor/tiled/dark,
+/area/hallway/primary/seconddeck/dockhallway)
 "ait" = (
 /obj/structure/table/rack{
 	dir = 8;
@@ -8741,9 +8744,6 @@
 	},
 /obj/structure/cable{
 	icon_state = "4-8"
-	},
-/obj/machinery/light{
-	dir = 4
 	},
 /turf/simulated/floor/tiled,
 /area/hallway/primary/seconddeck/port)
@@ -18223,6 +18223,10 @@
 	dir = 1
 	},
 /obj/machinery/light,
+/obj/machinery/camera/network/second_deck{
+	c_tag = "Second Deck - Port Hallway 4";
+	dir = 8
+	},
 /turf/simulated/floor/tiled/dark,
 /area/hallway/primary/seconddeck/port)
 "bcK" = (
@@ -33390,14 +33394,6 @@
 /obj/structure/disposalpipe/segment,
 /turf/simulated/floor/tiled,
 /area/security/lobby)
-"cbp" = (
-/obj/machinery/camera/network/security{
-	c_tag = "SEC - Lobby";
-	dir = 1
-	},
-/obj/structure/disposalpipe/segment,
-/turf/simulated/floor/tiled,
-/area/security/lobby)
 "cbq" = (
 /obj/structure/cable/green{
 	icon_state = "1-4"
@@ -33421,6 +33417,10 @@
 /obj/structure/flora/pottedplant/fern,
 /obj/effect/floor_decal/borderfloor/corner,
 /obj/effect/floor_decal/corner/red/bordercorner,
+/obj/machinery/camera/network/security{
+	c_tag = "SEC - Lobby";
+	dir = 1
+	},
 /turf/simulated/floor/tiled,
 /area/security/lobby)
 "cbs" = (
@@ -34113,7 +34113,7 @@
 	name = "Security Lobby";
 	req_one_access = null
 	},
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/steel_grid,
 /area/security/lobby)
 "cdr" = (
 /obj/machinery/firealarm{
@@ -41450,7 +41450,7 @@
 /obj/machinery/door/airlock/glass{
 	name = "Central Access"
 	},
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/steel_grid,
 /area/hallway/primary/seconddeck/fore)
 "cCe" = (
 /obj/machinery/door/airlock/glass{
@@ -42068,14 +42068,14 @@
 	dir = 9
 	},
 /obj/structure/disposalpipe/segment,
+/obj/machinery/light{
+	dir = 8
+	},
 /turf/simulated/floor/tiled,
 /area/hallway/primary/seconddeck/fscenter)
 "cDC" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
-/obj/machinery/light{
-	dir = 1
-	},
 /obj/structure/disposalpipe/segment,
 /turf/simulated/floor/tiled,
 /area/hallway/primary/seconddeck/fscenter)
@@ -65790,7 +65790,7 @@
 /obj/machinery/door/airlock/glass{
 	name = "Research Access"
 	},
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/steel_grid,
 /area/rnd/research_foyer)
 "pvD" = (
 /obj/effect/floor_decal/industrial/warning{
@@ -69020,6 +69020,9 @@
 /obj/effect/floor_decal/steeldecal/steel_decals4{
 	dir = 5
 	},
+/obj/machinery/light{
+	dir = 4
+	},
 /turf/simulated/floor/tiled,
 /area/hallway/primary/seconddeck/apcenter)
 "ruc" = (
@@ -70631,6 +70634,10 @@
 	dir = 1
 	},
 /obj/machinery/atmospherics/unary/vent_scrubber/on,
+/obj/machinery/camera/network/second_deck{
+	c_tag = "Second Deck - Starboard Hallway 4";
+	dir = 4
+	},
 /turf/simulated/floor/tiled/dark,
 /area/hallway/primary/seconddeck/starboard)
 "spx" = (
@@ -71565,6 +71572,9 @@
 /obj/effect/floor_decal/steeldecal/steel_decals4{
 	dir = 6
 	},
+/obj/machinery/light{
+	dir = 1
+	},
 /turf/simulated/floor/tiled,
 /area/hallway/primary/seconddeck/starboard)
 "sTb" = (
@@ -71841,8 +71851,8 @@
 	name = "Central Access"
 	},
 /obj/machinery/door/firedoor/border_only,
-/turf/simulated/floor/tiled,
-/area/hallway/primary/seconddeck/starboard)
+/turf/simulated/floor/tiled/steel_grid,
+/area/space)
 "tdv" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
@@ -73019,10 +73029,6 @@
 /turf/simulated/floor/plating,
 /area/maintenance/research_medical)
 "tVa" = (
-/obj/machinery/camera/network/second_deck{
-	c_tag = "Second Deck - Port Hallway 4";
-	dir = 8
-	},
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 6
 	},
@@ -73340,7 +73346,7 @@
 /obj/machinery/door/airlock/glass{
 	name = "Central Access"
 	},
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/steel_grid,
 /area/hallway/primary/seconddeck/starboard)
 "ufk" = (
 /obj/structure/cable{
@@ -73421,7 +73427,7 @@
 /obj/machinery/door/airlock/glass{
 	name = "Central Access"
 	},
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/steel_grid,
 /area/hallway/primary/seconddeck/starboard)
 "ugI" = (
 /obj/effect/floor_decal/corner/brown/diagonal,
@@ -73583,7 +73589,7 @@
 /obj/machinery/door/airlock/glass{
 	name = "Central Access"
 	},
-/turf/simulated/floor/plating,
+/turf/simulated/floor/tiled/steel_grid,
 /area/hallway/primary/seconddeck/starboard)
 "ujd" = (
 /obj/structure/bed/double,
@@ -73612,10 +73618,6 @@
 	},
 /obj/structure/cable{
 	icon_state = "4-8"
-	},
-/obj/machinery/camera/network/second_deck{
-	c_tag = "Second Deck - Starboard Hallway 4";
-	dir = 4
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 9
@@ -74270,14 +74272,6 @@
 /obj/structure/disposalpipe/segment,
 /turf/simulated/floor/plating,
 /area/storage/emergency_storage/seconddeck/as_emergency)
-"uKp" = (
-/obj/machinery/atmospherics/pipe/simple/hidden/supply,
-/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
-/obj/machinery/camera/network/second_deck{
-	c_tag = "Second Deck - Dock Hallway 3"
-	},
-/turf/simulated/floor/tiled,
-/area/hallway/primary/seconddeck/dockhallway)
 "uLk" = (
 /obj/effect/floor_decal/chapel{
 	dir = 4
@@ -76114,6 +76108,9 @@
 	},
 /obj/effect/floor_decal/corner/paleblue/bordercorner2{
 	dir = 6
+	},
+/obj/machinery/light{
+	dir = 4
 	},
 /turf/simulated/floor/tiled,
 /area/hallway/primary/seconddeck/port)
@@ -112530,7 +112527,7 @@ unU
 lhV
 eyV
 hVT
-gKU
+aiq
 glE
 gVl
 qIz
@@ -112952,7 +112949,7 @@ bOK
 bSF
 bVB
 bZI
-cbp
+ahR
 cdq
 cfI
 adM
@@ -113046,7 +113043,7 @@ lHu
 oEU
 eBm
 pOp
-uKp
+eOG
 eOG
 wVu
 fyo
@@ -113562,7 +113559,7 @@ dTv
 soA
 rfR
 ncU
-eaB
+air
 glE
 gVl
 txi
@@ -124336,7 +124333,7 @@ pxc
 mYU
 rEJ
 rEJ
-agR
+adr
 uiI
 tdq
 rEJ

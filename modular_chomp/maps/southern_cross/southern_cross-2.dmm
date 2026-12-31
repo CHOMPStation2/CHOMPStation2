@@ -768,6 +768,69 @@
 "abI" = (
 /turf/simulated/floor/tiled,
 /area/hangar/two)
+"abJ" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
+	},
+/obj/structure/cable{
+	icon_state = "4-8"
+	},
+/obj/effect/floor_decal/steeldecal/steel_decals5,
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 4
+	},
+/obj/machinery/light{
+	dir = 1
+	},
+/turf/simulated/floor/tiled,
+/area/hallway/primary/firstdeck/aft)
+"abK" = (
+/obj/effect/floor_decal/steeldecal/steel_decals4{
+	dir = 5
+	},
+/obj/effect/floor_decal/steeldecal/steel_decals4{
+	dir = 8
+	},
+/obj/machinery/light{
+	dir = 8
+	},
+/turf/simulated/floor/tiled,
+/area/hallway/primary/firstdeck/aft)
+"abL" = (
+/obj/machinery/light{
+	dir = 8
+	},
+/turf/simulated/floor/tiled/dark,
+/area/hallway/primary/firstdeck/aft)
+"abM" = (
+/obj/effect/floor_decal/steeldecal/steel_decals4{
+	dir = 6
+	},
+/obj/effect/floor_decal/steeldecal/steel_decals4{
+	dir = 1
+	},
+/obj/machinery/light{
+	dir = 1
+	},
+/turf/simulated/floor/tiled,
+/area/hallway/primary/firstdeck/aft)
+"abN" = (
+/obj/effect/floor_decal/steeldecal/steel_decals4{
+	dir = 10
+	},
+/obj/effect/floor_decal/steeldecal/steel_decals4,
+/obj/machinery/light{
+	dir = 1
+	},
+/turf/simulated/floor/tiled,
+/area/hallway/primary/firstdeck/aft)
+"abO" = (
+/obj/machinery/light{
+	dir = 4;
+	layer = 3
+	},
+/turf/simulated/floor/tiled/dark,
+/area/hallway/primary/firstdeck/fore)
 "abT" = (
 /turf/simulated/wall/r_wall,
 /area/maintenance/firstdeck/forestarboard)
@@ -10972,6 +11035,9 @@
 /obj/effect/floor_decal/corner/blue/border{
 	dir = 4
 	},
+/obj/machinery/camera/network/first_deck{
+	c_tag = "First Deck - Auxiliary Docking 2"
+	},
 /turf/simulated/floor/tiled,
 /area/hallway/primary/firstdeck/auxdockaft)
 "cpD" = (
@@ -12019,18 +12085,6 @@
 	},
 /turf/simulated/floor/tiled/dark,
 /area/hallway/primary/firstdeck/auxdockaft)
-"dtQ" = (
-/obj/machinery/light{
-	dir = 8
-	},
-/obj/effect/floor_decal/borderfloor{
-	dir = 8
-	},
-/obj/effect/floor_decal/corner/green/border{
-	dir = 8
-	},
-/turf/simulated/floor/tiled,
-/area/hallway/primary/firstdeck/aft)
 "dtR" = (
 /obj/structure/table/steel,
 /obj/item/tank/emergency/oxygen/engi,
@@ -13285,6 +13339,9 @@
 /obj/effect/floor_decal/corner/green/bordercorner2{
 	dir = 10
 	},
+/obj/machinery/light{
+	dir = 8
+	},
 /turf/simulated/floor/tiled,
 /area/hallway/primary/firstdeck/aft)
 "dXw" = (
@@ -13926,6 +13983,9 @@
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 4
+	},
+/obj/machinery/light{
+	dir = 1
 	},
 /turf/simulated/floor/tiled,
 /area/hallway/primary/firstdeck/aft)
@@ -15092,6 +15152,10 @@
 	dir = 5
 	},
 /obj/machinery/atmospherics/unary/vent_scrubber/on,
+/obj/machinery/light{
+	dir = 4;
+	layer = 3
+	},
 /turf/simulated/floor/tiled,
 /area/hallway/primary/firstdeck/aft)
 "eAA" = (
@@ -16749,9 +16813,6 @@
 /turf/simulated/floor/reinforced,
 /area/quartermaster/storage)
 "gxl" = (
-/obj/machinery/light{
-	dir = 1
-	},
 /obj/effect/floor_decal/steeldecal/steel_decals5,
 /obj/effect/floor_decal/borderfloor/corner2{
 	dir = 4
@@ -22377,9 +22438,6 @@
 	},
 /obj/effect/floor_decal/corner/green/bordercorner2{
 	dir = 1
-	},
-/obj/machinery/camera/network/first_deck{
-	c_tag = "First Deck - Auxiliary Docking 2"
 	},
 /turf/simulated/floor/tiled,
 /area/hallway/primary/firstdeck/auxdockaft)
@@ -63238,7 +63296,7 @@ fhM
 deI
 dWx
 dXu
-dYS
+abJ
 dZW
 nbu
 aMj
@@ -65804,11 +65862,11 @@ ekI
 qvD
 vPv
 kmr
-lkk
+abM
 jFE
 lkk
 xsQ
-wGo
+abL
 aJU
 nbu
 nbu
@@ -66070,11 +66128,11 @@ aCV
 pUl
 aLQ
 aGn
-wuh
+abK
 aKC
 mDc
 aJg
-dtQ
+aCV
 aKw
 aNC
 jqz
@@ -66808,7 +66866,7 @@ ant
 ant
 ant
 dRD
-arX
+abO
 dXk
 dYf
 eam
@@ -66836,7 +66894,7 @@ vrJ
 pil
 avT
 jzz
-mHK
+abN
 ntg
 mHK
 gSH
