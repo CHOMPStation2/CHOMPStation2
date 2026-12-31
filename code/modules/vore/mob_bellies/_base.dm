@@ -5,7 +5,7 @@
 	mode_flags = NONE
 	affects_vore_sprites = TRUE
 	item_digest_mode = IM_DIGEST_FOOD
-	contaminates = FALSE
+	contaminates = TRUE // CHOMPEdit
 	contamination_flavor = "Generic"
 	contamination_color = "green"
 	escapable = B_ESCAPABLE_DEFAULT

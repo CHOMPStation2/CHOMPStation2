@@ -82,29 +82,6 @@
 	var/tmp/recent_sound = FALSE				// Prevent audio spam
 	var/tmp/digested_prey_count = 0				// Amount of prey that have been digested
 
-<<<<<<< HEAD
-	var/item_digest_mode = IM_DIGEST_FOOD	// Current item-related mode from item_digest_modes
-	var/contaminates = TRUE					// Whether the belly will contaminate stuff // CHOMPEdit
-	var/contamination_flavor = "Generic"	// Determines descriptions of contaminated items
-	var/contamination_color = "green"		// Color of contamination overlay
-
-	// Lets you do a fullscreen overlay. Set to an icon_state string.
-	var/belly_fullscreen = ""
-	var/disable_hud = FALSE
-	var/colorization_enabled = TRUE
-	var/belly_fullscreen_color = "#823232"
-	var/belly_fullscreen_color2 = "#FFFFFF"
-	var/belly_fullscreen_color3 = "#823232"
-	var/belly_fullscreen_color4 = "#FFFFFF"
-	var/belly_fullscreen_alpha = 255
-
-	// Liquid belly vars
-	var/reagent_gen_cost_limit = 10			//Our lower percentage limit of nutrition / charge until which we produce liquids
-	var/reagentbellymode = FALSE			// Belly has abilities to make liquids from digested/absorbed/drained prey and/or nutrition
-	var/reagent_mode_flags = 0
-
-=======
->>>>>>> 744a8a83ec (Belly data datum (#20007))
 	var/tmp/static/list/reagent_mode_flag_list= list(
 		"Produce Liquids" = DM_FLAG_REAGENTSNUTRI,
 		"Digestion Liquids" = DM_FLAG_REAGENTSDIGEST,
@@ -587,11 +564,7 @@
 						I.gurgle_contaminate(contents, belly_data.contamination_flavor, belly_data.contamination_color, src) //We do an initial contamination pass to get stuff like IDs wet.
 					if(belly_data.item_digest_mode == IM_HOLD)
 						items_preserved |= I
-<<<<<<< HEAD
-					else if(item_digest_mode == IM_DIGEST_FOOD && !(istype(I,/obj/item/reagent_containers/food) || istype(I,/obj/item/organ) || istype(I,/obj/item/reagent_containers/pill))) // CHOMPEdit - Allow pills to digest in bellies
-=======
-					else if(belly_data.item_digest_mode == IM_DIGEST_FOOD && !(istype(I,/obj/item/reagent_containers/food) || istype(I,/obj/item/organ)))
->>>>>>> 744a8a83ec (Belly data datum (#20007))
+					else if(belly_data.item_digest_mode == IM_DIGEST_FOOD && !(istype(I,/obj/item/reagent_containers/food) || istype(I,/obj/item/organ) || istype(I,/obj/item/reagent_containers/pill))) // CHOMPEdit - Allow pills to digest in bellies
 						items_preserved |= I
 
 	//Reagent transfer
