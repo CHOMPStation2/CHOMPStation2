@@ -61,15 +61,30 @@
 		pixel_x = (CELLSIZE * (0.5 + cell_x)) - center_of_mass_x
 		pixel_y = (CELLSIZE * (0.5 + cell_y)) - center_of_mass_y
 
+<<<<<<< HEAD
 /obj/item/reagent_containers/food/container_resist(mob/living/M)
 	if(istype(M, /mob/living/voice)) return	// CHOMPAdd - Stops sentient food from astral projecting
 	if(food_inserted_micros)
 		food_inserted_micros -= M
+=======
+/obj/item/reagent_containers/food/container_resist(mob/living/micro, willingly = TRUE)
+	LAZYREMOVE(food_inserted_micros, micro)
+>>>>>>> 9c4b78c0f0 (I guess I'm fixing micro food interactions (#19672))
 	if(isdisposalpacket(loc))
-		M.forceMove(loc)
+		micro.forceMove(loc)
 	else
-		M.forceMove(get_turf(src))
-	to_chat(M, span_warning("You climb out of \the [src]."))
+		micro.forceMove(get_turf(src))
+
+	//make sure the micro isn't black screen'd after the food is qdel'd for whatever reason
+	micro.reset_perspective()
+	spawn(0)
+		if(micro && isturf(micro.loc))
+			micro.reset_perspective()
+
+	if(willingly)
+		to_chat(micro, span_warning("You climb out of \the [src]."))
+	else
+		to_chat(micro, span_warning("You're dumped out of \the [src]."))
 
 #undef CELLS
 #undef CELLSIZE
