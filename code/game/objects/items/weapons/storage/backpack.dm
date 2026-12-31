@@ -27,9 +27,7 @@
 			var/obj/belly/B = user.loc
 			if(B.belly_data.mode_flags & DM_FLAG_MUFFLEITEMS)
 				return
-		else
-			playsound(src, src.use_sound, 50, 1, -5)
-
+		playsound(src, src.use_sound, 50, 1, -5)
 	..(user, slot)
 
 /*
