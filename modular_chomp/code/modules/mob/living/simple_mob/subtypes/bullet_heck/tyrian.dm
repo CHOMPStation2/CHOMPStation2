@@ -2,12 +2,9 @@
 	faction = FACTION_TYR
 	icon = 'modular_chomp/icons/mob/tyr.dmi'
 	size_multiplier = 2
-	swallowTime = 2 SECONDS
-	vore_active = 1
+	vore_active = TRUE
 	vore_capacity = 5
 	vore_bump_chance = 10
-	vore_stomach_name = "Stomach"
-	vore_default_item_mode = IM_DIGEST
 	vore_pounce_chance = 50
 	vore_pounce_cooldown = 10
 	vore_pounce_successrate	= 75
@@ -42,6 +39,11 @@
 		/obj/item/melee/energy/tyr_katar = 30,
 		/obj/item/prop/deconstructable/gigacell = 100,
 		)
+
+/mob/living/simple_mob/mechanical/mecha/eclipse/tyrbosses/load_default_bellies()
+	var/datum/belly_data/custom_data = new /datum/belly_data/basic/modular_chomp/eclipse_boss(src)
+	var/obj/belly/default_belly = new /obj/belly(src, custom_data, 2 SECONDS, 2 SECONDS)
+	return default_belly
 
 //So tyr mobs, Two types, the robots, and the expirments.
 //Expirments will have less health but some defensive mechanic or the like
@@ -297,15 +299,10 @@
 	var/parry_chance = 100
 
 /mob/living/simple_mob/mechanical/mecha/eclipse/tankyboss/crystal_boss/load_default_bellies()
-	. = ..()
-	var/obj/belly/B = vore_selected
-	B.name = "flora gut"
-	B.desc = "You have been devoured by the crystaline vulpine. A mix of flesh and flora surrond you, purple bubbling fluid soaking into your body. The beast effortlessly carrying your body, it's motions seemingly exaggerated, alien words spoken, the beast trying to taunt you."
-	B.digest_brute = 1
-	B.digest_burn = 1
-	B.digestchance = 0
-	B.absorbchance = 0
-	B.escapechance = 15
+	var/datum/belly_data/custom_data = new /datum/belly_data/basic/modular_chomp/crystal_boss(src)
+	var/obj/belly/default_belly = new /obj/belly(src, custom_data, DEFAULT_SIMPLEMOB_SWALLOWTIME, DEFAULT_SIMPLEMOB_SWALLOWTIME)
+	return default_belly
+
 
 /mob/living/simple_mob/mechanical/mecha/eclipse/tankyboss/crystal_boss/bullet_act(obj/item/projectile/P)
 	if(prob(parry_chance))

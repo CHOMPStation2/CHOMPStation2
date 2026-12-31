@@ -44,13 +44,6 @@
 	required_reagents = list(REAGENT_ID_CORDRADAXON = 1,REAGENT_ID_GASTIRODAXON = 1, REAGENT_ID_HEPANEPHRODAXON = 1, REAGENT_ID_RESPIRODAXON = 1)
 	result_amount = 12 //More phoron-efficient alternative recipe.
 
-/datum/decl/chemical_reaction/instant/sorbitol
-	name = REAGENT_SORBITOL
-	id = REAGENT_ID_SORBITOL
-	result = REAGENT_ID_SORBITOL
-	required_reagents = list(REAGENT_ID_UNSORBITOL = 1, REAGENT_ID_PHORON = 1)
-	result_amount = 2
-
 /datum/decl/chemical_reaction/instant/glucose
 	name = REAGENT_GLUCOSE
 	id = REAGENT_ID_GLUCOSE

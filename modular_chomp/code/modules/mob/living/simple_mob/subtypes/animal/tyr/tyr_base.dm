@@ -14,12 +14,9 @@
 	can_be_drop_pred = TRUE
 
 	//I know very little of this and yes, I copy and pasted from ants
-	swallowTime = 3 SECONDS
-	vore_active = 1
+	vore_active = TRUE
 	vore_capacity = 1
 	vore_bump_chance = 10
-	vore_stomach_name = "Stomach"
-	vore_default_item_mode = IM_DIGEST
 	vore_pounce_chance = 50
 	vore_pounce_cooldown = 10
 	vore_pounce_successrate	= 75
@@ -29,12 +26,6 @@
 	unacidable = TRUE
 
 /mob/living/simple_mob/animal/tyr/load_default_bellies()
-	. = ..()
-	var/obj/belly/B = vore_selected
-	B.name = "stomach"
-	B.mode_flags = DM_FLAG_THICKBELLY | DM_FLAG_NUMBING
-	B.digest_brute = 1
-	B.digest_burn = 1
-	B.digestchance = 0
-	B.absorbchance = 0
-	B.escapechance = 25
+	var/datum/belly_data/custom_data = new /datum/belly_data/basic/modular_chomp/tyr(src)
+	var/obj/belly/default_belly = new /obj/belly(src, custom_data, DEFAULT_SIMPLEMOB_SWALLOWTIME, DEFAULT_SIMPLEMOB_SWALLOWTIME)
+	return default_belly

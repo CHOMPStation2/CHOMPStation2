@@ -19,7 +19,7 @@
 	icon_state = "void-magnus"
 	icon_living = "void-magnus"
 	ai_holder_type = /datum/ai_holder/simple_mob/intentional/adv_dark_gygax
-	vore_active = 1
+	vore_active = TRUE
 	vore_capacity = 6
 	vore_bump_chance = 20
 	size_multiplier = 1.10
@@ -127,7 +127,7 @@
 	damage_type = BURN
 
 /mob/living/simple_mob/humanoid/cultist/magus/rift
-	vore_active = 1
+	vore_active = TRUE
 	vore_capacity = 6
 	vore_max_size = RESIZE_HUGE
 	vore_min_size = RESIZE_SMALL
@@ -148,20 +148,9 @@
 	return
 
 /mob/living/simple_mob/humanoid/cultist/magus/rift/load_default_bellies()
-	. = ..()
-	var/obj/belly/B = vore_selected
-	B.name = "stomach"
-	B.desc = "The fearsome preadtor gets a firm grip upon you, before dunking you into it's maw, then with a powerful swift gulp you're sent tumbling into it's stomach.."
-
-	B.emote_lists[DM_HOLD] = list(
-		"Your surroundings are momentarily filled with tour predator's pleased rumbling, its hands stroking over the taut swell you make in its belly.",
-		"Your surrondings glow with a neon red, dashes and spirals of pitch black flowing through the red gummy flesh as if it were a strange sky.",
-		"Your satsified predator sways their bloated gullet happily, their warm rumbling vibrarting the stomach, and by extension you.",)
-
-	B.emote_lists[DM_DIGEST] = list(
-		"Every clench of the predator's stomach grinds powerful digestive fluids into your body, forcibly churning away your strength!",
-		"The caustic red acid splashes, and washes over your frame, your sense of smell being overwhelmed by acid and sulfur as you're turned to nutrion.",
-		"Every swift swap of the predator's hips sends you slamming against the glowing red sides, your vision blurring further as you contunie to weaken." ,)
+	var/datum/belly_data/custom_data = new /datum/belly_data/basic/modular_chomp/rift_magus(src)
+	var/obj/belly/default_belly = new /obj/belly(src, custom_data, DEFAULT_SIMPLEMOB_SWALLOWTIME, DEFAULT_SIMPLEMOB_SWALLOWTIME)
+	return default_belly
 
 
 //Boss loot things. Not sure if this is approriate but will be bapped if not.
