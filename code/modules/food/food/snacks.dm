@@ -170,11 +170,7 @@
 					return ITEM_INTERACT_FAILURE
 
 			user.setClickCooldown(user.get_attack_speed(src)) //puts a limit on how fast people can eat/drink things
-<<<<<<< HEAD
-			// CHOMPEdit Start - Changing a lot of the to_chat ahead
-=======
 			var/fullness = user.nutrition + (user.reagents.get_reagent_amount(REAGENT_ID_NUTRIMENT) * 25)
->>>>>>> 9c4b78c0f0 (I guess I'm fixing micro food interactions (#19672))
 			if (fullness <= 50)
 				to_chat(eater, span_danger("You hungrily chew out a piece of [src] and gobble it!"))
 			if (fullness > 50 && fullness <= 150)

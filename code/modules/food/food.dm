@@ -61,15 +61,9 @@
 		pixel_x = (CELLSIZE * (0.5 + cell_x)) - center_of_mass_x
 		pixel_y = (CELLSIZE * (0.5 + cell_y)) - center_of_mass_y
 
-<<<<<<< HEAD
-/obj/item/reagent_containers/food/container_resist(mob/living/M)
-	if(istype(M, /mob/living/voice)) return	// CHOMPAdd - Stops sentient food from astral projecting
-	if(food_inserted_micros)
-		food_inserted_micros -= M
-=======
 /obj/item/reagent_containers/food/container_resist(mob/living/micro, willingly = TRUE)
+	if(istype(micro, /mob/living/voice)) return	// CHOMPAdd - Stops sentient food from astral projecting
 	LAZYREMOVE(food_inserted_micros, micro)
->>>>>>> 9c4b78c0f0 (I guess I'm fixing micro food interactions (#19672))
 	if(isdisposalpacket(loc))
 		micro.forceMove(loc)
 	else
