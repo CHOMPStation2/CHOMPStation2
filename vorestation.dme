@@ -4582,6 +4582,7 @@
 #include "code\modules\projectiles\broken.dm"
 #include "code\modules\projectiles\dnalocking.dm"
 #include "code\modules\projectiles\gun.dm"
+#include "code\modules\projectiles\gunlocker_helpers.dm"
 #include "code\modules\projectiles\projectile.dm"
 #include "code\modules\projectiles\projectile_ch.dm"
 #include "code\modules\projectiles\ammunition\ammo_boxes.dm"
