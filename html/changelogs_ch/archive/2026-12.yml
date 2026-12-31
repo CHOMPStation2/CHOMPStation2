@@ -219,3 +219,10 @@
 2026-12-30:
   CHOMPStation2StaffMirrorBot:
   - bugfix: missing copy in nightshift subsystem
+2026-12-31:
+  CHOMPStation2StaffMirrorBot:
+  - bugfix: Fixes the "Jump to area" verb by actually populating the sorted areas
+      list
+  - code_imp: Removed a few underscores from procs
+  Will:
+  - bugfix: Borgs can no longer put out lingering fires remotely
