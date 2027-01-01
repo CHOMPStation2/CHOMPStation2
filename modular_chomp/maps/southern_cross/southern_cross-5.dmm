@@ -921,6 +921,21 @@
 	},
 /turf/simulated/floor/boxing,
 /area/surface/outpost/main/gym)
+"bR" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
+/obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/obj/structure/disposalpipe/segment,
+/obj/structure/cable/blue{
+	icon_state = "1-2"
+	},
+/obj/effect/floor_decal/steeldecal/steel_decals4{
+	dir = 8
+	},
+/obj/effect/floor_decal/steeldecal/steel_decals4{
+	dir = 5
+	},
+/turf/simulated/floor/tiled,
+/area/surface/outpost/main/corridor)
 "bS" = (
 /obj/structure/table/glass,
 /obj/item/paicard,
@@ -986,6 +1001,21 @@
 	},
 /turf/simulated/floor/plating,
 /area/surface/outpost/engineering/reactor_smes)
+"ca" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
+/obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/obj/structure/disposalpipe/segment,
+/obj/structure/cable/blue{
+	icon_state = "1-2"
+	},
+/obj/effect/floor_decal/steeldecal/steel_decals4{
+	dir = 5
+	},
+/obj/effect/floor_decal/steeldecal/steel_decals4{
+	dir = 8
+	},
+/turf/simulated/floor/tiled,
+/area/surface/outpost/main/corridor)
 "cb" = (
 /obj/structure/disposalpipe/segment{
 	dir = 4
@@ -1235,6 +1265,7 @@
 /obj/structure/cable/blue{
 	icon_state = "1-2"
 	},
+/obj/structure/disposalpipe/segment,
 /turf/simulated/floor/wood,
 /area/surface/outpost/main/dorms/dorm_2)
 "cx" = (
@@ -1713,6 +1744,7 @@
 /obj/structure/cable/blue{
 	icon_state = "1-8"
 	},
+/obj/structure/disposalpipe/segment,
 /turf/simulated/floor/carpet/purcarpet,
 /area/surface/outpost/main/dorms/dorm_2)
 "dq" = (
@@ -2267,9 +2299,6 @@
 /turf/simulated/floor/tiled,
 /area/surface/outpost/main/corridor/left_lower)
 "eo" = (
-/obj/machinery/light{
-	dir = 1
-	},
 /obj/effect/floor_decal/industrial/warning{
 	dir = 9
 	},
@@ -2548,6 +2577,7 @@
 /obj/structure/cable/blue{
 	icon_state = "1-2"
 	},
+/obj/structure/disposalpipe/segment,
 /turf/simulated/floor/wood,
 /area/surface/outpost/main/dorms/dorm_6)
 "eO" = (
@@ -2710,6 +2740,13 @@
 	},
 /turf/simulated/floor/plating,
 /area/surface/outpost/engineering/auxiliary_storage)
+"fe" = (
+/obj/machinery/light{
+	dir = 4;
+	layer = 3
+	},
+/turf/simulated/floor/tiled,
+/area/surface/outpost/main/corridor)
 "ff" = (
 /obj/effect/shuttle_landmark{
 	base_area = /area/surface/outside/landing/plains;
@@ -2808,6 +2845,7 @@
 	icon_state = "1-2"
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/obj/structure/disposalpipe/segment,
 /turf/simulated/floor/wood,
 /area/surface/outpost/main/dorms/dorm_3)
 "fn" = (
@@ -3643,6 +3681,7 @@
 /obj/machinery/door/airlock{
 	name = "Restroom"
 	},
+/obj/structure/disposalpipe/segment,
 /turf/simulated/floor/tiled/steel_grid,
 /area/surface/outpost/main/dorms/dorm_6)
 "hd" = (
@@ -5777,6 +5816,9 @@
 /obj/structure/cable/blue{
 	icon_state = "4-8"
 	},
+/obj/structure/disposalpipe/segment{
+	dir = 4
+	},
 /turf/simulated/floor/tiled,
 /area/surface/outpost/main/corridor/right_lower)
 "kZ" = (
@@ -5808,6 +5850,7 @@
 /obj/structure/window/basic{
 	dir = 4
 	},
+/obj/structure/disposalpipe/trunk,
 /turf/simulated/floor/tiled/freezer,
 /area/surface/outpost/main/dorms/dorm_1)
 "lc" = (
@@ -6034,6 +6077,9 @@
 	},
 /obj/structure/window/basic{
 	dir = 4
+	},
+/obj/structure/disposalpipe/trunk{
+	dir = 1
 	},
 /turf/simulated/floor/tiled/freezer,
 /area/surface/outpost/main/dorms/dorm_6)
@@ -6346,9 +6392,8 @@
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
-/obj/structure/disposalpipe/segment{
-	dir = 1;
-	icon_state = "pipe-c"
+/obj/structure/disposalpipe/junction{
+	dir = 1
 	},
 /obj/structure/cable/blue{
 	icon_state = "1-2"
@@ -6399,6 +6444,10 @@
 	dir = 6
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/obj/structure/disposalpipe/segment{
+	dir = 4;
+	icon_state = "pipe-c"
+	},
 /turf/simulated/floor/tiled/freezer,
 /area/surface/outpost/main/dorms/dorm_1)
 "mp" = (
@@ -6553,6 +6602,10 @@
 	dir = 6
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/obj/structure/disposalpipe/segment{
+	dir = 4;
+	icon_state = "pipe-c"
+	},
 /turf/simulated/floor/tiled/freezer,
 /area/surface/outpost/main/dorms/dorm_5)
 "mB" = (
@@ -6567,6 +6620,7 @@
 /obj/structure/cable/blue{
 	icon_state = "1-2"
 	},
+/obj/structure/disposalpipe/segment,
 /turf/simulated/floor/carpet/purcarpet,
 /area/surface/outpost/main/dorms/dorm_2)
 "mD" = (
@@ -6770,6 +6824,10 @@
 	dir = 5
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/obj/structure/disposalpipe/segment{
+	dir = 1;
+	icon_state = "pipe-c"
+	},
 /turf/simulated/floor/tiled/freezer,
 /area/surface/outpost/main/dorms/dorm_2)
 "mV" = (
@@ -7747,6 +7805,7 @@
 /obj/structure/cable/blue{
 	icon_state = "1-8"
 	},
+/obj/structure/disposalpipe/segment,
 /turf/simulated/floor/carpet,
 /area/surface/outpost/main/dorms/dorm_6)
 "oU" = (
@@ -7789,6 +7848,7 @@
 	icon_state = "2-8"
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/obj/structure/disposalpipe/segment,
 /turf/simulated/floor/carpet/oracarpet,
 /area/surface/outpost/main/dorms/dorm_1)
 "pb" = (
@@ -7857,6 +7917,10 @@
 	},
 /obj/structure/cable/blue{
 	icon_state = "4-8"
+	},
+/obj/structure/disposalpipe/segment{
+	dir = 2;
+	icon_state = "pipe-c"
 	},
 /turf/simulated/floor/tiled/freezer,
 /area/surface/outpost/main/restroom)
@@ -7976,7 +8040,9 @@
 /obj/structure/cable/blue{
 	icon_state = "1-4"
 	},
-/obj/structure/disposalpipe/segment,
+/obj/structure/disposalpipe/junction{
+	dir = 1
+	},
 /turf/simulated/floor/tiled,
 /area/surface/outpost/main/corridor/right_lower)
 "pu" = (
@@ -8115,6 +8181,7 @@
 /obj/structure/cable/blue{
 	icon_state = "1-2"
 	},
+/obj/structure/disposalpipe/segment,
 /turf/simulated/floor/wood,
 /area/surface/outpost/main/dorms/dorm_2)
 "pH" = (
@@ -8127,6 +8194,10 @@
 	},
 /obj/machinery/alarm{
 	pixel_y = 22
+	},
+/obj/structure/disposalpipe/segment{
+	dir = 2;
+	icon_state = "pipe-c"
 	},
 /turf/simulated/floor/tiled/freezer,
 /area/surface/outpost/main/dorms/dorm_6)
@@ -9794,6 +9865,7 @@
 	icon_state = "2-8"
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/obj/structure/disposalpipe/segment,
 /turf/simulated/floor/carpet/turcarpet,
 /area/surface/outpost/main/dorms/dorm_3)
 "sP" = (
@@ -9872,6 +9944,7 @@
 /obj/machinery/door/airlock{
 	name = "Restroom"
 	},
+/obj/structure/disposalpipe/segment,
 /turf/simulated/floor/tiled/steel_grid,
 /area/surface/outpost/main/dorms/dorm_5)
 "sX" = (
@@ -10283,6 +10356,7 @@
 	icon_state = "1-2"
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/obj/structure/disposalpipe/segment,
 /turf/simulated/floor/carpet/blue,
 /area/surface/outpost/main/dorms/dorm_5)
 "tI" = (
@@ -11326,6 +11400,9 @@
 /obj/structure/window/basic{
 	dir = 4
 	},
+/obj/structure/disposalpipe/trunk{
+	dir = 1
+	},
 /turf/simulated/floor/tiled/freezer,
 /area/surface/outpost/main/dorms/dorm_4)
 "vN" = (
@@ -11665,6 +11742,7 @@
 /obj/structure/cable/blue{
 	icon_state = "1-2"
 	},
+/obj/structure/disposalpipe/segment,
 /turf/simulated/floor/wood,
 /area/surface/outpost/main/dorms/dorm_4)
 "wD" = (
@@ -11845,6 +11923,7 @@
 /obj/structure/window/basic{
 	dir = 4
 	},
+/obj/structure/disposalpipe/trunk,
 /turf/simulated/floor/tiled/freezer,
 /area/surface/outpost/main/dorms/dorm_3)
 "wV" = (
@@ -12016,6 +12095,7 @@
 /obj/machinery/door/airlock{
 	name = "Restroom"
 	},
+/obj/structure/disposalpipe/segment,
 /turf/simulated/floor/tiled/steel_grid,
 /area/surface/outpost/main/dorms/dorm_1)
 "xn" = (
@@ -12387,6 +12467,10 @@
 	dir = 1;
 	pixel_y = -22
 	},
+/obj/structure/disposalpipe/segment{
+	dir = 8;
+	icon_state = "pipe-c"
+	},
 /turf/simulated/floor/tiled/freezer,
 /area/surface/outpost/main/dorms/dorm_5)
 "xT" = (
@@ -12605,6 +12689,10 @@
 /obj/machinery/alarm{
 	dir = 1;
 	pixel_y = -22
+	},
+/obj/structure/disposalpipe/segment{
+	dir = 8;
+	icon_state = "pipe-c"
 	},
 /turf/simulated/floor/tiled/freezer,
 /area/surface/outpost/main/dorms/dorm_1)
@@ -13736,6 +13824,7 @@
 /obj/machinery/atmospherics/pipe/manifold/hidden/supply{
 	dir = 8
 	},
+/obj/structure/disposalpipe/segment,
 /turf/simulated/floor/wood,
 /area/surface/outpost/main/dorms/dorm_5)
 "AE" = (
@@ -14378,6 +14467,10 @@
 	dir = 6
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/obj/structure/disposalpipe/segment{
+	dir = 4;
+	icon_state = "pipe-c"
+	},
 /turf/simulated/floor/tiled/freezer,
 /area/surface/outpost/main/dorms/dorm_3)
 "BP" = (
@@ -14615,6 +14708,9 @@
 /obj/effect/floor_decal/steeldecal/steel_decals4{
 	dir = 1
 	},
+/obj/structure/disposalpipe/trunk{
+	dir = 8
+	},
 /turf/simulated/floor/tiled/freezer,
 /area/surface/outpost/main/restroom)
 "Cr" = (
@@ -14827,6 +14923,7 @@
 /obj/structure/cable/blue{
 	icon_state = "1-2"
 	},
+/obj/structure/disposalpipe/segment,
 /turf/simulated/floor/wood,
 /area/surface/outpost/main/dorms/dorm_6)
 "CM" = (
@@ -14856,6 +14953,10 @@
 	dir = 5
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/obj/structure/disposalpipe/segment{
+	dir = 1;
+	icon_state = "pipe-c"
+	},
 /turf/simulated/floor/tiled/freezer,
 /area/surface/outpost/main/dorms/dorm_6)
 "CP" = (
@@ -15423,6 +15524,7 @@
 /obj/structure/cable/blue{
 	icon_state = "1-2"
 	},
+/obj/structure/disposalpipe/segment,
 /turf/simulated/floor/carpet,
 /area/surface/outpost/main/dorms/dorm_6)
 "Ei" = (
@@ -16039,6 +16141,7 @@
 	icon_state = "1-2"
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/obj/structure/disposalpipe/segment,
 /turf/simulated/floor/wood,
 /area/surface/outpost/main/dorms/dorm_1)
 "FA" = (
@@ -16117,6 +16220,9 @@
 	},
 /obj/structure/window/basic{
 	dir = 4
+	},
+/obj/structure/disposalpipe/trunk{
+	dir = 1
 	},
 /turf/simulated/floor/tiled/freezer,
 /area/surface/outpost/main/dorms/dorm_2)
@@ -16929,9 +17035,9 @@
 	icon_state = "1-2"
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
-/obj/structure/disposalpipe/segment{
-	dir = 4;
-	icon_state = "pipe-c"
+/obj/structure/disposalpipe/junction{
+	dir = 2;
+	icon_state = "pipe-j2"
 	},
 /turf/simulated/floor/wood,
 /area/surface/outpost/main/dorms/dorm_3)
@@ -17004,6 +17110,7 @@
 /obj/machinery/door/airlock{
 	name = "Restroom"
 	},
+/obj/structure/disposalpipe/segment,
 /turf/simulated/floor/tiled/steel_grid,
 /area/surface/outpost/main/dorms/dorm_2)
 "Hy" = (
@@ -17017,6 +17124,9 @@
 /obj/machinery/alarm{
 	dir = 1;
 	pixel_y = -22
+	},
+/obj/structure/disposalpipe/segment{
+	dir = 4
 	},
 /turf/simulated/floor/tiled/freezer,
 /area/surface/outpost/main/restroom)
@@ -17063,9 +17173,9 @@
 	icon_state = "1-2"
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
-/obj/structure/disposalpipe/segment{
-	dir = 4;
-	icon_state = "pipe-c"
+/obj/structure/disposalpipe/junction{
+	dir = 2;
+	icon_state = "pipe-j2"
 	},
 /turf/simulated/floor/wood,
 /area/surface/outpost/main/dorms/dorm_1)
@@ -17430,6 +17540,7 @@
 	icon_state = "1-2"
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/obj/structure/disposalpipe/segment,
 /turf/simulated/floor/wood,
 /area/surface/outpost/main/dorms/dorm_5)
 "Iw" = (
@@ -17516,6 +17627,7 @@
 /obj/machinery/door/airlock{
 	name = "Restroom"
 	},
+/obj/structure/disposalpipe/segment,
 /turf/simulated/floor/tiled/steel_grid,
 /area/surface/outpost/main/dorms/dorm_3)
 "IG" = (
@@ -17960,6 +18072,10 @@
 /obj/effect/floor_decal/steeldecal/steel_decals4{
 	dir = 8
 	},
+/obj/structure/disposalpipe/segment{
+	dir = 1;
+	icon_state = "pipe-c"
+	},
 /turf/simulated/floor/tiled/freezer,
 /area/surface/outpost/main/restroom)
 "Jo" = (
@@ -18328,6 +18444,7 @@
 /obj/structure/cable/blue{
 	icon_state = "1-2"
 	},
+/obj/structure/disposalpipe/segment,
 /turf/simulated/floor/carpet/bcarpet,
 /area/surface/outpost/main/dorms/dorm_4)
 "JY" = (
@@ -18571,6 +18688,7 @@
 /obj/machinery/atmospherics/pipe/manifold/hidden/supply{
 	dir = 8
 	},
+/obj/structure/disposalpipe/segment,
 /turf/simulated/floor/wood,
 /area/surface/outpost/main/dorms/dorm_3)
 "KB" = (
@@ -18629,6 +18747,7 @@
 	icon_state = "1-2"
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/obj/structure/disposalpipe/segment,
 /turf/simulated/floor/carpet/oracarpet,
 /area/surface/outpost/main/dorms/dorm_1)
 "KJ" = (
@@ -18875,6 +18994,7 @@
 /obj/machinery/atmospherics/pipe/manifold/hidden/supply{
 	dir = 8
 	},
+/obj/structure/disposalpipe/segment,
 /turf/simulated/floor/wood,
 /area/surface/outpost/main/dorms/dorm_1)
 "Lg" = (
@@ -19849,6 +19969,9 @@
 /obj/machinery/door/airlock{
 	name = "Unit 2"
 	},
+/obj/structure/disposalpipe/segment{
+	dir = 4
+	},
 /turf/simulated/floor/tiled/freezer,
 /area/surface/outpost/main/restroom)
 "Nc" = (
@@ -20127,6 +20250,7 @@
 /obj/machinery/door/airlock{
 	name = "Restroom"
 	},
+/obj/structure/disposalpipe/segment,
 /turf/simulated/floor/tiled/steel_grid,
 /area/surface/outpost/main/dorms/dorm_4)
 "NA" = (
@@ -21400,9 +21524,8 @@
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
-/obj/structure/disposalpipe/segment{
-	dir = 1;
-	icon_state = "pipe-c"
+/obj/structure/disposalpipe/junction{
+	dir = 1
 	},
 /obj/structure/cable/blue{
 	icon_state = "1-2"
@@ -22458,6 +22581,7 @@
 	icon_state = "2-8"
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/obj/structure/disposalpipe/segment,
 /turf/simulated/floor/carpet/blue,
 /area/surface/outpost/main/dorms/dorm_5)
 "Sg" = (
@@ -23625,9 +23749,8 @@
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
-/obj/structure/disposalpipe/segment{
-	dir = 1;
-	icon_state = "pipe-c"
+/obj/structure/disposalpipe/junction{
+	dir = 1
 	},
 /obj/structure/cable/blue{
 	icon_state = "1-2"
@@ -24007,6 +24130,7 @@
 /obj/structure/cable/blue{
 	icon_state = "1-8"
 	},
+/obj/structure/disposalpipe/segment,
 /turf/simulated/floor/carpet/bcarpet,
 /area/surface/outpost/main/dorms/dorm_4)
 "VB" = (
@@ -24362,6 +24486,10 @@
 /obj/machinery/alarm{
 	pixel_y = 22
 	},
+/obj/structure/disposalpipe/segment{
+	dir = 2;
+	icon_state = "pipe-c"
+	},
 /turf/simulated/floor/tiled/freezer,
 /area/surface/outpost/main/dorms/dorm_4)
 "Wm" = (
@@ -24703,6 +24831,9 @@
 /obj/machinery/door/airlock{
 	name = "Restroom"
 	},
+/obj/structure/disposalpipe/segment{
+	dir = 4
+	},
 /turf/simulated/floor/tiled/steel_grid,
 /area/surface/outpost/main/restroom)
 "WU" = (
@@ -24840,6 +24971,7 @@
 /obj/structure/cable/blue{
 	icon_state = "1-2"
 	},
+/obj/structure/disposalpipe/segment,
 /turf/simulated/floor/wood,
 /area/surface/outpost/main/dorms/dorm_4)
 "Xi" = (
@@ -24859,6 +24991,10 @@
 /obj/machinery/alarm{
 	dir = 1;
 	pixel_y = -22
+	},
+/obj/structure/disposalpipe/segment{
+	dir = 8;
+	icon_state = "pipe-c"
 	},
 /turf/simulated/floor/tiled/freezer,
 /area/surface/outpost/main/dorms/dorm_3)
@@ -25157,6 +25293,7 @@
 	icon_state = "1-2"
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/obj/structure/disposalpipe/segment,
 /turf/simulated/floor/carpet/turcarpet,
 /area/surface/outpost/main/dorms/dorm_3)
 "XN" = (
@@ -25230,6 +25367,10 @@
 	dir = 5
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/obj/structure/disposalpipe/segment{
+	dir = 1;
+	icon_state = "pipe-c"
+	},
 /turf/simulated/floor/tiled/freezer,
 /area/surface/outpost/main/dorms/dorm_4)
 "XX" = (
@@ -25534,6 +25675,10 @@
 /obj/machinery/alarm{
 	pixel_y = 22
 	},
+/obj/structure/disposalpipe/segment{
+	dir = 2;
+	icon_state = "pipe-c"
+	},
 /turf/simulated/floor/tiled/freezer,
 /area/surface/outpost/main/dorms/dorm_2)
 "YC" = (
@@ -25612,9 +25757,6 @@
 /turf/simulated/floor/tiled,
 /area/surface/outpost/main/janitor)
 "YL" = (
-/obj/machinery/light{
-	dir = 1
-	},
 /obj/effect/floor_decal/industrial/warning{
 	dir = 5
 	},
@@ -26117,9 +26259,9 @@
 	icon_state = "1-2"
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
-/obj/structure/disposalpipe/segment{
-	dir = 4;
-	icon_state = "pipe-c"
+/obj/structure/disposalpipe/junction{
+	dir = 2;
+	icon_state = "pipe-j2"
 	},
 /turf/simulated/floor/wood,
 /area/surface/outpost/main/dorms/dorm_5)
@@ -26203,6 +26345,7 @@
 /obj/structure/window/basic{
 	dir = 4
 	},
+/obj/structure/disposalpipe/trunk,
 /turf/simulated/floor/tiled/freezer,
 /area/surface/outpost/main/dorms/dorm_5)
 "ZW" = (
@@ -55989,7 +56132,7 @@ Bj
 oM
 iS
 zQ
-Bb
+bR
 Pv
 AB
 Gh
@@ -60884,7 +61027,7 @@ ha
 ha
 ha
 ux
-Hm
+Db
 JB
 Hm
 pb
@@ -61665,7 +61808,7 @@ on
 uk
 Hm
 sR
-Bb
+ca
 XS
 pF
 Pm
@@ -61916,7 +62059,7 @@ ha
 ha
 ha
 ux
-Hm
+fe
 BV
 Hm
 ZB
