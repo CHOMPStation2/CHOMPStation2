@@ -1,0 +1,6 @@
+author: "SaintLuther"
+delete-after: True
+changes:
+  - maptweak: "fixed tiles missing under doors."
+  - maptweak: "fixed some spots in hallways being very dark."
+  - maptweak: "hopefully got all the cameras that were floating on doors."
