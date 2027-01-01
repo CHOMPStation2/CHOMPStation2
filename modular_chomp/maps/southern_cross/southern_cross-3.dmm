@@ -3652,20 +3652,6 @@
 	},
 /turf/simulated/floor/tiled,
 /area/security/prison)
-"agR" = (
-/obj/machinery/atmospherics/pipe/simple/hidden/supply,
-/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
-/obj/structure/cable/green{
-	icon_state = "1-2"
-	},
-/obj/effect/floor_decal/steeldecal/steel_decals4{
-	dir = 5
-	},
-/obj/effect/floor_decal/steeldecal/steel_decals4{
-	dir = 8
-	},
-/turf/simulated/floor/tiled,
-/area/hallway/primary/seconddeck/aft)
 "agS" = (
 /obj/machinery/flasher{
 	id = "permflash";
@@ -4421,8 +4407,19 @@
 /turf/simulated/floor/tiled/dark,
 /area/hallway/primary/seconddeck/dockhallway)
 "ais" = (
-/turf/simulated/wall/r_wall,
-/area/medical/patient_wing)
+/obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
+/obj/structure/cable/green{
+	icon_state = "1-2"
+	},
+/obj/effect/floor_decal/steeldecal/steel_decals4{
+	dir = 5
+	},
+/obj/effect/floor_decal/steeldecal/steel_decals4{
+	dir = 8
+	},
+/turf/simulated/floor/tiled,
+/area/hallway/primary/seconddeck/aft)
 "ait" = (
 /obj/structure/table/rack{
 	dir = 8;
@@ -4453,13 +4450,8 @@
 /turf/simulated/floor/tiled/dark,
 /area/security/tactical)
 "aiu" = (
-/obj/effect/wingrille_spawn/reinforced,
-/obj/effect/floor_decal/corner/lime/border{
-	dir = 1
-	},
-/obj/machinery/door/firedoor,
-/turf/simulated/floor/airless,
-/area/medical/genetics)
+/turf/simulated/wall/r_wall,
+/area/medical/patient_wing)
 "aiv" = (
 /obj/machinery/alarm{
 	dir = 4;
@@ -4472,15 +4464,18 @@
 /area/security/security_restroom)
 "aix" = (
 /obj/effect/wingrille_spawn/reinforced,
+/obj/effect/floor_decal/corner/lime/border{
+	dir = 1
+	},
+/obj/machinery/door/firedoor,
+/turf/simulated/floor/airless,
+/area/medical/genetics)
+"aiy" = (
+/obj/effect/wingrille_spawn/reinforced,
 /obj/machinery/door/firedoor,
 /obj/structure/disposalpipe/segment{
 	dir = 4
 	},
-/turf/simulated/floor/plating,
-/area/medical/virology)
-"aiy" = (
-/obj/effect/wingrille_spawn/reinforced,
-/obj/machinery/door/firedoor,
 /turf/simulated/floor/plating,
 /area/medical/virology)
 "aiz" = (
@@ -4490,12 +4485,10 @@
 /turf/space,
 /area/space)
 "aiA" = (
-/obj/effect/floor_decal/industrial/warning,
-/obj/effect/floor_decal/steeldecal/steel_decals4{
-	dir = 10
-	},
-/turf/simulated/floor/tiled/dark,
-/area/hallway/primary/seconddeck/port)
+/obj/effect/wingrille_spawn/reinforced,
+/obj/machinery/door/firedoor,
+/turf/simulated/floor/plating,
+/area/medical/virology)
 "aiB" = (
 /obj/machinery/portable_atmospherics/canister/nitrogen,
 /turf/simulated/floor/tiled,
@@ -4515,20 +4508,11 @@
 /area/maintenance/research)
 "aiE" = (
 /obj/effect/floor_decal/industrial/warning,
-/obj/machinery/atmospherics/pipe/simple/hidden/supply{
-	dir = 4
-	},
-/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
-	dir = 4
-	},
-/obj/structure/disposalpipe/segment{
-	dir = 4
-	},
 /obj/effect/floor_decal/steeldecal/steel_decals4{
 	dir = 10
 	},
-/turf/simulated/floor/tiled,
-/area/hallway/primary/seconddeck/starboard)
+/turf/simulated/floor/tiled/dark,
+/area/hallway/primary/seconddeck/port)
 "aiF" = (
 /obj/machinery/atmospherics/pipe/simple/visible/black{
 	dir = 10
@@ -4550,6 +4534,22 @@
 /turf/simulated/floor,
 /area/engineering/engine_waste)
 "aiH" = (
+/obj/effect/floor_decal/industrial/warning,
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 4
+	},
+/obj/structure/disposalpipe/segment{
+	dir = 4
+	},
+/obj/effect/floor_decal/steeldecal/steel_decals4{
+	dir = 10
+	},
+/turf/simulated/floor/tiled,
+/area/hallway/primary/seconddeck/starboard)
+"aiI" = (
 /obj/effect/floor_decal/steeldecal/steel_decals4{
 	dir = 8
 	},
@@ -4558,7 +4558,7 @@
 	},
 /turf/simulated/floor/tiled/dark,
 /area/hallway/primary/seconddeck/starboard)
-"aiI" = (
+"aiJ" = (
 /obj/effect/floor_decal/borderfloor/corner,
 /obj/effect/floor_decal/corner/paleblue/bordercorner,
 /obj/effect/floor_decal/steeldecal/steel_decals4{
@@ -4569,7 +4569,7 @@
 	},
 /turf/simulated/floor/tiled,
 /area/hallway/primary/seconddeck/starboard)
-"aiJ" = (
+"aiK" = (
 /obj/structure/cable{
 	icon_state = "4-8"
 	},
@@ -4588,7 +4588,14 @@
 	},
 /turf/simulated/floor/tiled/monotile,
 /area/hallway/primary/seconddeck/starboard)
-"aiK" = (
+"aiL" = (
+/obj/machinery/door/firedoor/glass,
+/obj/machinery/door/airlock/glass_engineering{
+	name = "Engineering Hallway"
+	},
+/turf/simulated/floor/tiled/steel_grid,
+/area/engineering/hallway/engineer_hallway)
+"aiM" = (
 /obj/structure/cable{
 	icon_state = "4-8"
 	},
@@ -4609,22 +4616,6 @@
 	},
 /turf/simulated/floor/tiled/monotile,
 /area/hallway/primary/seconddeck/starboard)
-"aiL" = (
-/obj/machinery/door/firedoor/glass,
-/obj/machinery/door/airlock/glass_engineering{
-	name = "Engineering Hallway"
-	},
-/turf/simulated/floor/tiled/steel_grid,
-/area/engineering/hallway/engineer_hallway)
-"aiM" = (
-/obj/effect/floor_decal/steeldecal/steel_decals4{
-	dir = 6
-	},
-/obj/effect/floor_decal/steeldecal/steel_decals4{
-	dir = 1
-	},
-/turf/simulated/floor/tiled,
-/area/engineering/hallway/engineer_hallway)
 "aiN" = (
 /obj/machinery/atmospherics/portables_connector{
 	dir = 8
@@ -4649,6 +4640,15 @@
 /turf/simulated/floor/tiled,
 /area/engineering/foyer)
 "aiO" = (
+/obj/effect/floor_decal/steeldecal/steel_decals4{
+	dir = 6
+	},
+/obj/effect/floor_decal/steeldecal/steel_decals4{
+	dir = 1
+	},
+/turf/simulated/floor/tiled,
+/area/engineering/hallway/engineer_hallway)
+"aiP" = (
 /obj/structure/disposalpipe/segment,
 /obj/effect/floor_decal/steeldecal/steel_decals4{
 	dir = 5
@@ -4658,16 +4658,6 @@
 	},
 /turf/simulated/floor/tiled,
 /area/engineering/foyer)
-"aiP" = (
-/obj/structure/disposalpipe/segment,
-/obj/effect/floor_decal/steeldecal/steel_decals4{
-	dir = 8
-	},
-/obj/effect/floor_decal/steeldecal/steel_decals4{
-	dir = 5
-	},
-/turf/simulated/floor/tiled,
-/area/security/lobby)
 "aiQ" = (
 /obj/machinery/door/firedoor/glass,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
@@ -33695,6 +33685,16 @@
 	dir = 5
 	},
 /obj/structure/disposalpipe/segment,
+/turf/simulated/floor/tiled,
+/area/security/lobby)
+"cbp" = (
+/obj/structure/disposalpipe/segment,
+/obj/effect/floor_decal/steeldecal/steel_decals4{
+	dir = 8
+	},
+/obj/effect/floor_decal/steeldecal/steel_decals4{
+	dir = 5
+	},
 /turf/simulated/floor/tiled,
 /area/security/lobby)
 "cbq" = (
@@ -98225,7 +98225,7 @@ aaY
 aaZ
 aba
 bge
-aiM
+aiO
 abi
 abj
 sAg
@@ -103383,7 +103383,7 @@ dJJ
 aJP
 aLH
 aDV
-aiO
+aiP
 cDw
 qbw
 rgn
@@ -103908,7 +103908,7 @@ sHn
 uay
 bbd
 vVP
-aiA
+aiE
 bgf
 bzj
 ktK
@@ -113418,7 +113418,7 @@ bOK
 bSF
 bVB
 bZI
-aiP
+cbp
 cdq
 cfI
 adM
@@ -113489,7 +113489,7 @@ cuV
 cuV
 czc
 cfk
-agR
+ais
 chy
 acl
 cuV
@@ -119646,7 +119646,7 @@ aXU
 aZS
 vqB
 wkF
-aiE
+aiH
 xLT
 cVs
 bka
@@ -122481,7 +122481,7 @@ qyX
 rzK
 aWi
 avT
-aiJ
+aiK
 bbP
 bhj
 xaY
@@ -122997,8 +122997,8 @@ qzH
 rAK
 siq
 aXX
-aiK
-aiI
+aiM
+aiJ
 wlg
 xch
 bhj
@@ -125321,7 +125321,7 @@ spx
 tfi
 uoP
 vAw
-aiH
+aiI
 xiE
 ydn
 eCW
@@ -130506,7 +130506,7 @@ qNE
 xDi
 xDi
 xDi
-ais
+aiu
 aaa
 aag
 aaf
@@ -131014,7 +131014,7 @@ qyQ
 bsI
 aFc
 tnK
-aiu
+aix
 hkM
 eqD
 fAK
@@ -132046,7 +132046,7 @@ lZV
 hfC
 lZV
 rqy
-aiu
+aix
 dzL
 ujd
 lnJ
@@ -132294,7 +132294,7 @@ pzW
 mjR
 uso
 wmj
-aix
+aiy
 eXs
 bWt
 mjR
@@ -132810,7 +132810,7 @@ pzW
 dfK
 ptD
 dIv
-aix
+aiy
 knY
 mts
 pVy
@@ -133066,7 +133066,7 @@ rJB
 bBk
 pzW
 hBo
-aiy
+aiA
 hBo
 lwg
 hBo

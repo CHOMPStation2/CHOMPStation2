@@ -784,6 +784,16 @@
 /turf/simulated/floor/tiled,
 /area/hangar/two)
 "abJ" = (
+/obj/machinery/atmospherics/unary/vent_pump/on,
+/obj/effect/floor_decal/steeldecal/steel_decals4{
+	dir = 4
+	},
+/obj/effect/floor_decal/steeldecal/steel_decals4{
+	dir = 9
+	},
+/turf/simulated/floor/tiled,
+/area/hallway/primary/firstdeck/auxdockaft)
+"abK" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 4
 	},
@@ -799,7 +809,7 @@
 	},
 /turf/simulated/floor/tiled,
 /area/hallway/primary/firstdeck/aft)
-"abK" = (
+"abL" = (
 /obj/effect/floor_decal/steeldecal/steel_decals4{
 	dir = 5
 	},
@@ -811,13 +821,13 @@
 	},
 /turf/simulated/floor/tiled,
 /area/hallway/primary/firstdeck/aft)
-"abL" = (
+"abM" = (
 /obj/machinery/light{
 	dir = 8
 	},
 /turf/simulated/floor/tiled/dark,
 /area/hallway/primary/firstdeck/aft)
-"abM" = (
+"abN" = (
 /obj/effect/floor_decal/steeldecal/steel_decals4{
 	dir = 6
 	},
@@ -829,7 +839,7 @@
 	},
 /turf/simulated/floor/tiled,
 /area/hallway/primary/firstdeck/aft)
-"abN" = (
+"abO" = (
 /obj/effect/floor_decal/steeldecal/steel_decals4{
 	dir = 10
 	},
@@ -839,24 +849,7 @@
 	},
 /turf/simulated/floor/tiled,
 /area/hallway/primary/firstdeck/aft)
-"abO" = (
-/obj/machinery/light{
-	dir = 4;
-	layer = 3
-	},
-/turf/simulated/floor/tiled/dark,
-/area/hallway/primary/firstdeck/fore)
 "abP" = (
-/obj/machinery/atmospherics/unary/vent_pump/on,
-/obj/effect/floor_decal/steeldecal/steel_decals4{
-	dir = 4
-	},
-/obj/effect/floor_decal/steeldecal/steel_decals4{
-	dir = 9
-	},
-/turf/simulated/floor/tiled,
-/area/hallway/primary/firstdeck/auxdockaft)
-"abQ" = (
 /obj/effect/floor_decal/steeldecal/steel_decals4{
 	dir = 5
 	},
@@ -865,13 +858,13 @@
 	},
 /turf/simulated/floor/tiled,
 /area/hallway/primary/firstdeck/elevator)
-"abR" = (
+"abQ" = (
 /obj/effect/floor_decal/steeldecal/steel_decals6{
 	dir = 4
 	},
 /turf/simulated/floor/tiled/white,
 /area/hallway/secondary/escape/firstdeck/ep_starboard)
-"abS" = (
+"abR" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /obj/structure/cable{
@@ -885,10 +878,7 @@
 	},
 /turf/simulated/floor/tiled,
 /area/hallway/primary/firstdeck/fscenter)
-"abT" = (
-/turf/simulated/wall/r_wall,
-/area/maintenance/firstdeck/forestarboard)
-"abU" = (
+"abS" = (
 /obj/machinery/door/blast/regular{
 	density = 0;
 	icon_state = "pdoor0";
@@ -901,12 +891,22 @@
 	},
 /turf/simulated/floor/tiled/dark,
 /area/hallway/secondary/firstdeck/research_access)
-"abV" = (
+"abT" = (
+/turf/simulated/wall/r_wall,
+/area/maintenance/firstdeck/forestarboard)
+"abU" = (
 /obj/machinery/atmospherics/unary/vent_scrubber/on{
 	dir = 8
 	},
 /obj/effect/floor_decal/steeldecal/steel_decals6{
 	dir = 4
+	},
+/turf/simulated/floor/tiled/white,
+/area/rnd/research/firstdeck/hallway)
+"abV" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/obj/effect/floor_decal/steeldecal/steel_decals6{
+	dir = 8
 	},
 /turf/simulated/floor/tiled/white,
 /area/rnd/research/firstdeck/hallway)
@@ -920,33 +920,10 @@
 /turf/simulated/floor/plating,
 /area/maintenance/firstdeck/centralport)
 "abX" = (
-/obj/machinery/atmospherics/pipe/simple/hidden/supply,
-/obj/effect/floor_decal/steeldecal/steel_decals6{
-	dir = 8
-	},
-/turf/simulated/floor/tiled/white,
-/area/rnd/research/firstdeck/hallway)
-"abY" = (
 /obj/effect/floor_decal/steeldecal/steel_decals6,
 /turf/simulated/floor/tiled/white,
 /area/rnd/research/firstdeck/hallway)
-"abZ" = (
-/obj/effect/floor_decal/industrial/warning{
-	dir = 1
-	},
-/turf/simulated/floor/tiled,
-/area/hallway/secondary/escape/firstdeck/ep_port)
-"aca" = (
-/obj/machinery/atmospherics/unary/vent_pump/on,
-/obj/effect/floor_decal/borderfloor{
-	dir = 1
-	},
-/obj/effect/floor_decal/corner/white/border{
-	dir = 1
-	},
-/turf/simulated/floor/tiled,
-/area/hallway/secondary/escape/firstdeck/ep_port)
-"acb" = (
+"abY" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
 /obj/effect/floor_decal/steeldecal/steel_decals4{
@@ -964,6 +941,29 @@
 	},
 /turf/simulated/floor/tiled,
 /area/teleporter/firstdeck)
+"abZ" = (
+/obj/effect/floor_decal/industrial/warning{
+	dir = 1
+	},
+/turf/simulated/floor/tiled,
+/area/hallway/secondary/escape/firstdeck/ep_port)
+"aca" = (
+/obj/machinery/atmospherics/unary/vent_pump/on,
+/obj/effect/floor_decal/borderfloor{
+	dir = 1
+	},
+/obj/effect/floor_decal/corner/white/border{
+	dir = 1
+	},
+/turf/simulated/floor/tiled,
+/area/hallway/secondary/escape/firstdeck/ep_port)
+"acb" = (
+/obj/machinery/light{
+	dir = 4;
+	layer = 3
+	},
+/turf/simulated/floor/tiled/dark,
+/area/hallway/primary/firstdeck/fore)
 "acc" = (
 /obj/structure/cable{
 	icon_state = "0-2"
@@ -58864,7 +58864,7 @@ brQ
 ezu
 ace
 dDr
-acb
+abY
 iEp
 abH
 aaF
@@ -63550,7 +63550,7 @@ fhM
 deI
 dWx
 dXu
-abJ
+abK
 dZW
 nbu
 aMj
@@ -64593,7 +64593,7 @@ wCH
 aPU
 vYO
 aQH
-abP
+abJ
 aRz
 pfi
 aSw
@@ -66116,11 +66116,11 @@ ekI
 qvD
 vPv
 kmr
-abM
+abN
 jFE
 lkk
 xsQ
-abL
+abM
 aJU
 nbu
 nbu
@@ -66382,7 +66382,7 @@ aCV
 pUl
 aLQ
 aGn
-abK
+abL
 aKC
 mDc
 aJg
@@ -66630,7 +66630,7 @@ cUb
 viW
 mOH
 pOR
-abQ
+abP
 mdN
 gxl
 dNS
@@ -67120,7 +67120,7 @@ ant
 ant
 ant
 dRD
-abO
+acb
 dXk
 dYf
 eam
@@ -67148,7 +67148,7 @@ vrJ
 pil
 avT
 jzz
-abN
+abO
 ntg
 mHK
 gSH
@@ -68721,7 +68721,7 @@ vYx
 ffk
 iqu
 dMY
-abP
+abJ
 dRz
 aRY
 cio
@@ -69970,7 +69970,7 @@ iUT
 ktU
 mga
 ndY
-abS
+abR
 qAY
 alo
 adW
@@ -77443,7 +77443,7 @@ dVs
 dWj
 dXI
 eaA
-abX
+abV
 eHo
 abb
 gDB
@@ -77701,9 +77701,9 @@ dVs
 dWk
 dXJ
 lkw
-abY
+abX
 lkw
-abV
+abU
 mse
 hVl
 juS
@@ -78740,7 +78740,7 @@ dVK
 icj
 jxi
 lcf
-abU
+abS
 nRi
 pIt
 mnR
@@ -78753,7 +78753,7 @@ lTi
 wCI
 cPy
 tHM
-abR
+abQ
 vBT
 sFU
 blP

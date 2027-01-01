@@ -922,9 +922,17 @@
 /turf/simulated/floor/boxing,
 /area/surface/outpost/main/gym)
 "bR" = (
-/obj/machinery/light{
-	dir = 4;
-	layer = 3
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
+/obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/obj/structure/disposalpipe/segment,
+/obj/structure/cable/blue{
+	icon_state = "1-2"
+	},
+/obj/effect/floor_decal/steeldecal/steel_decals4{
+	dir = 8
+	},
+/obj/effect/floor_decal/steeldecal/steel_decals4{
+	dir = 5
 	},
 /turf/simulated/floor/tiled,
 /area/surface/outpost/main/corridor)
@@ -1001,10 +1009,10 @@
 	icon_state = "1-2"
 	},
 /obj/effect/floor_decal/steeldecal/steel_decals4{
-	dir = 8
+	dir = 5
 	},
 /obj/effect/floor_decal/steeldecal/steel_decals4{
-	dir = 5
+	dir = 8
 	},
 /turf/simulated/floor/tiled,
 /area/surface/outpost/main/corridor)
@@ -2733,17 +2741,9 @@
 /turf/simulated/floor/plating,
 /area/surface/outpost/engineering/auxiliary_storage)
 "fe" = (
-/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
-/obj/machinery/atmospherics/pipe/simple/hidden/supply,
-/obj/structure/disposalpipe/segment,
-/obj/structure/cable/blue{
-	icon_state = "1-2"
-	},
-/obj/effect/floor_decal/steeldecal/steel_decals4{
-	dir = 5
-	},
-/obj/effect/floor_decal/steeldecal/steel_decals4{
-	dir = 8
+/obj/machinery/light{
+	dir = 4;
+	layer = 3
 	},
 /turf/simulated/floor/tiled,
 /area/surface/outpost/main/corridor)
@@ -56132,7 +56132,7 @@ Bj
 oM
 iS
 zQ
-ca
+bR
 Pv
 AB
 Gh
@@ -61808,7 +61808,7 @@ on
 uk
 Hm
 sR
-fe
+ca
 XS
 pF
 Pm
@@ -62059,7 +62059,7 @@ ha
 ha
 ha
 ux
-bR
+fe
 BV
 Hm
 ZB
