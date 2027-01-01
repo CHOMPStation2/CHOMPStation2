@@ -29,8 +29,6 @@
 #define REAGENT_ID_PHOENIXBREATH "phoenixbreath"
 #define REAGENT_DRYAGENT "Dry Agent"
 #define REAGENT_ID_DRYAGENT "dryagent"
-#define REAGENT_SORBITOL "Sorbitol"
-#define REAGENT_ID_SORBITOL "sorbitol"
 #define REAGENT_CLARIDYL "Claridyl Natural Remedy"
 #define REAGENT_ID_CLARIDYL "claridyl"
 #define REAGENT_DYLOTEANE "The Anti-Irish"

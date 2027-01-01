@@ -90,13 +90,8 @@
 	icon_rest = "muffinmonster_rest"
 	icon = 'modular_chomp/icons/mob/vore64x32_ch.dmi'
 	has_eye_glow = FALSE
-	vore_default_item_mode = IM_DIGEST
 
 /mob/living/simple_mob/vore/aggressive/corrupthound/muffinmonster/load_default_bellies()
-	. = ..()
-	var/obj/belly/B = vore_selected
-	B.name = "waste hopper"
-	B.desc = "With a resounding CRUNCH, your form has gotten snagged by the Muffin Monster's rotational interlocking cutters indiscriminately crunching away at anything unlucky enough to end up in its hopper, only for the insatiable machine to grind it all down into a slurry mulch fine enough to pass through the narrow sewage lines trouble-free..."
-	B.digest_brute = 20
-	B.special_entrance_sound = 'sound/machines/blender.ogg'
-	B.recycling = TRUE
+	var/datum/belly_data/custom_data = new /datum/belly_data/basic/modular_chomp/muffinmonster(src)
+	var/obj/belly/default_belly = new /obj/belly(src, custom_data, DEFAULT_SIMPLEMOB_SWALLOWTIME, DEFAULT_SIMPLEMOB_SWALLOWTIME)
+	return default_belly

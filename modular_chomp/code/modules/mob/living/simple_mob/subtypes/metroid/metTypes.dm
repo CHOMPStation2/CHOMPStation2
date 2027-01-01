@@ -25,16 +25,17 @@ GLOBAL_VAR_INIT(queen_amount, 0) //We only gonna want 1 queen in the world.
 				"bomb" = -100,
 				"bio" = 100,
 				"rad" = 100)
-	vore_active = 1
+	vore_active = TRUE
 	vore_bump_chance = 25
 	vore_capacity = 1
 	vore_icons = SA_ICON_LIVING
 	vore_pounce_chance = 90 //Don't punch or grab this guy. He will grab you instead!
-	swallowTime = 1 SECONDS //Hungry little bastards.
-	vore_default_mode = DM_HOLD
-	vore_digest_chance = 1		//Chance to switch to digest mode if resisted
-	vore_absorb_chance = 0
-	vore_escape_chance = 2		//Chance to escape if resisted.
+
+
+/mob/living/simple_mob/metroid/jellybrig/load_default_bellies()
+	var/datum/belly_data/custom_data = new /datum/belly_data/basic/modular_chomp/metroid/jellybrig(src)
+	var/obj/belly/default_belly = new /obj/belly(src, custom_data, 1 SECOND, 1 SECOND)
+	return default_belly
 
 /datum/ai_holder/simple_mob/jellybrig
 	hostile = FALSE // The majority of simplemobs are hostile, jellybrig is nice.
@@ -57,15 +58,14 @@ GLOBAL_VAR_INIT(queen_amount, 0) //We only gonna want 1 queen in the world.
 	movement_cooldown = 2
 	next = null
 
-	vore_active = 1
+	vore_active = TRUE
 	vore_pounce_chance = 25
 	vore_icons = SA_ICON_LIVING
 
 /mob/living/simple_mob/metroid/mine/load_default_bellies()
-	. = ..()
-	var/obj/belly/B = vore_selected
-	B.digest_burn = 0.5
-	B.digest_brute = 0
+	var/datum/belly_data/custom_data = new /datum/belly_data/basic/modular_chomp/metroid/mine(src)
+	var/obj/belly/default_belly = new /obj/belly(src, custom_data, DEFAULT_SIMPLEMOB_SWALLOWTIME, DEFAULT_SIMPLEMOB_SWALLOWTIME)
+	return default_belly
 
 
 /mob/living/simple_mob/metroid/mine/death()
@@ -195,16 +195,19 @@ GLOBAL_VAR_INIT(queen_amount, 0) //We only gonna want 1 queen in the world.
 	evo_limit = 1600
 	next = "/mob/living/simple_mob/metroid/juvenile/alpha"
 
-	vore_active = 1
+	vore_active = TRUE
 	vore_bump_chance = 0
 	vore_capacity = 1
 	vore_icons = SA_ICON_LIVING
 	vore_pounce_chance = 25 //Metroids only eat incapacitated targets
-	vore_default_mode = DM_DIGEST
-	swallowTime = 1 SECONDS //Hungry little bastards.
-	vore_escape_chance = 50
 
 	is_juvenile = TRUE
+
+/mob/living/simple_mob/metroid/juvenile/super/load_default_bellies()
+	var/datum/belly_data/custom_data = new /datum/belly_data/basic/modular_chomp/metroid/juvenile_super(src)
+	var/obj/belly/default_belly = new /obj/belly(src, custom_data, 1 SECOND, 1 SECOND)
+	return default_belly
+
 
 /mob/living/simple_mob/metroid/juvenile/super/Initialize(mapload)
 	. = ..()
@@ -268,18 +271,16 @@ GLOBAL_VAR_INIT(queen_amount, 0) //We only gonna want 1 queen in the world.
 	..()
 
 /mob/living/simple_mob/metroid/juvenile/alpha //active noms
-	vore_active = 1
+	vore_active = TRUE
 	vore_bump_chance = 0
 	vore_capacity = 1
 	vore_icons = SA_ICON_LIVING
 	vore_pounce_chance = 15 //Alphas will try knocking targets over since they lost their stun ability from the initial phases.
-	vore_default_mode = DM_DIGEST
-	swallowTime = 3 SECONDS
-	vore_escape_chance = 40
 
-
-
-
+/mob/living/simple_mob/metroid/juvenile/alpha/load_default_bellies()
+	var/datum/belly_data/custom_data = new /datum/belly_data/basic/modular_chomp/metroid/juvenile_alpha(src)
+	var/obj/belly/default_belly = new /obj/belly(src, custom_data, DEFAULT_SIMPLEMOB_SWALLOWTIME, DEFAULT_SIMPLEMOB_SWALLOWTIME)
+	return default_belly
 
 
 //------------------------------------------------------------------------------------------------------------
@@ -345,14 +346,16 @@ GLOBAL_VAR_INIT(queen_amount, 0) //We only gonna want 1 queen in the world.
 	..()
 
 /mob/living/simple_mob/metroid/juvenile/gamma //active noms
-	vore_active = 1
+	vore_active = TRUE
 	vore_bump_chance = 0
 	vore_capacity = 1
 	vore_icons = SA_ICON_LIVING
 	vore_pounce_chance = 15
-	vore_default_mode = DM_DIGEST
-	swallowTime = 3 SECONDS
-	vore_escape_chance = 30
+
+/mob/living/simple_mob/metroid/juvenile/gamma/load_default_bellies()
+	var/datum/belly_data/custom_data = new /datum/belly_data/basic/modular_chomp/metroid/juvenile_gamma(src)
+	var/obj/belly/default_belly = new /obj/belly(src, custom_data, DEFAULT_SIMPLEMOB_SWALLOWTIME, DEFAULT_SIMPLEMOB_SWALLOWTIME)
+	return default_belly
 
 
 /datum/say_list/metroid
@@ -443,14 +446,16 @@ GLOBAL_VAR_INIT(queen_amount, 0) //We only gonna want 1 queen in the world.
 	..()
 
 /mob/living/simple_mob/metroid/juvenile/zeta //active noms
-	vore_active = 1
+	vore_active = TRUE
 	vore_bump_chance = 0
 	vore_capacity = 1
 	vore_icons = SA_ICON_LIVING
 	vore_pounce_chance = 20
-	vore_default_mode = DM_DIGEST
-	swallowTime = 3 SECONDS
-	vore_escape_chance = 20
+
+/mob/living/simple_mob/metroid/juvenile/zeta/load_default_bellies()
+	var/datum/belly_data/custom_data = new /datum/belly_data/basic/modular_chomp/metroid/juvenile_zeta(src)
+	var/obj/belly/default_belly = new /obj/belly(src, custom_data, DEFAULT_SIMPLEMOB_SWALLOWTIME, DEFAULT_SIMPLEMOB_SWALLOWTIME)
+	return default_belly
 
 /datum/say_list/metroid/zeta
 	speak = list("Rurrr.", "Rrerr.", "Rawr?")
@@ -542,14 +547,16 @@ GLOBAL_VAR_INIT(queen_amount, 0) //We only gonna want 1 queen in the world.
 	..()
 
 /mob/living/simple_mob/metroid/juvenile/omega //active noms
-	vore_active = 1
+	vore_active = TRUE
 	vore_bump_chance = 0
 	vore_capacity = 2
 	vore_icons = SA_ICON_LIVING
 	vore_pounce_chance = 40
-	vore_default_mode = DM_DIGEST
-	swallowTime = 3 SECONDS
-	vore_escape_chance = 10
+
+/mob/living/simple_mob/metroid/juvenile/omega/load_default_bellies()
+	var/datum/belly_data/custom_data = new /datum/belly_data/basic/modular_chomp/metroid/juvenile_omega(src)
+	var/obj/belly/default_belly = new /obj/belly(src, custom_data, DEFAULT_SIMPLEMOB_SWALLOWTIME, DEFAULT_SIMPLEMOB_SWALLOWTIME)
+	return default_belly
 
 /datum/say_list/metroid/omega
 	speak = list("Rurrr.", "Rrerr.", "Rawr?")
@@ -641,14 +648,16 @@ GLOBAL_VAR_INIT(queen_amount, 0) //We only gonna want 1 queen in the world.
 	..()
 
 /mob/living/simple_mob/metroid/juvenile/queen //active noms
-	vore_active = 1
+	vore_active = TRUE
 	vore_bump_chance = 0
 	vore_capacity = 4
 	vore_icons = SA_ICON_LIVING
 	vore_pounce_chance = 60 //It's the queen, and it's hungry.
-	vore_default_mode = DM_DIGEST
-	swallowTime = 3 SECONDS
-	vore_escape_chance = 0 //You're not climbing out of that neck
+
+/mob/living/simple_mob/metroid/juvenile/queen/load_default_bellies()
+	var/datum/belly_data/custom_data = new /datum/belly_data/basic/modular_chomp/metroid/juvenile_queen(src)
+	var/obj/belly/default_belly = new /obj/belly(src, custom_data, DEFAULT_SIMPLEMOB_SWALLOWTIME, DEFAULT_SIMPLEMOB_SWALLOWTIME)
+	return default_belly
 
 /datum/say_list/metroid/queen
 	speak = list("Rurrr.", "Rrerr.", "Rawr?")

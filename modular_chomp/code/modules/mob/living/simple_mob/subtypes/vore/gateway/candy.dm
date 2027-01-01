@@ -36,7 +36,7 @@
 	damage_fatigue_mult = 0 //Candy creatures. They will fight to the bitter end unaffected by their wounds. Also they have 25 health, do they really need slowdown?
 
 /mob/living/simple_mob/vore/candy
-	vore_active = 1
+	vore_active = TRUE
 	vore_capacity = 6
 	vore_max_size = RESIZE_HUGE
 	vore_min_size = RESIZE_SMALL
@@ -58,16 +58,9 @@
 	return
 
 /mob/living/simple_mob/vore/candy/bluecabold/load_default_bellies()
-	. = ..()
-	var/obj/belly/B = vore_selected
-	B.name = "stomach"
-	B.desc = "The fearsome predator gets a firm grip upon you, before dunking you into it's maw, then with a powerful swift gulp you're sent tumbling into it's stomach."
-
-	B.emote_lists[DM_HOLD] = list(
-		"Your surroundings are momentarily filled with your predator's pleased rumbling, its hands stroking over the taut swell you make in its belly.",)
-
-	B.emote_lists[DM_DIGEST] = list(
-		"Every clench of the predator's stomach grinds powerful digestive fluids into your body, forcibly churning away your strength!")
+	var/datum/belly_data/custom_data = new /datum/belly_data/basic/modular_chomp/candy(src)
+	var/obj/belly/default_belly = new /obj/belly(src, custom_data, DEFAULT_SIMPLEMOB_SWALLOWTIME, DEFAULT_SIMPLEMOB_SWALLOWTIME)
+	return default_belly
 
 //rednom
 /mob/living/simple_mob/vore/candy/redcabold/Login()
@@ -82,16 +75,9 @@
 	return
 
 /mob/living/simple_mob/vore/candy/redcabold/load_default_bellies()
-	. = ..()
-	var/obj/belly/B = vore_selected
-	B.name = "stomach"
-	B.desc = "The fearsome predator gets a firm grip upon you, before dunking you into it's maw, then with a powerful swift gulp you're sent tumbling into it's stomach."
-
-	B.emote_lists[DM_HOLD] = list(
-		"Your surroundings are momentarily filled with your predator's pleased rumbling, its hands stroking over the taut swell you make in its belly.",)
-
-	B.emote_lists[DM_DIGEST] = list(
-		"Every clench of the predator's stomach grinds powerful digestive fluids into your body, forcibly churning away your strength!")
+	var/datum/belly_data/custom_data = new /datum/belly_data/basic/modular_chomp/candy(src)
+	var/obj/belly/default_belly = new /obj/belly(src, custom_data, DEFAULT_SIMPLEMOB_SWALLOWTIME, DEFAULT_SIMPLEMOB_SWALLOWTIME)
+	return default_belly
 
 //yellow
 /mob/living/simple_mob/vore/candy/yellowcabold/Login()
@@ -106,16 +92,10 @@
 	return
 
 /mob/living/simple_mob/vore/candy/yellowcabold/load_default_bellies()
-	. = ..()
-	var/obj/belly/B = vore_selected
-	B.name = "stomach"
-	B.desc = "The fearsome predator gets a firm grip upon you, before dunking you into it's maw, then with a powerful swift gulp you're sent tumbling into it's stomach."
+	var/datum/belly_data/custom_data = new /datum/belly_data/basic/modular_chomp/candy(src)
+	var/obj/belly/default_belly = new /obj/belly(src, custom_data, DEFAULT_SIMPLEMOB_SWALLOWTIME, DEFAULT_SIMPLEMOB_SWALLOWTIME)
+	return default_belly
 
-	B.emote_lists[DM_HOLD] = list(
-		"Your surroundings are momentarily filled with your predator's pleased rumbling, its hands stroking over the taut swell you make in its belly.",)
-
-	B.emote_lists[DM_DIGEST] = list(
-		"Every clench of the predator's stomach grinds powerful digestive fluids into your body, forcibly churning away your strength!")
 
 //orange
 /mob/living/simple_mob/vore/candy/orangecabold/Login()
@@ -130,16 +110,9 @@
 	return
 
 /mob/living/simple_mob/vore/candy/orangecabold/load_default_bellies()
-	. = ..()
-	var/obj/belly/B = vore_selected
-	B.name = "stomach"
-	B.desc = "The fearsome predator gets a firm grip upon you, before dunking you into it's maw, then with a powerful swift gulp you're sent tumbling into it's stomach."
-
-	B.emote_lists[DM_HOLD] = list(
-		"Your surroundings are momentarily filled with your predator's pleased rumbling, its hands stroking over the taut swell you make in its belly.",)
-
-	B.emote_lists[DM_DIGEST] = list(
-		"Every clench of the predator's stomach grinds powerful digestive fluids into your body, forcibly churning away your strength!")
+	var/datum/belly_data/custom_data = new /datum/belly_data/basic/modular_chomp/candy(src)
+	var/obj/belly/default_belly = new /obj/belly(src, custom_data, DEFAULT_SIMPLEMOB_SWALLOWTIME, DEFAULT_SIMPLEMOB_SWALLOWTIME)
+	return default_belly
 
 //purplenom
 /mob/living/simple_mob/vore/candy/purplecabold/Login()
@@ -154,16 +127,9 @@
 	return
 
 /mob/living/simple_mob/vore/candy/purplecabold/load_default_bellies()
-	. = ..()
-	var/obj/belly/B = vore_selected
-	B.name = "stomach"
-	B.desc = "The fearsome predator gets a firm grip upon you, before dunking you into it's maw, then with a powerful swift gulp you're sent tumbling into it's stomach."
-
-	B.emote_lists[DM_HOLD] = list(
-		"Your surroundings are momentarily filled with your predator's pleased rumbling, its hands stroking over the taut swell you make in its belly.",)
-
-	B.emote_lists[DM_DIGEST] = list(
-		"Every clench of the predator's stomach grinds powerful digestive fluids into your body, forcibly churning away your strength!")
+	var/datum/belly_data/custom_data = new /datum/belly_data/basic/modular_chomp/candy(src)
+	var/obj/belly/default_belly = new /obj/belly(src, custom_data, DEFAULT_SIMPLEMOB_SWALLOWTIME, DEFAULT_SIMPLEMOB_SWALLOWTIME)
+	return default_belly
 
 //marshmellownom
 /mob/living/simple_mob/vore/candy/marshmellowserpent/Login()
@@ -178,16 +144,9 @@
 	return
 
 /mob/living/simple_mob/vore/candy/marshmellowserpent/load_default_bellies()
-	. = ..()
-	var/obj/belly/B = vore_selected
-	B.name = "stomach"
-	B.desc = "The fearsome predator gets a firm grip upon you, before dunking you into it's maw, then with a powerful swift gulp you're sent tumbling into it's stomach."
-
-	B.emote_lists[DM_HOLD] = list(
-		"Your surroundings are momentarily filled with your predator's pleased rumbling, its hands stroking over the taut swell you make in its belly.",)
-
-	B.emote_lists[DM_DIGEST] = list(
-		"Every clench of the predator's stomach grinds powerful digestive fluids into your body, forcibly churning away your strength!")
+	var/datum/belly_data/custom_data = new /datum/belly_data/basic/modular_chomp/candy(src)
+	var/obj/belly/default_belly = new /obj/belly(src, custom_data, DEFAULT_SIMPLEMOB_SWALLOWTIME, DEFAULT_SIMPLEMOB_SWALLOWTIME)
+	return default_belly
 
 /mob/living/simple_mob/vore/candy/bluecabold //Adds protection
 	name = "gummy kobold"
@@ -678,16 +637,9 @@
 	return
 
 /mob/living/simple_mob/vore/candy/worm/redcabold/load_default_bellies()
-	. = ..()
-	var/obj/belly/B = vore_selected
-	B.name = "stomach"
-	B.desc = "The fearsome predator gets a firm grip upon you, before dunking you into it's maw, then with a powerful swift gulp you're sent tumbling into it's stomach."
-
-	B.emote_lists[DM_HOLD] = list(
-		"Your surroundings are momentarily filled with your predator's pleased rumbling, its hands stroking over the taut swell you make in its belly.",)
-
-	B.emote_lists[DM_DIGEST] = list(
-		"Every clench of the predator's stomach grinds powerful digestive fluids into your body, forcibly churning away your strength!")
+	var/datum/belly_data/custom_data = new /datum/belly_data/basic/modular_chomp/candy(src)
+	var/obj/belly/default_belly = new /obj/belly(src, custom_data, DEFAULT_SIMPLEMOB_SWALLOWTIME, DEFAULT_SIMPLEMOB_SWALLOWTIME)
+	return default_belly
 */
 
 /mob/living/simple_mob/vore/candy/peppermint/Login()
@@ -702,15 +654,8 @@
 	return
 
 /mob/living/simple_mob/vore/candy/peppermint/load_default_bellies()
-	. = ..()
-	var/obj/belly/B = vore_selected
-	B.name = "stomach"
-	B.desc = "The fearsome predator gets a firm grip upon you, before dunking you into it's maw, then with a powerful swift gulp you're sent tumbling into it's stomach."
-
-	B.emote_lists[DM_HOLD] = list(
-		"Your surroundings are momentarily filled with your predator's pleased rumbling, its hands stroking over the taut swell you make in its belly.",)
-
-	B.emote_lists[DM_DIGEST] = list(
-		"Every clench of the predator's stomach grinds powerful digestive fluids into your body, forcibly churning away your strength!")
+	var/datum/belly_data/custom_data = new /datum/belly_data/basic/modular_chomp/candy(src)
+	var/obj/belly/default_belly = new /obj/belly(src, custom_data, DEFAULT_SIMPLEMOB_SWALLOWTIME, DEFAULT_SIMPLEMOB_SWALLOWTIME)
+	return default_belly
 
 v
