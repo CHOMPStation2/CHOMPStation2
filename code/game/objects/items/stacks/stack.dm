@@ -463,6 +463,26 @@
 /obj/item/stack/proc/reagents_per_sheet()
 	return REAGENTS_PER_SHEET // units total of reagents when grinded
 
+<<<<<<< HEAD
+=======
+/obj/item/stack/proc/is_stackable_with(obj/item/stack/other)
+	// This is set by init, and if it is a material it'll be from the material datum. If the other stack is an actual stack instance this is really simple.
+	if(isnull(other))
+		return FALSE
+
+	if(!ispath(other))
+		return stacktype == other.stacktype
+
+	// We need to do some blackmagic to compare if the other is a path
+	if(is_path_in_list(other, subtypesof(/obj/item/stack/material)))
+		var/obj/item/stack/material/mat_stack = other
+		var/datum/material/mat_data = get_material_by_name("[initial(mat_stack.default_type)]")
+		return stacktype == mat_data.stack_type
+
+	// Finally, fallback to trying the initial path. We don't check initial in the first check because init sets it from material datum.
+	return stacktype == initial(other.stacktype)
+
+>>>>>>> 5926fb21b4 (More fridge adjustments (#20030))
 /*
  * Recipe datum
  */
