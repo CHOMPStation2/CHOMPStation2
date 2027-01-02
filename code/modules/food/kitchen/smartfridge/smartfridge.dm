@@ -193,14 +193,22 @@
 
 /obj/machinery/smartfridge/proc/find_record(obj/item/O)
 	for(var/datum/stored_item/I as anything in item_records)
-		if((O.type == I.item_path) && (O.name == I.item_name))
+		if(istype(O, /obj/item/stack))
+			var/obj/item/stack/S = O
+			if(S.is_stackable_with(I.item_path))
+				return I
+		else if((O.type == I.item_path) && (O.name == I.item_name))
 			return I
 	return null
 
 /obj/machinery/smartfridge/proc/stock(obj/item/O)
 	var/datum/stored_item/I = find_record(O)
 	if(!istype(I))
-		I = new stored_datum_type(src, O.type, O.name)
+		var/actual_path = O.type
+		if(istype(O,/obj/item/stack))
+			var/obj/item/stack/stackable = O
+			actual_path = stackable.stacktype
+		I = new stored_datum_type(src, actual_path, O.name)
 		item_records.Add(I)
 	I.add_product(O)
 	SStgui.update_uis(src)

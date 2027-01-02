@@ -85,16 +85,14 @@
 	return
 
 /obj/item/mecha_parts/mecha_equipment/generator/proc/load_fuel(obj/item/stack/material/P)
-	if(P.type == fuel_type && P.get_amount())
-		var/to_load = max(max_fuel - fuel_amount,0)
-		if(to_load >= 2000)
-			if(to_load > P.get_amount() * 2000)
-				to_load = P.get_amount() * 2000
-			var/sheets = round(to_load / 2000, 1)
-			if(P.get_amount() >= sheets)
-				fuel_amount += sheets * 2000
-				P.use(sheets)
-				return sheets * 2000
+	if(fuel.is_stackable_with(P) && P.get_amount())
+		var/to_load = max(max_fuel - fuel.get_amount()*fuel.perunit,0)
+		if(to_load)
+			var/units = min(max(round(to_load / P.perunit),1),P.get_amount())
+			if(units)
+				fuel.add(units)
+				P.use(units)
+				return units
 		else
 			return 0
 	return
