@@ -26,3 +26,11 @@
       state as well. Medihound and K9 belly brig don't pref check currently.
   Will:
   - bugfix: foam fireaxe can no longer be used in decapitation surgery
+2027-01-02:
+  CHOMPStation2StaffMirrorBot:
+  - image: 'Added new belly zones for raptor-borgs: tail, 3 sleeper sizes, and 2 throat
+      sizes!'
+  SaintLuther:
+  - maptweak: fixed tiles missing under doors.
+  - maptweak: fixed some spots in hallways being very dark.
+  - maptweak: hopefully got all the cameras that were floating on doors.
