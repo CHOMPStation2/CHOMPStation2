@@ -20,7 +20,6 @@
 			break
 		var/check_type = grind_atom_type(O)
 
-<<<<<<< HEAD
 		//CHOMPedit start
 		if(istype(O,/obj/item/stack/material/supermatter))
 			var/regrets = 0
@@ -30,10 +29,7 @@
 			return
 		//CHOMPedit end
 
-		if(GLOB.sheet_reagents[O.type])
-=======
 		if(GLOB.sheet_reagents[check_type])
->>>>>>> a45dd50fd0 (Fixes sheet stacking behaviors (#20002))
 			var/obj/item/stack/stack = O
 			if(istype(stack))
 				var/list/sheet_components = GLOB.sheet_reagents[check_type]
