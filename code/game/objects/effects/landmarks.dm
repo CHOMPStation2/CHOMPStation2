@@ -44,6 +44,9 @@
 		if("JoinLateTheDark")
 			GLOB.latejoin_thedark += loc
 			delete_me = TRUE
+		if("JoinLateResidential")
+			GLOB.latejoin_residential += loc
+			delete_me = 1
 		//CHOMPEdit End
 		if("JoinLateElevator")
 			GLOB.latejoin_elevator += loc

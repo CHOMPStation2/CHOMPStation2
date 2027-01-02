@@ -57,3 +57,13 @@
 
 /obj/effect/landmark/darkspawn
 	name = "JoinLateTheDark"
+
+/datum/spawnpoint/residential
+	display_name = "NCS Serenity Residential"
+	restrict_job = list(JOB_OFFDUTY_WORKER, JOB_OFFDUTY_CARGO, JOB_OFFDUTY_ENGINEER, JOB_OFFDUTY_MEDIC, JOB_OFFDUTY_SCIENTIST, JOB_OFFDUTY_OFFICER, JOB_CHEF)
+	msg = "has arrived on the NCS Serenity Residential level"
+	announce_channel = "Common"
+
+/datum/spawnpoint/residential/New()
+	..()
+	turfs = GLOB.latejoin_residential

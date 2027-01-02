@@ -55,6 +55,10 @@
 /turf/simulated/mineral/thor/ignore_mapgen/cave
 	name = "dark rock"
 
+//Unsimulated mine edges
+/turf/unsimulated/mineral/cryogaia
+	blocks_air = TRUE
+
 // default shuttle roof type - blanket define our shuttle area ceiling type, we have multi-Zs and the default is none.
 /turf/simulated/floor/reinforced/airless/shuttleroof
 	// A special type just to make sure we don't delete airless reinforced when shuttles depart
@@ -164,3 +168,41 @@
 	name = "gray carpet"
 	icon_state = "tile"
 	desc = "A piece dusty, gray carpet. It is the same size as a normal floor tile!"
+
+//Sky stuff!
+// A simple turf to fake the appearance of flying.
+/turf/simulated/sky/borealis2
+	color = "#E0FFFF"
+
+/turf/simulated/sky/borealis2/Initialize()
+	. = ..()
+	set_light(2, 2, "#E0FFFF")
+
+/turf/simulated/sky/borealis2/north
+	dir = NORTH
+/turf/simulated/sky/borealis2/south
+	dir = SOUTH
+/turf/simulated/sky/borealis2/east
+	dir = EAST
+/turf/simulated/sky/borealis2/west
+	dir = WEST
+
+/turf/simulated/sky/borealis2/moving
+	icon_state = "sky_fast"
+/turf/simulated/sky/borealis2/moving/north
+	dir = NORTH
+/turf/simulated/sky/borealis2/moving/south
+	dir = SOUTH
+/turf/simulated/sky/borealis2/moving/east
+	dir = EAST
+/turf/simulated/sky/borealis2/moving/west
+	dir = WEST
+
+/turf/simulated/sky/snowscroll
+	name = "snow transit"
+	icon = 'icons/turf/transit_vr.dmi'
+	icon_state = "snow_ns"
+
+/turf/simulated/sky/snowscroll/Initialize()
+	. = ..()
+	set_light(2, 2, "#E0FFFF")
