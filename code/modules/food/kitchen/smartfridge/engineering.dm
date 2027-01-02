@@ -31,12 +31,15 @@
 		count -= S.get_amount()
 	SStgui.update_uis(src)
 
+<<<<<<< HEAD
 /obj/machinery/smartfridge/sheets/find_record(obj/item/O)
 	for(var/datum/stored_item/stack/I as anything in item_records)
 		if(O.type == I.item_path) // Typecheck should evaluate material-specific subtype
 			return I
 	return null
 
+=======
+>>>>>>> 4194ff3bb0 (fix runtime (#20029))
 /*
  * Mining Variant
  */
